@@ -18,8 +18,20 @@ __pycache__/
 _test_*
 *.tmp
 *.log
+/analysis/
+/output/
+/out/
+live_prices*.json
 
-# Secrets & session credentials (NEVER commit)
+# Personal game data, builds, screenshots & credentials (NEVER commit)
+*.credentials
+*.filter
+*角色*
+*build*.xml
+current_build*
+*.png
+*.jpg
+*.jpeg
 .env
 .env.*
 *POESESSID*

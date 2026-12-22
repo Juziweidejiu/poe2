@@ -27,7 +27,7 @@ import zlib
 from pathlib import Path
 from typing import Any
 
-POB_DIR = Path(__file__).resolve().parent / "PathOfBuilding-PoE2"
+POB_DIR = Path(os.environ.get("POB2_DIR") or (Path(__file__).resolve().parent / "PathOfBuilding-PoE2"))
 USER_AGENT = "Path of Building/0.27.0"
 
 # Mirrors PathOfBuilding-PoE2/Modules/BuildSiteTools.lua
@@ -340,13 +340,16 @@ class HeadlessPoB:
         self.L = lua.luaL_newstate()
         lua.luaL_openlibs(self.L)
 
-        # Silence PoB's boot prints so CLI stdout stays clean JSON; keep stderr available.
+        # Silence PoB's boot prints so CLI stdout stays clean JSON; prevent io.read() hangs on startup errors.
         boot = r"""
 arg = {}
 package.cpath = "./?.dll;" .. package.cpath
 package.path = "./?.lua;./?/init.lua;./lua/?.lua;./lua/?/init.lua;" .. package.path
 local _orig_print = print
 print = function(...) end
+io.read = function()
+    error("PoB startup blocked waiting for input: " .. tostring(__mainObject__ and __mainObject__.promptMsg))
+end
 dofile("HeadlessWrapper.lua")
 print = _orig_print
 if __mainObject__ and __mainObject__.promptMsg then
