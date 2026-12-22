@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    "references/audit-and-whatif.md",
+    "references/campaign-leveling.md",
+    "references/craft-and-items.md",
+    "references/craft-playbook.md",
+    "references/knowledge-and-verify.md",
+    "references/trade-and-tablets.md",
+    "SKILL.md"
+  ],
+  "sha256": {
+    "references/audit-and-whatif.md": "965667daefd7614e8c02135560b67b18f94e74cd4a1a3b465e79d1b766d71598",
+    "references/campaign-leveling.md": "0057dfa52998cdf02dc7452d40085ef5245bfe62f43bb6091227b52eb8dcb1e6",
+    "references/craft-and-items.md": "54f31d3d521b06693a2d8735f96e23d267f442723cd45a407323e6a8a514777d",
+    "references/craft-playbook.md": "08b72418e99d694c586a42b8a915c48167b512be12db88b86c231ff3acc38a5a",
+    "references/knowledge-and-verify.md": "c43f16926d02e482c2e3f2f1e0596a50838927e78447a358205260d97e4cf905",
+    "references/trade-and-tablets.md": "96969896531c8f1a678ffefc48f857bdfcf5aa4ee5dd07b2161df77db195df77",
+    "SKILL.md": "d96e24073fdf38b7cde2500087ce2721e047430129342a5c0030367b17b0bde7"
+  }
+}

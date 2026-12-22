@@ -1,0 +1,27 @@
+# Large external tools & runtimes (re-install via README.md instead of committing binaries)
+/PathOfBuilding-PoE2/
+/pob4agents2/
+/poe2brain/
+/downloads/
+/_downloads/
+
+# Duplicate auto-generated skill dirs (recreated by `pob2 setup --workspace`)
+/.claude/
+/.dsh/
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+
+# Temporary test outputs & local scratch
+_test_*
+*.tmp
+*.log
+
+# Secrets & session credentials (NEVER commit)
+.env
+.env.*
+*POESESSID*
+*cookie*
+*secret*
