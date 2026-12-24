@@ -10,7 +10,7 @@
 git clone https://github.com/Juziweidejiu/poe2.git
 cd poe2
 
-# 一键安装官方 PoB-PoE2 v0.27.0 Portable + 无头运行脚本（推荐，默认走系统代理防断流）
+# 一键安装官方 PoB-PoE2 v0.28.0 Portable + 无头运行脚本（推荐，默认走系统代理防断流）
 powershell -ExecutionPolicy Bypass -File .\setup.ps1 -Component pob2
 
 # 如需同时安装 poe2brain 与 pob4agents2：
@@ -28,9 +28,9 @@ pip install pillow numpy
 ---
 
 ## 1. 官方 PoB-PoE2 + 极简无头 CLI (`pob_cli.py`)
-- **`PathOfBuilding-PoE2/`** — 官方社区版 **Path of Building - PoE2 v0.27.0 Portable**（含 `0_1`–`1_0` 天赋树与预建 `Data/ModCache.lua`）
+- **`PathOfBuilding-PoE2/`** — 官方社区版 **Path of Building - PoE2 v0.28.0 Portable**（含 `0_1`–`1_0` 天赋树与预建 `Data/ModCache.lua`）
   - **GUI 可视化**：双击 `PathOfBuilding-PoE2/Path of Building-PoE2.exe`
-  - **无头补充文件**：`HeadlessWrapper.lua`、`_SimpleGraphic.def.lua`（官方 `v0.27.0` tag）
+  - **无头补充文件**：`HeadlessWrapper.lua`、`_SimpleGraphic.def.lua`（官方 `v0.28.0` tag）
 - **`pob_cli.py`** — 零第三方依赖 Python CLI，直接驱动 PoB 自带 x64 LuaJIT (`lua51.dll`)：
   - `python pob_cli.py decode <code|file|url> [-o build.xml]`
   - `python pob_cli.py encode <build.xml>`
@@ -82,7 +82,55 @@ python tools/render_tree_guide.py annotate base.xml --screenshot tree.jpg --remo
 - 可选 `--notes tips.json`（JSON 字符串数组）在右侧面板追加避坑提示。
 - 依赖：`pip install pillow`（模式 ③ 截图对齐额外需要 `pip install numpy`）。
 
-## 4. `poe2brain` 与 `pob4agents`（可选增强）
+## 4. 剪贴板/文本一键验装神器 (`tools/eval_item.py`)
+在游戏内或市集按 `Ctrl+C` 复制单件装备，直接在本地 PoB2 无头引擎中**实算真实 DPS / EHP / 稀有度 (IIR) 变化**，并自动校对**力量/敏捷/智慧属性需求与火/冰/电 75% 抗性红线**（支持中英文装备文本）：
+
+```powershell
+# 读取系统剪贴板中的装备文本直接验装（默认模式）
+python tools/eval_item.py build.xml --clipboard
+
+# 强制指定槽位（如戒指双槽 Ring 1 / Ring 2，或 Boots / Gloves / Helmet / Body Armour / Belt / Weapon 1）
+python tools/eval_item.py build.xml --clipboard --slot "Ring 1"
+
+# 自定义属性与抗性红线，或从文本文件读取装备
+python tools/eval_item.py build.xml --file item.txt --min-str 150 --min-res 75
+```
+
+- 支持传入 `.xml`、存有 PoB 分享码的 `.txt`（如 `角色信息.txt`）或 `pobb.in` / `poe.ninja` 链接。
+- **快捷脚本**：普通玩家可直接把 `角色信息.txt` 或 `.xml` 拖到根目录 **`一键验装.bat`** 上（或直接双击后按提示输入路径），随后每次在游戏/市集 `Ctrl+C` 复制装备后按回车即可连续验装。
+
+## 5. 市集自动淘货 + PoB2 批量跑分器 (`tools/shop_ranker.py`)
+自动调用 Trade2 公开市集抓取真实在售挂单并按实时汇率折算 **神圣石 (D)** 价格，随后在**单次 PoB2 无头会话**中批量替换跑分并按红线达标情况与收益排序：
+
+```powershell
+# 按预设槽位淘货（支持 boots / gloves / ring / amulet / helmet / body / belt / weapon）
+python tools/shop_ranker.py build.xml --preset boots --max-div 10 --limit 10
+
+# 直接传入官方 PoE2 市集搜索链接，对筛选结果批量跑分排序
+python tools/shop_ranker.py build.xml --url "<trade2_search_url>" --limit 15
+```
+
+- **快捷脚本**：普通玩家可直接双击或拖入角色文件到根目录 **`市集淘货跑分.bat`**，按交互提示选择槽位、最高预算 (D) 与拉取数量即可一键出榜。
+
+## 6. 自动天赋树加点/洗点优化器 (`tools/tree_optimizer.py`)
+在**单次 PoB2 无头会话**中自动评估候选加点邻接点与不断链可洗叶子节点（自动隔离 `COMMON`/`WS1` 并忽略 `WS2/WS3`），结合属性与抗性红线校验实算真实 DPS / EHP / 移速收益，并给出 **1 换 1 洗点配对**：
+
+```powershell
+# 同时评估推荐加点、最弱可洗叶子与 Top 3 一换一洗点配对（默认模式）
+python tools/tree_optimizer.py build.xml --mode both --top 8 --swap-count 3
+
+# 仅评估下一步最优加点，或仅筛查最弱可洗叶子节点
+python tools/tree_optimizer.py build.xml --mode add --top 8
+python tools/tree_optimizer.py build.xml --mode drop --top 8
+
+# 应用推荐洗点并自动调用 render_tree_guide.py 生成对比标注图
+python tools/tree_optimizer.py build.xml --swap-count 3 --render respec.png
+
+# 输出完整 JSON 结果供脚本或 Agent 读取
+python tools/tree_optimizer.py build.xml --mode both --top 8 --swap-count 3 --json
+```
+
+## 7. `poe2brain` 与 `pob4agents`（可选增强）
 - **`.agents/skills/poe2brain`** — 上游 [lifan-builds/poe2brain](https://github.com/lifan-builds/poe2brain) (GPL-3.0-only)，支持 MCP + CLI（`poe2brain\.venv\Scripts\poe2.exe`），免 `POESESSID`。
 - **`.agents/skills/pob2`** — 上游 [Path-of-Agents/pob4agents](https://github.com/Path-of-Agents/pob4agents) (GPL-3.0-only)，提供中文汉化引擎缓存与 66 张离线机制知识卡。
 - **可选私密凭证**（仅按需配在本地环境变量，切勿发聊天框或写入仓库）：

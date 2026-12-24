@@ -10,7 +10,7 @@
 param(
     [ValidateSet("pob2", "poe2brain", "pob4agents", "all")]
     [string]$Component = "pob2",
-    [string]$PoBVersion = "v0.27.0",
+    [string]$PoBVersion = "v0.28.0",
     [ValidateSet("international", "cn")]
     [string]$Region = "international"
 )
