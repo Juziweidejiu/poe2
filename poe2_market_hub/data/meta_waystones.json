@@ -1,0 +1,244 @@
+{
+  "subcategories": [
+    {
+      "id": "T16",
+      "label": "T16 终局图",
+      "label_en": "T16 Endgame"
+    },
+    {
+      "id": "MF",
+      "label": "打宝高稀有",
+      "label_en": "Magic Find / IIR"
+    },
+    {
+      "id": "Delirium",
+      "label": "迷雾涂油图",
+      "label_en": "Delirious Instilled"
+    },
+    {
+      "id": "SafeFarm",
+      "label": "速刷安全图",
+      "label_en": "Safe Fast Farm"
+    }
+  ],
+  "map_filter_defs": [
+    {
+      "key": "map_tier",
+      "label": "地图阶级 (T)",
+      "label_en": "Waystone Tier",
+      "min": 1,
+      "max": 16,
+      "step": 1
+    },
+    {
+      "key": "map_iir",
+      "label": "物品稀有度 %",
+      "label_en": "Item Rarity %",
+      "min": 0,
+      "max": 300,
+      "step": 10
+    },
+    {
+      "key": "map_packsize",
+      "label": "怪物群规模 %",
+      "label_en": "Pack Size %",
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    {
+      "key": "map_bonus",
+      "label": "引路石掉落 %",
+      "label_en": "Waystone Drop %",
+      "min": 0,
+      "max": 400,
+      "step": 10
+    },
+    {
+      "key": "map_gold",
+      "label": "金币掉落 %",
+      "label_en": "Gold Found %",
+      "min": 0,
+      "max": 200,
+      "step": 10
+    },
+    {
+      "key": "map_experience",
+      "label": "经验获取 %",
+      "label_en": "Experience Gain %",
+      "min": 0,
+      "max": 150,
+      "step": 5
+    },
+    {
+      "key": "map_revives",
+      "label": "剩余复活次数",
+      "label_en": "Revives Available",
+      "min": 0,
+      "max": 6,
+      "step": 1
+    }
+  ],
+  "stats": [
+    {
+      "key": "ws_map_iir",
+      "stat_id": "explicit.stat_2306002879",
+      "label": "地图内物品稀有度提高 #%",
+      "label_en": "#% increased Rarity of Items found in Map",
+      "group": "loot",
+      "default_min": 50
+    },
+    {
+      "key": "ws_map_iiq",
+      "stat_id": "explicit.stat_2390685262",
+      "label": "地图内物品数量提高 #%",
+      "label_en": "#% increased Quantity of Items found in Map",
+      "group": "loot",
+      "default_min": 15
+    },
+    {
+      "key": "ws_pack_size",
+      "stat_id": "explicit.stat_2017682521",
+      "label": "地图内怪物群规模提高 #%",
+      "label_en": "#% increased Pack Size in Map",
+      "group": "pack",
+      "default_min": 20
+    },
+    {
+      "key": "ws_rare_cnt",
+      "stat_id": "explicit.stat_3793155082",
+      "label": "地图稀有怪物数量提高 #%",
+      "label_en": "Map has #% increased number of Rare Monsters",
+      "group": "pack",
+      "default_min": 35
+    },
+    {
+      "key": "ws_magic_cnt",
+      "stat_id": "explicit.stat_3873704640",
+      "label": "地图魔法怪物数量提高 #%",
+      "label_en": "Map has #% increased Magic Monsters",
+      "group": "pack",
+      "default_min": 35
+    },
+    {
+      "key": "ws_mon_rarity",
+      "stat_id": "explicit.stat_4142653832",
+      "label": "地图怪物稀有度提高 #%",
+      "label_en": "Map has #% increased Monster Rarity",
+      "group": "loot",
+      "default_min": 35
+    },
+    {
+      "key": "ws_mon_eff",
+      "stat_id": "explicit.stat_2065500219",
+      "label": "怪物效能提高 #%",
+      "label_en": "Monsters have #% increased Effectiveness",
+      "group": "loot",
+      "default_min": 25
+    },
+    {
+      "key": "ws_rare_mod",
+      "stat_id": "explicit.stat_2550456553",
+      "label": "稀有怪物额外拥有 # 个词缀",
+      "label_en": "Rare Monsters have # additional Modifier",
+      "group": "loot",
+      "default_min": 1
+    },
+    {
+      "key": "ws_rare_surp",
+      "stat_id": "explicit.stat_3732878551",
+      "label": "地图稀有怪物有 #% 超越几率额外词缀",
+      "label_en": "Rare Monsters in Map have a #% Surpassing chance to have an additional Modifier",
+      "group": "loot",
+      "default_min": 40
+    },
+    {
+      "key": "ws_drop_qty",
+      "stat_id": "explicit.stat_2777224821",
+      "label": "地图内引路石掉落数量提高 #%",
+      "label_en": "#% increased Quantity of Waystones found in Map",
+      "group": "sustain",
+      "default_min": 60
+    },
+    {
+      "key": "ws_gold",
+      "stat_id": "explicit.stat_1276056105",
+      "label": "地图内金币掉落提高 #%",
+      "label_en": "#% increased Gold found in Map (Gold Piles)",
+      "group": "loot",
+      "default_min": 40
+    },
+    {
+      "key": "ws_exp",
+      "stat_id": "explicit.stat_57434274",
+      "label": "地图内经验获取提高 #%",
+      "label_en": "#% increased Experience gain in Map",
+      "group": "exp",
+      "default_min": 30
+    },
+    {
+      "key": "ws_delirious",
+      "stat_id": "enchant.stat_1715784068",
+      "label": "区域内玩家处于 #% 迷雾状态",
+      "label_en": "Players in Area are #% Delirious",
+      "group": "delirium",
+      "default_min": 40
+    },
+    {
+      "key": "ws_deli_pack",
+      "stat_id": "explicit.stat_3465791711",
+      "label": "地图内迷雾怪物群规模提高 #%",
+      "label_en": "Delirium Monsters in Map have #% increased Pack Size",
+      "group": "delirium",
+      "default_min": 25
+    },
+    {
+      "key": "ws_temp_chains_p",
+      "stat_id": "explicit.stat_1629357380",
+      "label": "玩家周期性受到时空锁链诅咒",
+      "label_en": "Players are periodically Cursed with Temporal Chains",
+      "group": "avoid",
+      "default_min": null
+    },
+    {
+      "key": "ws_elem_weak_p",
+      "stat_id": "explicit.stat_554690751",
+      "label": "玩家周期性受到元素要害诅咒",
+      "label_en": "Players are periodically Cursed with Elemental Weakness",
+      "group": "avoid",
+      "default_min": null
+    },
+    {
+      "key": "ws_enfeeble_p",
+      "stat_id": "explicit.stat_2029171424",
+      "label": "玩家周期性受到衰弱诅咒",
+      "label_en": "Players are periodically Cursed with Enfeeble",
+      "group": "avoid",
+      "default_min": null
+    },
+    {
+      "key": "ws_less_rec",
+      "stat_id": "explicit.stat_4181072906",
+      "label": "玩家生命和能量护盾回复率降低 #%",
+      "label_en": "Players have #% less Recovery Rate of Life and Energy Shield",
+      "group": "avoid",
+      "default_min": null
+    },
+    {
+      "key": "ws_max_res",
+      "stat_id": "explicit.stat_3376488707",
+      "label": "玩家最大抗性 #%",
+      "label_en": "#% maximum Player Resistances",
+      "group": "avoid",
+      "default_min": null
+    },
+    {
+      "key": "ws_mon_pen",
+      "stat_id": "explicit.stat_1898978455",
+      "label": "怪物伤害穿透 #% 元素抗性",
+      "label_en": "Monster Damage Penetrates #% Elemental Resistances",
+      "group": "avoid",
+      "default_min": null
+    }
+  ]
+}

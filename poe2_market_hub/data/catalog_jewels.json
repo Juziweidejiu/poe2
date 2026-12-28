@@ -1,0 +1,2690 @@
+[
+  {
+    "id": "jw:em_crit_as_ms",
+    "category": "jewel",
+    "subcategory": "Emerald",
+    "subcategory_zh": "翠绿珠宝",
+    "title": "翠绿极品四选三：双爆+攻速+移速",
+    "title_en": "Emerald 3-of-4 Crit/AS/MS",
+    "subtitle": "暴击+爆伤+攻速+移速 4选3，敏捷攻速流通用毕业",
+    "tags": [
+      "翠绿",
+      "双爆",
+      "移速",
+      "4选3"
+    ],
+    "search_text": "jw:em_crit_as_ms emerald emerald 翠绿珠宝 翠绿极品四选三：双爆+攻速+移速 emerald 3-of-4 crit/as/ms 暴击+爆伤+攻速+移速 4选3，敏捷攻速流通用毕业 翠绿 双爆 移速 4选3 暴击率提高 #% 暴击伤害加成提高 #% 攻击速度提高 #% 移动速度提高 #% #% increased critical hit chance #% increased critical damage bonus #% increased attack speed #% increased movement speed",
+    "mods": [
+      {
+        "key": "jw_crit_chance",
+        "label": "暴击率提高 #%",
+        "label_en": "#% increased Critical Hit Chance",
+        "stat_id": "explicit.stat_587431675",
+        "display": "暴击率提高 ≥12%",
+        "min": 12,
+        "max": null
+      },
+      {
+        "key": "jw_crit_dmg",
+        "label": "暴击伤害加成提高 #%",
+        "label_en": "#% increased Critical Damage Bonus",
+        "stat_id": "explicit.stat_3556824919",
+        "display": "暴击伤害加成提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_as",
+        "label": "攻击速度提高 #%",
+        "label_en": "#% increased Attack Speed",
+        "stat_id": "explicit.stat_681332047",
+        "display": "攻击速度提高 ≥5%",
+        "min": 5,
+        "max": null
+      },
+      {
+        "key": "jw_ms",
+        "label": "移动速度提高 #%",
+        "label_en": "#% increased Movement Speed",
+        "stat_id": "explicit.stat_2250533757",
+        "display": "移动速度提高 ≥3%",
+        "min": 3,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_587431675",
+                "value": {
+                  "min": 12
+                }
+              },
+              {
+                "id": "explicit.stat_3556824919",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_681332047",
+                "value": {
+                  "min": 5
+                }
+              },
+              {
+                "id": "explicit.stat_2250533757",
+                "value": {
+                  "min": 3
+                }
+              }
+            ],
+            "value": {
+              "min": 3
+            }
+          }
+        ],
+        "type": "Emerald"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 98,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:em_bow_proj",
+    "category": "jewel",
+    "subcategory": "Emerald",
+    "subcategory_zh": "翠绿珠宝",
+    "title": "翠绿弓箭手五选三：双爆+弓伤+弓速+投射",
+    "title_en": "Emerald 3-of-5 Bow/Proj Crit",
+    "subtitle": "暴击/爆伤/弓伤/弓速/投射物伤害 5选3 高价组合",
+    "tags": [
+      "翠绿",
+      "弓系",
+      "投射物",
+      "5选3"
+    ],
+    "search_text": "jw:em_bow_proj emerald emerald 翠绿珠宝 翠绿弓箭手五选三：双爆+弓伤+弓速+投射 emerald 3-of-5 bow/proj crit 暴击/爆伤/弓伤/弓速/投射物伤害 5选3 高价组合 翠绿 弓系 投射物 5选3 暴击率提高 #% 暴击伤害加成提高 #% 弓类伤害提高 #% 弓类攻击速度提高 #% 投射物伤害提高 #% #% increased critical hit chance #% increased critical damage bonus #% increased damage with bows #% increased attack speed with bows #% increased projectile damage",
+    "mods": [
+      {
+        "key": "jw_crit_chance",
+        "label": "暴击率提高 #%",
+        "label_en": "#% increased Critical Hit Chance",
+        "stat_id": "explicit.stat_587431675",
+        "display": "暴击率提高 ≥12%",
+        "min": 12,
+        "max": null
+      },
+      {
+        "key": "jw_crit_dmg",
+        "label": "暴击伤害加成提高 #%",
+        "label_en": "#% increased Critical Damage Bonus",
+        "stat_id": "explicit.stat_3556824919",
+        "display": "暴击伤害加成提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_bow_dmg",
+        "label": "弓类伤害提高 #%",
+        "label_en": "#% increased Damage with Bows",
+        "stat_id": "explicit.stat_4188894176",
+        "display": "弓类伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_bow_as",
+        "label": "弓类攻击速度提高 #%",
+        "label_en": "#% increased Attack Speed with Bows",
+        "stat_id": "explicit.stat_3759735052",
+        "display": "弓类攻击速度提高 ≥6%",
+        "min": 6,
+        "max": null
+      },
+      {
+        "key": "jw_proj_dmg",
+        "label": "投射物伤害提高 #%",
+        "label_en": "#% increased Projectile Damage",
+        "stat_id": "explicit.stat_1839076647",
+        "display": "投射物伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_587431675",
+                "value": {
+                  "min": 12
+                }
+              },
+              {
+                "id": "explicit.stat_3556824919",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_4188894176",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_3759735052",
+                "value": {
+                  "min": 6
+                }
+              },
+              {
+                "id": "explicit.stat_1839076647",
+                "value": {
+                  "min": 15
+                }
+              }
+            ],
+            "value": {
+              "min": 3
+            }
+          }
+        ],
+        "type": "Emerald"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 95,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:em_light_elem",
+    "category": "jewel",
+    "subcategory": "Emerald",
+    "subcategory_zh": "翠绿珠宝",
+    "title": "翠绿闪电/元素攻击五选三",
+    "title_en": "Emerald 3-of-5 Lightning/Elem",
+    "subtitle": "双爆+闪电伤+攻击元素伤+攻速 5选3，电弓/电矛核心",
+    "tags": [
+      "翠绿",
+      "闪电",
+      "攻击元素",
+      "5选3"
+    ],
+    "search_text": "jw:em_light_elem emerald emerald 翠绿珠宝 翠绿闪电/元素攻击五选三 emerald 3-of-5 lightning/elem 双爆+闪电伤+攻击元素伤+攻速 5选3，电弓/电矛核心 翠绿 闪电 攻击元素 5选3 暴击率提高 #% 暴击伤害加成提高 #% 闪电伤害提高 #% 攻击元素伤害提高 #% 攻击速度提高 #% #% increased critical hit chance #% increased critical damage bonus #% increased lightning damage #% increased elemental damage with attacks #% increased attack speed",
+    "mods": [
+      {
+        "key": "jw_crit_chance",
+        "label": "暴击率提高 #%",
+        "label_en": "#% increased Critical Hit Chance",
+        "stat_id": "explicit.stat_587431675",
+        "display": "暴击率提高 ≥12%",
+        "min": 12,
+        "max": null
+      },
+      {
+        "key": "jw_crit_dmg",
+        "label": "暴击伤害加成提高 #%",
+        "label_en": "#% increased Critical Damage Bonus",
+        "stat_id": "explicit.stat_3556824919",
+        "display": "暴击伤害加成提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_light_dmg",
+        "label": "闪电伤害提高 #%",
+        "label_en": "#% increased Lightning Damage",
+        "stat_id": "explicit.stat_2231156303",
+        "display": "闪电伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_elem_atk",
+        "label": "攻击元素伤害提高 #%",
+        "label_en": "#% increased Elemental Damage with Attacks",
+        "stat_id": "explicit.stat_387439868",
+        "display": "攻击元素伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_as",
+        "label": "攻击速度提高 #%",
+        "label_en": "#% increased Attack Speed",
+        "stat_id": "explicit.stat_681332047",
+        "display": "攻击速度提高 ≥5%",
+        "min": 5,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_587431675",
+                "value": {
+                  "min": 12
+                }
+              },
+              {
+                "id": "explicit.stat_3556824919",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_2231156303",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_387439868",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_681332047",
+                "value": {
+                  "min": 5
+                }
+              }
+            ],
+            "value": {
+              "min": 3
+            }
+          }
+        ],
+        "type": "Emerald"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 92,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:em_xbow_phys",
+    "category": "jewel",
+    "subcategory": "Emerald",
+    "subcategory_zh": "翠绿珠宝",
+    "title": "翠绿弩/物理暴击五选三",
+    "title_en": "Emerald 3-of-5 Crossbow/Phys",
+    "subtitle": "双爆+弩伤+弩速+全域物理 5选3，雇佣兵/弩炮手优选",
+    "tags": [
+      "翠绿",
+      "弩",
+      "物理",
+      "5选3"
+    ],
+    "search_text": "jw:em_xbow_phys emerald emerald 翠绿珠宝 翠绿弩/物理暴击五选三 emerald 3-of-5 crossbow/phys 双爆+弩伤+弩速+全域物理 5选3，雇佣兵/弩炮手优选 翠绿 弩 物理 5选3 暴击率提高 #% 暴击伤害加成提高 #% 弩类伤害提高 #% 弩类攻击速度提高 #% 全域物理伤害提高 #% #% increased critical hit chance #% increased critical damage bonus #% increased damage with crossbows #% increased attack speed with crossbows #% increased global physical damage",
+    "mods": [
+      {
+        "key": "jw_crit_chance",
+        "label": "暴击率提高 #%",
+        "label_en": "#% increased Critical Hit Chance",
+        "stat_id": "explicit.stat_587431675",
+        "display": "暴击率提高 ≥12%",
+        "min": 12,
+        "max": null
+      },
+      {
+        "key": "jw_crit_dmg",
+        "label": "暴击伤害加成提高 #%",
+        "label_en": "#% increased Critical Damage Bonus",
+        "stat_id": "explicit.stat_3556824919",
+        "display": "暴击伤害加成提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_xbow_dmg",
+        "label": "弩类伤害提高 #%",
+        "label_en": "#% increased Damage with Crossbows",
+        "stat_id": "explicit.stat_427684353",
+        "display": "弩类伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_xbow_as",
+        "label": "弩类攻击速度提高 #%",
+        "label_en": "#% increased Attack Speed with Crossbows",
+        "stat_id": "explicit.stat_1135928777",
+        "display": "弩类攻击速度提高 ≥6%",
+        "min": 6,
+        "max": null
+      },
+      {
+        "key": "jw_phys_dmg",
+        "label": "全域物理伤害提高 #%",
+        "label_en": "#% increased Global Physical Damage",
+        "stat_id": "explicit.stat_1310194496",
+        "display": "全域物理伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_587431675",
+                "value": {
+                  "min": 12
+                }
+              },
+              {
+                "id": "explicit.stat_3556824919",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_427684353",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_1135928777",
+                "value": {
+                  "min": 6
+                }
+              },
+              {
+                "id": "explicit.stat_1310194496",
+                "value": {
+                  "min": 15
+                }
+              }
+            ],
+            "value": {
+              "min": 3
+            }
+          }
+        ],
+        "type": "Emerald"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 86,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:em_ms_mana_ev",
+    "category": "jewel",
+    "subcategory": "Emerald",
+    "subcategory_zh": "翠绿珠宝",
+    "title": "翠绿速刷功能：移速+闪避+杀敌回蓝+双爆",
+    "title_en": "Emerald 3-of-4 MS/EV/ManaKill",
+    "subtitle": "移速+闪避+击杀回蓝+暴击 4选3，高机动续航",
+    "tags": [
+      "翠绿",
+      "移速",
+      "击杀回蓝",
+      "闪避"
+    ],
+    "search_text": "jw:em_ms_mana_ev emerald emerald 翠绿珠宝 翠绿速刷功能：移速+闪避+杀敌回蓝+双爆 emerald 3-of-4 ms/ev/manakill 移速+闪避+击杀回蓝+暴击 4选3，高机动续航 翠绿 移速 击杀回蓝 闪避 移动速度提高 #% 闪避值提高 #% 击杀恢复 #% 最大魔力 暴击率提高 #% #% increased movement speed #% increased evasion rating recover #% of maximum mana on kill (jewel) #% increased critical hit chance",
+    "mods": [
+      {
+        "key": "jw_ms",
+        "label": "移动速度提高 #%",
+        "label_en": "#% increased Movement Speed",
+        "stat_id": "explicit.stat_2250533757",
+        "display": "移动速度提高 ≥3%",
+        "min": 3,
+        "max": null
+      },
+      {
+        "key": "jw_evasion",
+        "label": "闪避值提高 #%",
+        "label_en": "#% increased Evasion Rating",
+        "stat_id": "explicit.stat_2106365538",
+        "display": "闪避值提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_mana_kill",
+        "label": "击杀恢复 #% 最大魔力",
+        "label_en": "Recover #% of maximum Mana on Kill (Jewel)",
+        "stat_id": "explicit.stat_1604736568",
+        "display": "击杀恢复 ≥2% 最大魔力",
+        "min": 2,
+        "max": null
+      },
+      {
+        "key": "jw_crit_chance",
+        "label": "暴击率提高 #%",
+        "label_en": "#% increased Critical Hit Chance",
+        "stat_id": "explicit.stat_587431675",
+        "display": "暴击率提高 ≥12%",
+        "min": 12,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_2250533757",
+                "value": {
+                  "min": 3
+                }
+              },
+              {
+                "id": "explicit.stat_2106365538",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_1604736568",
+                "value": {
+                  "min": 2
+                }
+              },
+              {
+                "id": "explicit.stat_587431675",
+                "value": {
+                  "min": 12
+                }
+              }
+            ],
+            "value": {
+              "min": 3
+            }
+          }
+        ],
+        "type": "Emerald"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 83,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:sap_es_spell_cast",
+    "category": "jewel",
+    "subcategory": "Sapphire",
+    "subcategory_zh": "蓝玉珠宝",
+    "title": "蓝玉ES法术四选三：护盾+法伤+施法+回蓝",
+    "title_en": "Sapphire 3-of-4 ES/Spell/Cast",
+    "subtitle": "最大ES+法伤+施法速度+魔力回复 4选3，法系万金油",
+    "tags": [
+      "蓝玉",
+      "能量护盾",
+      "施法",
+      "4选3"
+    ],
+    "search_text": "jw:sap_es_spell_cast sapphire sapphire 蓝玉珠宝 蓝玉es法术四选三：护盾+法伤+施法+回蓝 sapphire 3-of-4 es/spell/cast 最大es+法伤+施法速度+魔力回复 4选3，法系万金油 蓝玉 能量护盾 施法 4选3 最大能量护盾提高 #% 法术伤害提高 #% 施法速度提高 #% 魔力回复速度提高 #% #% increased maximum energy shield #% increased spell damage #% increased cast speed #% increased mana regeneration rate",
+    "mods": [
+      {
+        "key": "jw_es_max",
+        "label": "最大能量护盾提高 #%",
+        "label_en": "#% increased maximum Energy Shield",
+        "stat_id": "explicit.stat_2482852589",
+        "display": "最大能量护盾提高 ≥14%",
+        "min": 14,
+        "max": null
+      },
+      {
+        "key": "jw_spell_dmg",
+        "label": "法术伤害提高 #%",
+        "label_en": "#% increased Spell Damage",
+        "stat_id": "explicit.stat_2974417149",
+        "display": "法术伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_cast_spd",
+        "label": "施法速度提高 #%",
+        "label_en": "#% increased Cast Speed",
+        "stat_id": "explicit.stat_2891184298",
+        "display": "施法速度提高 ≥5%",
+        "min": 5,
+        "max": null
+      },
+      {
+        "key": "jw_mana_regen",
+        "label": "魔力回复速度提高 #%",
+        "label_en": "#% increased Mana Regeneration Rate",
+        "stat_id": "explicit.stat_789117908",
+        "display": "魔力回复速度提高 ≥15%",
+        "min": 15,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_2482852589",
+                "value": {
+                  "min": 14
+                }
+              },
+              {
+                "id": "explicit.stat_2974417149",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_2891184298",
+                "value": {
+                  "min": 5
+                }
+              },
+              {
+                "id": "explicit.stat_789117908",
+                "value": {
+                  "min": 15
+                }
+              }
+            ],
+            "value": {
+              "min": 3
+            }
+          }
+        ],
+        "type": "Sapphire"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 97,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:sap_es_spell_crit",
+    "category": "jewel",
+    "subcategory": "Sapphire",
+    "subcategory_zh": "蓝玉珠宝",
+    "title": "蓝玉双爆法系五选三：护盾+法爆+法爆伤",
+    "title_en": "Sapphire 3-of-5 ES/Spell Crit",
+    "subtitle": "最大ES+法暴+法爆伤+施法+法伤 5选3 顶级法术珠宝",
+    "tags": [
+      "蓝玉",
+      "法术双爆",
+      "ES",
+      "5选3"
+    ],
+    "search_text": "jw:sap_es_spell_crit sapphire sapphire 蓝玉珠宝 蓝玉双爆法系五选三：护盾+法爆+法爆伤 sapphire 3-of-5 es/spell crit 最大es+法暴+法爆伤+施法+法伤 5选3 顶级法术珠宝 蓝玉 法术双爆 es 5选3 最大能量护盾提高 #% 法术暴击率提高 #% 法术暴击伤害加成提高 #% 施法速度提高 #% 法术伤害提高 #% #% increased maximum energy shield #% increased critical hit chance for spells #% increased critical spell damage bonus #% increased cast speed #% increased spell damage",
+    "mods": [
+      {
+        "key": "jw_es_max",
+        "label": "最大能量护盾提高 #%",
+        "label_en": "#% increased maximum Energy Shield",
+        "stat_id": "explicit.stat_2482852589",
+        "display": "最大能量护盾提高 ≥14%",
+        "min": 14,
+        "max": null
+      },
+      {
+        "key": "jw_spell_crit",
+        "label": "法术暴击率提高 #%",
+        "label_en": "#% increased Critical Hit Chance for Spells",
+        "stat_id": "explicit.stat_737908626",
+        "display": "法术暴击率提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_spell_cdmg",
+        "label": "法术暴击伤害加成提高 #%",
+        "label_en": "#% increased Critical Spell Damage Bonus",
+        "stat_id": "explicit.stat_274716455",
+        "display": "法术暴击伤害加成提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_cast_spd",
+        "label": "施法速度提高 #%",
+        "label_en": "#% increased Cast Speed",
+        "stat_id": "explicit.stat_2891184298",
+        "display": "施法速度提高 ≥5%",
+        "min": 5,
+        "max": null
+      },
+      {
+        "key": "jw_spell_dmg",
+        "label": "法术伤害提高 #%",
+        "label_en": "#% increased Spell Damage",
+        "stat_id": "explicit.stat_2974417149",
+        "display": "法术伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_2482852589",
+                "value": {
+                  "min": 14
+                }
+              },
+              {
+                "id": "explicit.stat_737908626",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_274716455",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_2891184298",
+                "value": {
+                  "min": 5
+                }
+              },
+              {
+                "id": "explicit.stat_2974417149",
+                "value": {
+                  "min": 15
+                }
+              }
+            ],
+            "value": {
+              "min": 3
+            }
+          }
+        ],
+        "type": "Sapphire"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 96,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:sap_cold_chaos",
+    "category": "jewel",
+    "subcategory": "Sapphire",
+    "subcategory_zh": "蓝玉珠宝",
+    "title": "蓝玉冰霜/混沌ES五选三",
+    "title_en": "Sapphire 3-of-5 Cold/Chaos ES",
+    "subtitle": "最大ES+冰霜/混沌/元素伤+施法+法爆 5选3",
+    "tags": [
+      "蓝玉",
+      "冰霜",
+      "混沌",
+      "5选3"
+    ],
+    "search_text": "jw:sap_cold_chaos sapphire sapphire 蓝玉珠宝 蓝玉冰霜/混沌es五选三 sapphire 3-of-5 cold/chaos es 最大es+冰霜/混沌/元素伤+施法+法爆 5选3 蓝玉 冰霜 混沌 5选3 最大能量护盾提高 #% 冰霜伤害提高 #% 混沌伤害提高 #% 元素伤害提高 #% 施法速度提高 #% #% increased maximum energy shield #% increased cold damage #% increased chaos damage #% increased elemental damage #% increased cast speed",
+    "mods": [
+      {
+        "key": "jw_es_max",
+        "label": "最大能量护盾提高 #%",
+        "label_en": "#% increased maximum Energy Shield",
+        "stat_id": "explicit.stat_2482852589",
+        "display": "最大能量护盾提高 ≥14%",
+        "min": 14,
+        "max": null
+      },
+      {
+        "key": "jw_cold_dmg",
+        "label": "冰霜伤害提高 #%",
+        "label_en": "#% increased Cold Damage",
+        "stat_id": "explicit.stat_3291658075",
+        "display": "冰霜伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_chaos_dmg",
+        "label": "混沌伤害提高 #%",
+        "label_en": "#% increased Chaos Damage",
+        "stat_id": "explicit.stat_736967255",
+        "display": "混沌伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_elem_dmg",
+        "label": "元素伤害提高 #%",
+        "label_en": "#% increased Elemental Damage",
+        "stat_id": "explicit.stat_3141070085",
+        "display": "元素伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_cast_spd",
+        "label": "施法速度提高 #%",
+        "label_en": "#% increased Cast Speed",
+        "stat_id": "explicit.stat_2891184298",
+        "display": "施法速度提高 ≥5%",
+        "min": 5,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_2482852589",
+                "value": {
+                  "min": 14
+                }
+              },
+              {
+                "id": "explicit.stat_3291658075",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_736967255",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_3141070085",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_2891184298",
+                "value": {
+                  "min": 5
+                }
+              }
+            ],
+            "value": {
+              "min": 3
+            }
+          }
+        ],
+        "type": "Sapphire"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 89,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:sap_minion_bis",
+    "category": "jewel",
+    "subcategory": "Sapphire",
+    "subcategory_zh": "蓝玉珠宝",
+    "title": "蓝玉召唤师毕业五选三",
+    "title_en": "Sapphire 3-of-5 Minion BiS",
+    "subtitle": "最大ES+召唤伤+召唤攻速+召唤双爆 5选3 高需求",
+    "tags": [
+      "蓝玉",
+      "召唤",
+      "ES",
+      "5选3"
+    ],
+    "search_text": "jw:sap_minion_bis sapphire sapphire 蓝玉珠宝 蓝玉召唤师毕业五选三 sapphire 3-of-5 minion bis 最大es+召唤伤+召唤攻速+召唤双爆 5选3 高需求 蓝玉 召唤 es 5选3 最大能量护盾提高 #% 召唤物伤害提高 #% 召唤物攻速与施法速度提高 #% 召唤物暴击率提高 #% 召唤物暴击伤害加成提高 #% #% increased maximum energy shield minions deal #% increased damage minions have #% increased attack and cast speed minions have #% increased critical hit chance minions have #% increased critical damage bonus",
+    "mods": [
+      {
+        "key": "jw_es_max",
+        "label": "最大能量护盾提高 #%",
+        "label_en": "#% increased maximum Energy Shield",
+        "stat_id": "explicit.stat_2482852589",
+        "display": "最大能量护盾提高 ≥14%",
+        "min": 14,
+        "max": null
+      },
+      {
+        "key": "jw_min_dmg",
+        "label": "召唤物伤害提高 #%",
+        "label_en": "Minions deal #% increased Damage",
+        "stat_id": "explicit.stat_1589917703",
+        "display": "召唤物伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_min_spd",
+        "label": "召唤物攻速与施法速度提高 #%",
+        "label_en": "Minions have #% increased Attack and Cast Speed",
+        "stat_id": "explicit.stat_3091578504",
+        "display": "召唤物攻速与施法速度提高 ≥6%",
+        "min": 6,
+        "max": null
+      },
+      {
+        "key": "jw_min_crit",
+        "label": "召唤物暴击率提高 #%",
+        "label_en": "Minions have #% increased Critical Hit Chance",
+        "stat_id": "explicit.stat_491450213",
+        "display": "召唤物暴击率提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_min_cdmg",
+        "label": "召唤物暴击伤害加成提高 #%",
+        "label_en": "Minions have #% increased Critical Damage Bonus",
+        "stat_id": "explicit.stat_1854213750",
+        "display": "召唤物暴击伤害加成提高 ≥15%",
+        "min": 15,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_2482852589",
+                "value": {
+                  "min": 14
+                }
+              },
+              {
+                "id": "explicit.stat_1589917703",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_3091578504",
+                "value": {
+                  "min": 6
+                }
+              },
+              {
+                "id": "explicit.stat_491450213",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_1854213750",
+                "value": {
+                  "min": 15
+                }
+              }
+            ],
+            "value": {
+              "min": 3
+            }
+          }
+        ],
+        "type": "Sapphire"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 93,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:sap_es_defense",
+    "category": "jewel",
+    "subcategory": "Sapphire",
+    "subcategory_zh": "蓝玉珠宝",
+    "title": "蓝玉纯ES防御续航四选三",
+    "title_en": "Sapphire 3-of-4 ES Defense",
+    "subtitle": "最大ES+充能启动+充能速度+回蓝 4选3，CI流必备",
+    "tags": [
+      "蓝玉",
+      "ES充能",
+      "防御",
+      "4选3"
+    ],
+    "search_text": "jw:sap_es_defense sapphire sapphire 蓝玉珠宝 蓝玉纯es防御续航四选三 sapphire 3-of-4 es defense 最大es+充能启动+充能速度+回蓝 4选3，ci流必备 蓝玉 es充能 防御 4选3 最大能量护盾提高 #% 能量护盾开始充能加快 #% 能量护盾充能速度提高 #% 魔力回复速度提高 #% #% increased maximum energy shield #% faster start of energy shield recharge #% increased energy shield recharge rate #% increased mana regeneration rate",
+    "mods": [
+      {
+        "key": "jw_es_max",
+        "label": "最大能量护盾提高 #%",
+        "label_en": "#% increased maximum Energy Shield",
+        "stat_id": "explicit.stat_2482852589",
+        "display": "最大能量护盾提高 ≥14%",
+        "min": 14,
+        "max": null
+      },
+      {
+        "key": "jw_es_start",
+        "label": "能量护盾开始充能加快 #%",
+        "label_en": "#% faster start of Energy Shield Recharge",
+        "stat_id": "explicit.stat_1782086450",
+        "display": "能量护盾开始充能加快 ≥12%",
+        "min": 12,
+        "max": null
+      },
+      {
+        "key": "jw_es_rech",
+        "label": "能量护盾充能速度提高 #%",
+        "label_en": "#% increased Energy Shield Recharge Rate",
+        "stat_id": "explicit.stat_2339757871",
+        "display": "能量护盾充能速度提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_mana_regen",
+        "label": "魔力回复速度提高 #%",
+        "label_en": "#% increased Mana Regeneration Rate",
+        "stat_id": "explicit.stat_789117908",
+        "display": "魔力回复速度提高 ≥15%",
+        "min": 15,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_2482852589",
+                "value": {
+                  "min": 14
+                }
+              },
+              {
+                "id": "explicit.stat_1782086450",
+                "value": {
+                  "min": 12
+                }
+              },
+              {
+                "id": "explicit.stat_2339757871",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_789117908",
+                "value": {
+                  "min": 15
+                }
+              }
+            ],
+            "value": {
+              "min": 3
+            }
+          }
+        ],
+        "type": "Sapphire"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 88,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:rub_melee_crit",
+    "category": "jewel",
+    "subcategory": "Ruby",
+    "subcategory_zh": "红玉珠宝",
+    "title": "红玉近战双爆四选三",
+    "title_en": "Ruby 3-of-4 Melee Crit",
+    "subtitle": "近战伤+攻击暴击+攻击爆伤+攻速 4选3，高爆发近战",
+    "tags": [
+      "红玉",
+      "近战",
+      "双爆",
+      "4选3"
+    ],
+    "search_text": "jw:rub_melee_crit ruby ruby 红玉珠宝 红玉近战双爆四选三 ruby 3-of-4 melee crit 近战伤+攻击暴击+攻击爆伤+攻速 4选3，高爆发近战 红玉 近战 双爆 4选3 近战伤害提高 #% 攻击暴击率提高 #% 攻击暴击伤害加成提高 #% 攻击速度提高 #% #% increased melee damage #% increased critical hit chance for attacks #% increased critical damage bonus for attack damage #% increased attack speed",
+    "mods": [
+      {
+        "key": "jw_melee_dmg",
+        "label": "近战伤害提高 #%",
+        "label_en": "#% increased Melee Damage",
+        "stat_id": "explicit.stat_1002362373",
+        "display": "近战伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_atk_crit",
+        "label": "攻击暴击率提高 #%",
+        "label_en": "#% increased Critical Hit Chance for Attacks",
+        "stat_id": "explicit.stat_2194114101",
+        "display": "攻击暴击率提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_atk_cdmg",
+        "label": "攻击暴击伤害加成提高 #%",
+        "label_en": "#% increased Critical Damage Bonus for Attack Damage",
+        "stat_id": "explicit.stat_3714003708",
+        "display": "攻击暴击伤害加成提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_as",
+        "label": "攻击速度提高 #%",
+        "label_en": "#% increased Attack Speed",
+        "stat_id": "explicit.stat_681332047",
+        "display": "攻击速度提高 ≥5%",
+        "min": 5,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_1002362373",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_2194114101",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_3714003708",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_681332047",
+                "value": {
+                  "min": 5
+                }
+              }
+            ],
+            "value": {
+              "min": 3
+            }
+          }
+        ],
+        "type": "Ruby"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 94,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:rub_fire_rage",
+    "category": "jewel",
+    "subcategory": "Ruby",
+    "subcategory_zh": "红玉珠宝",
+    "title": "红玉火焰/怒火战士五选三",
+    "title_en": "Ruby 3-of-5 Fire & Rage",
+    "subtitle": "火焰伤+攻击伤+击中怒火+最大怒火+攻击爆伤 5选3",
+    "tags": [
+      "红玉",
+      "火焰",
+      "怒火",
+      "5选3"
+    ],
+    "search_text": "jw:rub_fire_rage ruby ruby 红玉珠宝 红玉火焰/怒火战士五选三 ruby 3-of-5 fire & rage 火焰伤+攻击伤+击中怒火+最大怒火+攻击爆伤 5选3 红玉 火焰 怒火 5选3 火焰伤害提高 #% 攻击伤害提高 #% 击中获得 # 点怒火 最大怒火 +# 攻击暴击伤害加成提高 #% #% increased fire damage #% increased attack damage gain # rage on hit # to maximum rage #% increased critical damage bonus for attack damage",
+    "mods": [
+      {
+        "key": "jw_fire_dmg",
+        "label": "火焰伤害提高 #%",
+        "label_en": "#% increased Fire Damage",
+        "stat_id": "explicit.stat_3962278098",
+        "display": "火焰伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_atk_dmg",
+        "label": "攻击伤害提高 #%",
+        "label_en": "#% increased Attack Damage",
+        "stat_id": "explicit.stat_2843214518",
+        "display": "攻击伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_rage_hit",
+        "label": "击中获得 # 点怒火",
+        "label_en": "Gain # Rage on Hit",
+        "stat_id": "explicit.stat_2258007247",
+        "display": "击中获得 ≥1 点怒火",
+        "min": 1,
+        "max": null
+      },
+      {
+        "key": "jw_max_rage",
+        "label": "最大怒火 +#",
+        "label_en": "# to Maximum Rage",
+        "stat_id": "explicit.stat_1181501418",
+        "display": "最大怒火 +≥3",
+        "min": 3,
+        "max": null
+      },
+      {
+        "key": "jw_atk_cdmg",
+        "label": "攻击暴击伤害加成提高 #%",
+        "label_en": "#% increased Critical Damage Bonus for Attack Damage",
+        "stat_id": "explicit.stat_3714003708",
+        "display": "攻击暴击伤害加成提高 ≥15%",
+        "min": 15,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_3962278098",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_2843214518",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_2258007247",
+                "value": {
+                  "min": 1
+                }
+              },
+              {
+                "id": "explicit.stat_1181501418",
+                "value": {
+                  "min": 3
+                }
+              },
+              {
+                "id": "explicit.stat_3714003708",
+                "value": {
+                  "min": 15
+                }
+              }
+            ],
+            "value": {
+              "min": 3
+            }
+          }
+        ],
+        "type": "Ruby"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 90,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:rub_armour_block",
+    "category": "jewel",
+    "subcategory": "Ruby",
+    "subcategory_zh": "红玉珠宝",
+    "title": "红玉护甲格挡防御四选三",
+    "title_en": "Ruby 3-of-4 Armour/Block",
+    "subtitle": "护甲+格挡几率+生命回复+物理伤 4选3，盾战硬核优选",
+    "tags": [
+      "红玉",
+      "护甲",
+      "格挡",
+      "4选3"
+    ],
+    "search_text": "jw:rub_armour_block ruby ruby 红玉珠宝 红玉护甲格挡防御四选三 ruby 3-of-4 armour/block 护甲+格挡几率+生命回复+物理伤 4选3，盾战硬核优选 红玉 护甲 格挡 4选3 护甲提高 #% 格挡几率提高 #% 生命回复速度提高 #% 全域物理伤害提高 #% #% increased armour #% increased block chance #% increased life regeneration rate #% increased global physical damage",
+    "mods": [
+      {
+        "key": "jw_armour",
+        "label": "护甲提高 #%",
+        "label_en": "#% increased Armour",
+        "stat_id": "explicit.stat_2866361420",
+        "display": "护甲提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_block",
+        "label": "格挡几率提高 #%",
+        "label_en": "#% increased Block chance",
+        "stat_id": "explicit.stat_4147897060",
+        "display": "格挡几率提高 ≥5%",
+        "min": 5,
+        "max": null
+      },
+      {
+        "key": "jw_life_regen",
+        "label": "生命回复速度提高 #%",
+        "label_en": "#% increased Life Regeneration rate",
+        "stat_id": "explicit.stat_44972811",
+        "display": "生命回复速度提高 ≥12%",
+        "min": 12,
+        "max": null
+      },
+      {
+        "key": "jw_phys_dmg",
+        "label": "全域物理伤害提高 #%",
+        "label_en": "#% increased Global Physical Damage",
+        "stat_id": "explicit.stat_1310194496",
+        "display": "全域物理伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_2866361420",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_4147897060",
+                "value": {
+                  "min": 5
+                }
+              },
+              {
+                "id": "explicit.stat_44972811",
+                "value": {
+                  "min": 12
+                }
+              },
+              {
+                "id": "explicit.stat_1310194496",
+                "value": {
+                  "min": 15
+                }
+              }
+            ],
+            "value": {
+              "min": 3
+            }
+          }
+        ],
+        "type": "Ruby"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 87,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:rub_phys_stun",
+    "category": "jewel",
+    "subcategory": "Ruby",
+    "subcategory_zh": "红玉珠宝",
+    "title": "红玉物理晕眩Boss向四选三",
+    "title_en": "Ruby 3-of-4 Phys/Stun/Boss",
+    "subtitle": "全域物理+近战伤+晕眩累积+对稀有/传奇增伤 4选3",
+    "tags": [
+      "红玉",
+      "物理",
+      "晕眩",
+      "攻坚"
+    ],
+    "search_text": "jw:rub_phys_stun ruby ruby 红玉珠宝 红玉物理晕眩boss向四选三 ruby 3-of-4 phys/stun/boss 全域物理+近战伤+晕眩累积+对稀有/传奇增伤 4选3 红玉 物理 晕眩 攻坚 全域物理伤害提高 #% 近战伤害提高 #% 晕眩累积提高 #% 对稀有和传奇敌人击中伤害提高 #% #% increased global physical damage #% increased melee damage #% increased stun buildup #% increased damage with hits against rare and unique enemies",
+    "mods": [
+      {
+        "key": "jw_phys_dmg",
+        "label": "全域物理伤害提高 #%",
+        "label_en": "#% increased Global Physical Damage",
+        "stat_id": "explicit.stat_1310194496",
+        "display": "全域物理伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_melee_dmg",
+        "label": "近战伤害提高 #%",
+        "label_en": "#% increased Melee Damage",
+        "stat_id": "explicit.stat_1002362373",
+        "display": "近战伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_stun_build",
+        "label": "晕眩累积提高 #%",
+        "label_en": "#% increased Stun Buildup",
+        "stat_id": "explicit.stat_239367161",
+        "display": "晕眩累积提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_rare_hit",
+        "label": "对稀有和传奇敌人击中伤害提高 #%",
+        "label_en": "#% increased Damage with Hits against Rare and Unique Enemies",
+        "stat_id": "explicit.stat_1852872083",
+        "display": "对稀有和传奇敌人击中伤害提高 ≥15%",
+        "min": 15,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_1310194496",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_1002362373",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_239367161",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_1852872083",
+                "value": {
+                  "min": 15
+                }
+              }
+            ],
+            "value": {
+              "min": 3
+            }
+          }
+        ],
+        "type": "Ruby"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 84,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:rub_sustain_tank",
+    "category": "jewel",
+    "subcategory": "Ruby",
+    "subcategory_zh": "红玉珠宝",
+    "title": "红玉续航生存四选三",
+    "title_en": "Ruby 3-of-4 Tank Sustain",
+    "subtitle": "护甲+格挡+击杀回血+最大怒火 4选3，稳刷攻坚",
+    "tags": [
+      "红玉",
+      "续航",
+      "击杀回血",
+      "格挡"
+    ],
+    "search_text": "jw:rub_sustain_tank ruby ruby 红玉珠宝 红玉续航生存四选三 ruby 3-of-4 tank sustain 护甲+格挡+击杀回血+最大怒火 4选3，稳刷攻坚 红玉 续航 击杀回血 格挡 护甲提高 #% 格挡几率提高 #% 击杀恢复 #% 最大生命 最大怒火 +# #% increased armour #% increased block chance recover #% of maximum life on kill # to maximum rage",
+    "mods": [
+      {
+        "key": "jw_armour",
+        "label": "护甲提高 #%",
+        "label_en": "#% increased Armour",
+        "stat_id": "explicit.stat_2866361420",
+        "display": "护甲提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "jw_block",
+        "label": "格挡几率提高 #%",
+        "label_en": "#% increased Block chance",
+        "stat_id": "explicit.stat_4147897060",
+        "display": "格挡几率提高 ≥5%",
+        "min": 5,
+        "max": null
+      },
+      {
+        "key": "jw_life_kill",
+        "label": "击杀恢复 #% 最大生命",
+        "label_en": "Recover #% of maximum Life on Kill",
+        "stat_id": "explicit.stat_2023107756",
+        "display": "击杀恢复 ≥2% 最大生命",
+        "min": 2,
+        "max": null
+      },
+      {
+        "key": "jw_max_rage",
+        "label": "最大怒火 +#",
+        "label_en": "# to Maximum Rage",
+        "stat_id": "explicit.stat_1181501418",
+        "display": "最大怒火 +≥3",
+        "min": 3,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_2866361420",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_4147897060",
+                "value": {
+                  "min": 5
+                }
+              },
+              {
+                "id": "explicit.stat_2023107756",
+                "value": {
+                  "min": 2
+                }
+              },
+              {
+                "id": "explicit.stat_1181501418",
+                "value": {
+                  "min": 3
+                }
+              }
+            ],
+            "value": {
+              "min": 3
+            }
+          }
+        ],
+        "type": "Ruby"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 81,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:tl_sap_lrg_es",
+    "category": "jewel",
+    "subcategory": "Time-Lost",
+    "subcategory_zh": "失落珠宝",
+    "title": "失落蓝玉·大范围ES+小天赋效果",
+    "title_en": "Time-Lost Sapphire Large ES",
+    "subtitle": "大范围 + 小天赋效果提高 + 小天赋额外最大ES，天价极品",
+    "tags": [
+      "失落",
+      "蓝玉",
+      "大范围",
+      "ES"
+    ],
+    "search_text": "jw:tl_sap_lrg_es time-lost sapphire time-lost 失落珠宝 失落蓝玉·大范围es+小天赋效果 time-lost sapphire large es 大范围 + 小天赋效果提高 + 小天赋额外最大es，天价极品 失落 蓝玉 大范围 es 范围升级为大型 范围内小天赋点效果提高 #% 范围内小天赋额外提供 #% 最大能量护盾 upgrades radius to large #% increased effect of small passive skills in radius small passive skills in radius also grant #% increased maximum energy shield",
+    "mods": [
+      {
+        "key": "tl_rad_lrg",
+        "label": "范围升级为大型",
+        "label_en": "Upgrades Radius to Large",
+        "stat_id": "explicit.stat_3891355829|2",
+        "display": "范围升级为大型",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "tl_small_eff",
+        "label": "范围内小天赋点效果提高 #%",
+        "label_en": "#% increased Effect of Small Passive Skills in Radius",
+        "stat_id": "explicit.stat_1060572482",
+        "display": "范围内小天赋点效果提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "tl_s_es",
+        "label": "范围内小天赋额外提供 #% 最大能量护盾",
+        "label_en": "Small Passive Skills in Radius also grant #% increased maximum Energy Shield",
+        "stat_id": "explicit.stat_3665922113",
+        "display": "范围内小天赋额外提供 ≥2% 最大能量护盾",
+        "min": 2,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_3891355829|2"
+              },
+              {
+                "id": "explicit.stat_1060572482",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_3665922113",
+                "value": {
+                  "min": 2
+                }
+              }
+            ]
+          }
+        ],
+        "type": "Time-Lost Sapphire"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 100,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:tl_sap_lrg_spell",
+    "category": "jewel",
+    "subcategory": "Time-Lost",
+    "subcategory_zh": "失落珠宝",
+    "title": "失落蓝玉·大范围法术/施法/法爆",
+    "title_en": "Time-Lost Sapphire Large Spell",
+    "subtitle": "大范围必带 + 范围内法伤/施法/法爆/召唤伤 4选2",
+    "tags": [
+      "失落",
+      "蓝玉",
+      "大范围",
+      "法术"
+    ],
+    "search_text": "jw:tl_sap_lrg_spell time-lost sapphire time-lost 失落珠宝 失落蓝玉·大范围法术/施法/法爆 time-lost sapphire large spell 大范围必带 + 范围内法伤/施法/法爆/召唤伤 4选2 失落 蓝玉 大范围 法术 范围升级为大型 范围内小天赋额外提供 #% 法术伤害 范围内核心天赋额外提供 #% 施法速度 范围内核心天赋额外提供 #% 法术暴击率 范围内小天赋额外提供召唤物 #% 伤害 upgrades radius to large small passive skills in radius also grant #% increased spell damage notable passive skills in radius also grant #% increased cast speed notable passive skills in radius also grant #% increased critical hit chance for spells small passive skills in radius also grant minions deal #% increased damage",
+    "mods": [
+      {
+        "key": "tl_rad_lrg",
+        "label": "范围升级为大型",
+        "label_en": "Upgrades Radius to Large",
+        "stat_id": "explicit.stat_3891355829|2",
+        "display": "范围升级为大型",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "tl_s_spell",
+        "label": "范围内小天赋额外提供 #% 法术伤害",
+        "label_en": "Small Passive Skills in Radius also grant #% increased Spell Damage",
+        "stat_id": "explicit.stat_1137305356",
+        "display": "范围内小天赋额外提供 ≥3% 法术伤害",
+        "min": 3,
+        "max": null
+      },
+      {
+        "key": "tl_n_cs",
+        "label": "范围内核心天赋额外提供 #% 施法速度",
+        "label_en": "Notable Passive Skills in Radius also grant #% increased Cast Speed",
+        "stat_id": "explicit.stat_1022759479",
+        "display": "范围内核心天赋额外提供 ≥3% 施法速度",
+        "min": 3,
+        "max": null
+      },
+      {
+        "key": "tl_n_scrit",
+        "label": "范围内核心天赋额外提供 #% 法术暴击率",
+        "label_en": "Notable Passive Skills in Radius also grant #% increased Critical Hit Chance for Spells",
+        "stat_id": "explicit.stat_2704905000",
+        "display": "范围内核心天赋额外提供 ≥8% 法术暴击率",
+        "min": 8,
+        "max": null
+      },
+      {
+        "key": "tl_s_min",
+        "label": "范围内小天赋额外提供召唤物 #% 伤害",
+        "label_en": "Small Passive Skills in Radius also grant Minions deal #% increased Damage",
+        "stat_id": "explicit.stat_2954360902",
+        "display": "范围内小天赋额外提供召唤物 ≥3% 伤害",
+        "min": 3,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_3891355829|2"
+              }
+            ]
+          },
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_1137305356",
+                "value": {
+                  "min": 3
+                }
+              },
+              {
+                "id": "explicit.stat_1022759479",
+                "value": {
+                  "min": 3
+                }
+              },
+              {
+                "id": "explicit.stat_2704905000",
+                "value": {
+                  "min": 8
+                }
+              },
+              {
+                "id": "explicit.stat_2954360902",
+                "value": {
+                  "min": 3
+                }
+              }
+            ],
+            "value": {
+              "min": 2
+            }
+          }
+        ],
+        "type": "Time-Lost Sapphire"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 96,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:tl_em_lrg_bow",
+    "category": "jewel",
+    "subcategory": "Time-Lost",
+    "subcategory_zh": "失落珠宝",
+    "title": "失落翠绿·大范围弓/投射/双爆",
+    "title_en": "Time-Lost Emerald Large Bow/Crit",
+    "subtitle": "大范围必带 + 范围内投射/弓/闪电/核心双爆攻速 5选2",
+    "tags": [
+      "失落",
+      "翠绿",
+      "大范围",
+      "弓系"
+    ],
+    "search_text": "jw:tl_em_lrg_bow time-lost emerald time-lost 失落珠宝 失落翠绿·大范围弓/投射/双爆 time-lost emerald large bow/crit 大范围必带 + 范围内投射/弓/闪电/核心双爆攻速 5选2 失落 翠绿 大范围 弓系 范围升级为大型 范围内小天赋额外提供 #% 投射物伤害 范围内小天赋额外提供 #% 弓类伤害 范围内小天赋额外提供 #% 闪电伤害 范围内核心天赋额外提供 #% 暴击伤害加成 范围内核心天赋额外提供 #% 攻击速度 upgrades radius to large small passive skills in radius also grant #% increased projectile damage small passive skills in radius also grant #% increased damage with bows small passive skills in radius also grant #% increased lightning damage notable passive skills in radius also grant #% increased critical damage bonus notable passive skills in radius also grant #% increased attack speed",
+    "mods": [
+      {
+        "key": "tl_rad_lrg",
+        "label": "范围升级为大型",
+        "label_en": "Upgrades Radius to Large",
+        "stat_id": "explicit.stat_3891355829|2",
+        "display": "范围升级为大型",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "tl_s_proj",
+        "label": "范围内小天赋额外提供 #% 投射物伤害",
+        "label_en": "Small Passive Skills in Radius also grant #% increased Projectile Damage",
+        "stat_id": "explicit.stat_455816363",
+        "display": "范围内小天赋额外提供 ≥3% 投射物伤害",
+        "min": 3,
+        "max": null
+      },
+      {
+        "key": "tl_s_bow",
+        "label": "范围内小天赋额外提供 #% 弓类伤害",
+        "label_en": "Small Passive Skills in Radius also grant #% increased Damage with Bows",
+        "stat_id": "explicit.stat_945774314",
+        "display": "范围内小天赋额外提供 ≥3% 弓类伤害",
+        "min": 3,
+        "max": null
+      },
+      {
+        "key": "tl_s_light",
+        "label": "范围内小天赋额外提供 #% 闪电伤害",
+        "label_en": "Small Passive Skills in Radius also grant #% increased Lightning Damage",
+        "stat_id": "explicit.stat_2768899959",
+        "display": "范围内小天赋额外提供 ≥3% 闪电伤害",
+        "min": 3,
+        "max": null
+      },
+      {
+        "key": "tl_n_cdmg",
+        "label": "范围内核心天赋额外提供 #% 暴击伤害加成",
+        "label_en": "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus",
+        "stat_id": "explicit.stat_2359002191",
+        "display": "范围内核心天赋额外提供 ≥8% 暴击伤害加成",
+        "min": 8,
+        "max": null
+      },
+      {
+        "key": "tl_n_as",
+        "label": "范围内核心天赋额外提供 #% 攻击速度",
+        "label_en": "Notable Passive Skills in Radius also grant #% increased Attack Speed",
+        "stat_id": "explicit.stat_2822644689",
+        "display": "范围内核心天赋额外提供 ≥3% 攻击速度",
+        "min": 3,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_3891355829|2"
+              }
+            ]
+          },
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_455816363",
+                "value": {
+                  "min": 3
+                }
+              },
+              {
+                "id": "explicit.stat_945774314",
+                "value": {
+                  "min": 3
+                }
+              },
+              {
+                "id": "explicit.stat_2768899959",
+                "value": {
+                  "min": 3
+                }
+              },
+              {
+                "id": "explicit.stat_2359002191",
+                "value": {
+                  "min": 8
+                }
+              },
+              {
+                "id": "explicit.stat_2822644689",
+                "value": {
+                  "min": 3
+                }
+              }
+            ],
+            "value": {
+              "min": 2
+            }
+          }
+        ],
+        "type": "Time-Lost Emerald"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 97,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:tl_rub_lrg_melee",
+    "category": "jewel",
+    "subcategory": "Time-Lost",
+    "subcategory_zh": "失落珠宝",
+    "title": "失落红玉·大范围近战/物理/爆伤",
+    "title_en": "Time-Lost Ruby Large Melee/Phys",
+    "subtitle": "大范围必带 + 范围内近战/物理/核心双爆攻速 4选2",
+    "tags": [
+      "失落",
+      "红玉",
+      "大范围",
+      "近战"
+    ],
+    "search_text": "jw:tl_rub_lrg_melee time-lost ruby time-lost 失落珠宝 失落红玉·大范围近战/物理/爆伤 time-lost ruby large melee/phys 大范围必带 + 范围内近战/物理/核心双爆攻速 4选2 失落 红玉 大范围 近战 范围升级为大型 范围内小天赋额外提供 #% 近战伤害 范围内小天赋额外提供 #% 全域物理伤害 范围内核心天赋额外提供 #% 暴击伤害加成 范围内核心天赋额外提供 #% 攻击速度 upgrades radius to large small passive skills in radius also grant #% increased melee damage small passive skills in radius also grant #% increased global physical damage notable passive skills in radius also grant #% increased critical damage bonus notable passive skills in radius also grant #% increased attack speed",
+    "mods": [
+      {
+        "key": "tl_rad_lrg",
+        "label": "范围升级为大型",
+        "label_en": "Upgrades Radius to Large",
+        "stat_id": "explicit.stat_3891355829|2",
+        "display": "范围升级为大型",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "tl_s_melee",
+        "label": "范围内小天赋额外提供 #% 近战伤害",
+        "label_en": "Small Passive Skills in Radius also grant #% increased Melee Damage",
+        "stat_id": "explicit.stat_1337740333",
+        "display": "范围内小天赋额外提供 ≥3% 近战伤害",
+        "min": 3,
+        "max": null
+      },
+      {
+        "key": "tl_s_phys",
+        "label": "范围内小天赋额外提供 #% 全域物理伤害",
+        "label_en": "Small Passive Skills in Radius also grant #% increased Global Physical Damage",
+        "stat_id": "explicit.stat_1417267954",
+        "display": "范围内小天赋额外提供 ≥3% 全域物理伤害",
+        "min": 3,
+        "max": null
+      },
+      {
+        "key": "tl_n_cdmg",
+        "label": "范围内核心天赋额外提供 #% 暴击伤害加成",
+        "label_en": "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus",
+        "stat_id": "explicit.stat_2359002191",
+        "display": "范围内核心天赋额外提供 ≥8% 暴击伤害加成",
+        "min": 8,
+        "max": null
+      },
+      {
+        "key": "tl_n_as",
+        "label": "范围内核心天赋额外提供 #% 攻击速度",
+        "label_en": "Notable Passive Skills in Radius also grant #% increased Attack Speed",
+        "stat_id": "explicit.stat_2822644689",
+        "display": "范围内核心天赋额外提供 ≥3% 攻击速度",
+        "min": 3,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_3891355829|2"
+              }
+            ]
+          },
+          {
+            "type": "count",
+            "filters": [
+              {
+                "id": "explicit.stat_1337740333",
+                "value": {
+                  "min": 3
+                }
+              },
+              {
+                "id": "explicit.stat_1417267954",
+                "value": {
+                  "min": 3
+                }
+              },
+              {
+                "id": "explicit.stat_2359002191",
+                "value": {
+                  "min": 8
+                }
+              },
+              {
+                "id": "explicit.stat_2822644689",
+                "value": {
+                  "min": 3
+                }
+              }
+            ],
+            "value": {
+              "min": 2
+            }
+          }
+        ],
+        "type": "Time-Lost Ruby"
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 93,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "jw:tl_any_med_eff",
+    "category": "jewel",
+    "subcategory": "Time-Lost",
+    "subcategory_zh": "失落珠宝",
+    "title": "失落通用·中范围+小天赋效果+核心暴击",
+    "title_en": "Time-Lost Any Medium + Effect",
+    "subtitle": "不限底材：中等范围 + 小天赋效果提高 + 核心暴击率",
+    "tags": [
+      "失落",
+      "中范围",
+      "小天赋效果",
+      "通用"
+    ],
+    "search_text": "jw:tl_any_med_eff time-lost 失落珠宝 失落通用·中范围+小天赋效果+核心暴击 time-lost any medium + effect 不限底材：中等范围 + 小天赋效果提高 + 核心暴击率 失落 中范围 小天赋效果 通用 范围升级为中等 范围内小天赋点效果提高 #% 范围内核心天赋额外提供 #% 暴击率 upgrades radius to medium #% increased effect of small passive skills in radius notable passive skills in radius also grant #% increased critical hit chance",
+    "mods": [
+      {
+        "key": "tl_rad_med",
+        "label": "范围升级为中等",
+        "label_en": "Upgrades Radius to Medium",
+        "stat_id": "explicit.stat_3891355829|1",
+        "display": "范围升级为中等",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "tl_small_eff",
+        "label": "范围内小天赋点效果提高 #%",
+        "label_en": "#% increased Effect of Small Passive Skills in Radius",
+        "stat_id": "explicit.stat_1060572482",
+        "display": "范围内小天赋点效果提高 ≥15%",
+        "min": 15,
+        "max": null
+      },
+      {
+        "key": "tl_n_crit",
+        "label": "范围内核心天赋额外提供 #% 暴击率",
+        "label_en": "Notable Passive Skills in Radius also grant #% increased Critical Hit Chance",
+        "stat_id": "explicit.stat_2077117738",
+        "display": "范围内核心天赋额外提供 ≥8% 暴击率",
+        "min": 8,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "jewel"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_3891355829|1"
+              },
+              {
+                "id": "explicit.stat_1060572482",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_2077117738",
+                "value": {
+                  "min": 8
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 85,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  }
+]

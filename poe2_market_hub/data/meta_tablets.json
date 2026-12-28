@@ -1,0 +1,1376 @@
+{
+  "bases": [
+    {
+      "index": 1,
+      "zh": "深渊",
+      "en": "Abyss",
+      "type_en": "Abyss Tablet",
+      "type_zh": "深渊石板"
+    },
+    {
+      "index": 2,
+      "zh": "裂隙",
+      "en": "Breach",
+      "type_en": "Breach Tablet",
+      "type_zh": "裂隙石板"
+    },
+    {
+      "index": 3,
+      "zh": "驱灵仪式",
+      "en": "Ritual",
+      "type_en": "Ritual Tablet",
+      "type_zh": "驱灵仪式石板"
+    },
+    {
+      "index": 4,
+      "zh": "先祖秘藏",
+      "en": "Expedition",
+      "type_en": "Expedition Tablet",
+      "type_zh": "先祖秘藏石板"
+    },
+    {
+      "index": 5,
+      "zh": "惊悸迷雾",
+      "en": "Delirium",
+      "type_en": "Delirium Tablet",
+      "type_zh": "惊悸迷雾石板"
+    },
+    {
+      "index": 6,
+      "zh": "霸主",
+      "en": "Overseer",
+      "type_en": "Overseer Tablet",
+      "type_zh": "霸主石板"
+    },
+    {
+      "index": 7,
+      "zh": "能量辐照",
+      "en": "Irradiated",
+      "type_en": "Irradiated Tablet",
+      "type_zh": "能量辐照石板"
+    },
+    {
+      "index": 8,
+      "zh": "神庙",
+      "en": "Temple",
+      "type_en": "Temple Tablet",
+      "type_zh": "神庙石板"
+    }
+  ],
+  "stats": [
+    {
+      "key": "e",
+      "stat_id": "explicit.stat_2065500219",
+      "label": "怪物效能",
+      "label_en": "Monsters have #% increased Effectiveness",
+      "patterns_zh": [
+        "怪物的效能提高 #%"
+      ],
+      "side": 1,
+      "group": "MapMonsterEffectiveness",
+      "min": 10,
+      "max": 15,
+      "inverse": false
+    },
+    {
+      "key": "r",
+      "stat_id": "explicit.stat_3793155082",
+      "label": "稀有怪物数量",
+      "label_en": "Map has #% increased number of Rare Monsters",
+      "patterns_zh": [
+        "地图内稀有怪物数量提高 #%"
+      ],
+      "side": 1,
+      "group": "MapRarePackIncrease",
+      "min": 25,
+      "max": 35,
+      "inverse": false
+    },
+    {
+      "key": "p",
+      "stat_id": "explicit.stat_2017682521",
+      "label": "怪物群规模",
+      "label_en": "#% increased Pack Size in Map",
+      "patterns_zh": [
+        "地图内怪物群规模提高 #%"
+      ],
+      "side": 1,
+      "group": "MapPackSizeIncrease",
+      "min": 5,
+      "max": 7,
+      "inverse": false
+    },
+    {
+      "key": "i",
+      "stat_id": "explicit.stat_2306002879",
+      "label": "物品稀有度",
+      "label_en": "#% increased Rarity of Items found in Map",
+      "patterns_zh": [
+        "地图内获取物品的稀有度提高 #%"
+      ],
+      "side": 1,
+      "group": "MapDroppedItemRarityIncrease",
+      "min": 8,
+      "max": 12,
+      "inverse": false
+    },
+    {
+      "key": "m",
+      "stat_id": "explicit.stat_4142653832",
+      "label": "怪物稀有度",
+      "label_en": "Map has #% increased Monster Rarity",
+      "patterns_zh": [
+        "地图上的怪物稀有度提高 #%"
+      ],
+      "side": 1,
+      "group": "MapMonsterRarityIncrease",
+      "min": 15,
+      "max": 20,
+      "inverse": false
+    },
+    {
+      "key": "x",
+      "stat_id": "explicit.stat_57434274",
+      "label": "经验值获取",
+      "label_en": "#% increased Experience gain in Map",
+      "patterns_zh": [
+        "地图内的经验值获取提高 #%"
+      ],
+      "side": 1,
+      "group": "MapExperienceGainIncrease",
+      "min": 12,
+      "max": 18,
+      "inverse": false
+    },
+    {
+      "key": "g",
+      "stat_id": "explicit.stat_1276056105",
+      "label": "金币数量",
+      "label_en": "#% increased Gold found in Map (Gold Piles)",
+      "patterns_zh": [
+        "地图内找到的金币数量提高 #%"
+      ],
+      "side": 1,
+      "group": "MapDroppedGoldIncrease",
+      "min": 25,
+      "max": 35,
+      "inverse": false
+    },
+    {
+      "key": "a",
+      "stat_id": "explicit.stat_243380454",
+      "label": "深渊额外稀有怪物",
+      "label_en": "# additional Rare Monsters are spawned from Abysses in Map",
+      "patterns_zh": [
+        "地图中的深渊额外生成 # 个稀有怪物"
+      ],
+      "side": 2,
+      "group": "AbyssRareMonsterIncrease",
+      "min": 2,
+      "max": 3,
+      "inverse": false
+    },
+    {
+      "key": "d",
+      "stat_id": "explicit.stat_4256531808",
+      "label": "深渊巨坑获得奖励的几率",
+      "label_en": "Abyss Pits in Map are twice as likely to have Rewards",
+      "patterns_zh": [
+        "地图中的深渊巨坑有双倍几率有奖励"
+      ],
+      "side": 2,
+      "group": "AbyssIncreasedRewards",
+      "min": 1,
+      "max": 1,
+      "inverse": false
+    },
+    {
+      "key": "f",
+      "stat_id": "explicit.stat_1210760818",
+      "label": "裂隙怪物群规模",
+      "label_en": "Breaches in Map have #% increased Pack Size",
+      "patterns_zh": [
+        "地图裂隙中的怪物群落规模提高 #%"
+      ],
+      "side": 2,
+      "group": "BreachMonsterQuantity",
+      "min": 5,
+      "max": 15,
+      "inverse": false
+    },
+    {
+      "key": "t",
+      "stat_id": "explicit.stat_4219853180",
+      "label": "恩典为预兆的几率",
+      "label_en": "Ritual Favours in Map have #% increased chance to be Omens",
+      "patterns_zh": [
+        "地图内驱灵恩典为预兆的几率提高 #%"
+      ],
+      "side": 2,
+      "group": "RitualOmenChance",
+      "min": 35,
+      "max": 70,
+      "inverse": false
+    },
+    {
+      "key": "u",
+      "stat_id": "explicit.stat_120737942",
+      "label": "额外重置恩典",
+      "label_en": "Ritual Altars in Map allow rerolling Favours an additional time",
+      "patterns_zh": [
+        "地图内的驱灵祭坛可以额外重置恩典 # 次"
+      ],
+      "side": 2,
+      "group": "RitualAdditionalReroll",
+      "min": 1,
+      "max": 3,
+      "inverse": false
+    },
+    {
+      "key": "v",
+      "stat_id": "explicit.stat_159726667",
+      "label": "献祭提供的贡品",
+      "label_en": "Monsters Sacrificed at Ritual Altars in Map grant #% increased Tribute",
+      "patterns_zh": [
+        "地图内在驱灵祭坛献祭怪物提供的贡品提高 #%"
+      ],
+      "side": 2,
+      "group": "RitualTributeIncrease",
+      "min": 18,
+      "max": 30,
+      "inverse": false
+    },
+    {
+      "key": "z",
+      "stat_id": "explicit.stat_1640965354",
+      "label": "符文怪物标记数量",
+      "label_en": "Map contains #% increased number of Runic Monster Markers",
+      "patterns_zh": [
+        "地图内符文怪物标记的数量提高 #%"
+      ],
+      "side": 2,
+      "group": "ExpeditionRunicMonsters",
+      "min": 15,
+      "max": 25,
+      "inverse": false
+    },
+    {
+      "key": "j",
+      "stat_id": "explicit.stat_900933517",
+      "label": "破溃之镜碎片",
+      "label_en": "Delirium Fog in Map spawns #% increased Mirror Shards",
+      "patterns_zh": [
+        "地图中的惊悸迷雾生成的破溃之镜碎片提高 #%"
+      ],
+      "side": 2,
+      "group": "DeliriumAdditionalShardsChance",
+      "min": 12,
+      "max": 26,
+      "inverse": false
+    },
+    {
+      "key": "o",
+      "stat_id": "explicit.stat_3119172063",
+      "label": "首领掉落物品数量",
+      "label_en": "#% increased Quantity of Items dropped by Map Bosses",
+      "patterns_zh": [
+        "地图首领掉落的物品数量提高 #%"
+      ],
+      "side": 2,
+      "group": "MapBossQuantity",
+      "min": 13,
+      "max": 20,
+      "inverse": false
+    },
+    {
+      "key": "q",
+      "stat_id": "explicit.stat_2890355696",
+      "label": "额外出现四个深渊的几率",
+      "label_en": "Map has #% chance to contain four additional Abysses",
+      "patterns_zh": [
+        "地图有 #% 的几率额外包含四个深渊"
+      ],
+      "side": 2,
+      "group": "Abyss4AdditionalChance",
+      "min": 20,
+      "max": 40,
+      "inverse": false
+    },
+    {
+      "key": "n",
+      "stat_id": "explicit.stat_944630113",
+      "label": "深渊生成怪物数量",
+      "label_en": "Abysses in Map spawn #% increased Monsters",
+      "patterns_zh": [
+        "地图中的深渊生成的怪物数量提高 #%"
+      ],
+      "side": 2,
+      "group": "AbyssMonsterIncrease",
+      "min": 20,
+      "max": 30,
+      "inverse": false
+    },
+    {
+      "key": "c",
+      "stat_id": "explicit.stat_1710200734",
+      "label": "深渊掉落渎灵通货几率",
+      "label_en": "#% increased chance for Desecrated Currency from Abysses in Map",
+      "patterns_zh": [
+        "地图中的深渊掉落渎灵通货的几率提高 #%"
+      ],
+      "side": 2,
+      "group": "AbyssExtraTickets",
+      "min": 20,
+      "max": 30,
+      "inverse": false
+    },
+    {
+      "key": "L",
+      "stat_id": "explicit.stat_1083387327",
+      "label": "符文怪物掉落日志数量",
+      "label_en": "#% increased Quantity of Expedition Logbooks dropped by Runic Monsters in Map",
+      "patterns_zh": [
+        "地图内的符文怪物掉落的先祖秘藏日志数量提高 #%"
+      ],
+      "side": 2,
+      "group": "ExpeditionLogbookIncrease",
+      "min": 15,
+      "max": 25,
+      "inverse": false
+    },
+    {
+      "key": "D",
+      "stat_id": "explicit.stat_779964546",
+      "label": "复制符文怪物的溢出几率",
+      "label_en": "Expeditions have +#% Surpassing chance to Duplicate Runic Monsters in Map",
+      "patterns_zh": [
+        "地图内的先祖秘藏有 +#% 的溢出几率复制符文怪物"
+      ],
+      "side": 2,
+      "group": "ExpeditionChanceForTwinnedElites",
+      "min": 30,
+      "max": 40,
+      "inverse": false
+    },
+    {
+      "key": "F",
+      "stat_id": "explicit.stat_551040294",
+      "label": "破溃之镜数量",
+      "label_en": "Delirium Fog in Map spawns #% increased Fracturing Mirrors",
+      "patterns_zh": [
+        "地图内的惊悸迷雾生成的破溃之镜数量提高 #%"
+      ],
+      "side": 2,
+      "group": "DeliriumDoodadsIncrease",
+      "min": 15,
+      "max": 30,
+      "inverse": false
+    },
+    {
+      "key": "G",
+      "stat_id": "explicit.stat_3465791711",
+      "label": "迷雾怪物群规模",
+      "label_en": "Delirium Monsters in Map have #% increased Pack Size",
+      "patterns_zh": [
+        "地图内惊悸迷雾怪物的怪物群规模提高 #%"
+      ],
+      "side": 2,
+      "group": "DeliriumPackSizeIncrease",
+      "min": 15,
+      "max": 30,
+      "inverse": false
+    },
+    {
+      "key": "V",
+      "stat_id": "explicit.stat_3653794255",
+      "label": "额外维金残片的溢出几率",
+      "label_en": "Expeditions have +#% Surpassing chance to contain an additional Verisium Remnant",
+      "patterns_zh": [
+        "先祖秘藏有 +#% 的溢出几率包含一个额外的维金残片"
+      ],
+      "side": 2,
+      "group": "ExpeditionChanceForVerisiumRemnant",
+      "min": 30,
+      "max": 40,
+      "inverse": false
+    },
+    {
+      "key": "O",
+      "stat_id": "explicit.stat_3871299443",
+      "label": "残片添加额外符文词缀几率",
+      "label_en": "Verisium Remnants have +#% chance to add an additional Runic Modifier in Map",
+      "patterns_zh": [
+        "地图内的维金残片有 +#% 的几率添加一个额外的符文词缀"
+      ],
+      "side": 2,
+      "group": "Expedition2RunicModPassoverChance",
+      "min": 25,
+      "max": 35,
+      "inverse": false
+    },
+    {
+      "key": "U",
+      "stat_id": "explicit.stat_2282052746",
+      "label": "重置恩典消耗的贡品降低",
+      "label_en": "Rerolling Favours at Ritual Altars in Map costs #% increased Tribute",
+      "patterns_zh": [
+        "地图内在驱灵祭坛重置恩典消耗的贡品降低 #%"
+      ],
+      "side": 2,
+      "group": "RitualRerollCostIncrease",
+      "min": 20,
+      "max": 30,
+      "inverse": true
+    },
+    {
+      "key": "A",
+      "stat_id": "explicit.stat_3762913035",
+      "label": "不稳定裂隙稳定时额外稀有怪物",
+      "label_en": "Unstable Breaches in Map spawn an additional Rare Monster when Stabilised",
+      "patterns_zh": [
+        "地图中的不稳定裂隙在稳定时会生成 # 个额外的稀有怪物",
+        "地图中的不稳定裂隙在稳定时会生成一个额外的稀有怪物"
+      ],
+      "side": 2,
+      "group": "BreachAdditionalRares",
+      "min": 1,
+      "max": 2,
+      "inverse": false
+    },
+    {
+      "key": "B",
+      "stat_id": "explicit.stat_2895378479",
+      "label": "稀有裂隙怪物效能",
+      "label_en": "#% increased Effectiveness of Rare Breach Monsters in Map",
+      "patterns_zh": [
+        "地图中稀有裂隙怪物的效能提高 #%"
+      ],
+      "side": 2,
+      "group": "BreachRareMonsterPotency",
+      "min": 5,
+      "max": 20,
+      "inverse": false
+    },
+    {
+      "key": "C",
+      "stat_id": "explicit.stat_1940774881",
+      "label": "灯塔额外水晶几率",
+      "label_en": "#% chance to gain an additional Crystal from Vaal Beacons in Map",
+      "patterns_zh": [
+        "有 #% 的几率从地图中的瓦尔灯塔获得一个额外的水晶"
+      ],
+      "side": 2,
+      "group": "IncursionTokenChance",
+      "min": 5,
+      "max": 10,
+      "inverse": false
+    },
+    {
+      "key": "S",
+      "stat_id": "explicit.stat_2162684861",
+      "label": "额外精华（后缀）",
+      "label_en": "Map contains an additional Essence",
+      "patterns_zh": [
+        "地图包含 # 个额外的精华",
+        "地图包含一个额外的精华"
+      ],
+      "side": 2,
+      "group": "MapBossAdditionalEssence",
+      "min": 1,
+      "max": 2,
+      "inverse": false
+    },
+    {
+      "key": "Y",
+      "stat_id": "explicit.stat_775597083",
+      "label": "额外阿兹莫里之灵（后缀）",
+      "label_en": "Map contains an additional Azmeri Spirit",
+      "patterns_zh": [
+        "地图包含 # 个额外的阿兹莫里之灵",
+        "地图包含一个额外的阿兹莫里之灵"
+      ],
+      "side": 2,
+      "group": "MapBossAdditionalSpirit",
+      "min": 1,
+      "max": 2,
+      "inverse": false
+    },
+    {
+      "key": "T",
+      "stat_id": "explicit.stat_395808938",
+      "label": "额外精华（前缀）",
+      "label_en": "Map contains an additional Essence",
+      "patterns_zh": [
+        "地图包含一个额外的精华"
+      ],
+      "side": 1,
+      "group": "MapAdditionalEssence",
+      "min": 1,
+      "max": 1,
+      "inverse": false
+    },
+    {
+      "key": "K",
+      "stat_id": "explicit.stat_358129101",
+      "label": "额外阿兹莫里之灵（前缀）",
+      "label_en": "Map contains # additional Azmeri Spirit",
+      "patterns_zh": [
+        "地图包含 # 个额外的阿兹莫里之灵"
+      ],
+      "side": 1,
+      "group": "MapAdditionalAzmeriWisp",
+      "min": 1,
+      "max": 1,
+      "inverse": false
+    },
+    {
+      "key": "R",
+      "stat_id": "explicit.stat_4255069232",
+      "label": "首领掉落物品稀有度",
+      "label_en": "#% increased Rarity of Items dropped by Map Bosses",
+      "patterns_zh": [
+        "地图首领掉落的物品稀有度提高 #%"
+      ],
+      "side": 2,
+      "group": "MapBossRarity",
+      "min": 35,
+      "max": 60,
+      "inverse": false
+    },
+    {
+      "key": "H",
+      "stat_id": "explicit.stat_472809816",
+      "label": "孕育赠礼掉落数量",
+      "label_en": "#% increased Quantity of Wombgifts found in Map",
+      "patterns_zh": [
+        "地图中孕育赠礼的掉落数量提高 #%"
+      ],
+      "side": 2,
+      "group": "BreachWombgiftQuantity",
+      "min": 30,
+      "max": 60,
+      "inverse": false
+    },
+    {
+      "key": "W",
+      "stat_id": "explicit.stat_3836551197",
+      "label": "梦魇拟像裂片堆叠数量",
+      "label_en": "#% increased Stack size of Simulacrum Splinters found in Map",
+      "patterns_zh": [
+        "地图内的梦魇拟像裂片堆叠数量提高 #%"
+      ],
+      "side": 2,
+      "group": "DeliriumMonsterSplinterIncrease",
+      "min": 15,
+      "max": 30,
+      "inverse": false
+    },
+    {
+      "key": "I",
+      "stat_id": "explicit.stat_588512487",
+      "label": "额外随机地图词缀",
+      "label_en": "Map has # additional random Modifier",
+      "patterns_zh": [
+        "地图拥有 # 个额外的随机词缀"
+      ],
+      "side": 2,
+      "group": "MapAdditionalModifier",
+      "min": 1,
+      "max": 1,
+      "inverse": false
+    },
+    {
+      "key": "P",
+      "stat_id": "explicit.stat_3371085671",
+      "label": "传奇怪物额外稀有词缀",
+      "label_en": "Unique Monsters have # additional Rare Modifier",
+      "patterns_zh": [
+        "传奇怪物额外具有 # 个稀有词缀"
+      ],
+      "side": 2,
+      "group": "MapAdditionalUniqueMonsterModifier",
+      "min": 1,
+      "max": 1,
+      "inverse": false
+    },
+    {
+      "key": "N",
+      "stat_id": "explicit.stat_1070816711",
+      "label": "额外深渊",
+      "label_en": "Map contains an additional Abyss",
+      "patterns_zh": [
+        "地图额外包含一个深渊"
+      ],
+      "side": 2,
+      "group": "AbyssAdditionalChance",
+      "min": 1,
+      "max": 1,
+      "inverse": false
+    },
+    {
+      "key": "Z",
+      "stat_id": "explicit.stat_2778285247",
+      "label": "虫巢之血掉落数量",
+      "label_en": "#% increased Quantity of Hiveblood found in Map",
+      "patterns_zh": [
+        "地图中虫巢之血的掉落数量提高 #%"
+      ],
+      "side": 2,
+      "group": "BreachHivebloodQuantity",
+      "min": 30,
+      "max": 60,
+      "inverse": false
+    },
+    {
+      "key": "M",
+      "stat_id": "explicit.stat_890040946",
+      "label": "灯塔附近怪物群规模",
+      "label_en": "#% increased Pack Size for Monsters around Vaal Beacons in Map",
+      "patterns_zh": [
+        "地图中的瓦尔灯塔附近的怪物群落规模提高 #%"
+      ],
+      "side": 2,
+      "group": "IncursionPackSize",
+      "min": 10,
+      "max": 30,
+      "inverse": false
+    },
+    {
+      "key": "X",
+      "stat_id": "explicit.stat_3550168289",
+      "label": "额外盗贼流放者",
+      "label_en": "Map is inhabited by # additional Rogue Exile",
+      "patterns_zh": [
+        "地图内会出现 # 个额外的盗贼流放者"
+      ],
+      "side": 1,
+      "group": "MapAdditionalExile",
+      "min": 1,
+      "max": 1,
+      "inverse": false
+    },
+    {
+      "key": "Q",
+      "stat_id": "explicit.stat_3294218801",
+      "label": "灯塔附近额外怪物群",
+      "label_en": "# extra pack of Monsters around Vaal Beacons in Map",
+      "patterns_zh": [
+        "地图中的瓦尔灯塔附近出现 # 个额外怪物群落"
+      ],
+      "side": 2,
+      "group": "IncursionExtraPacks",
+      "min": 1,
+      "max": 1,
+      "inverse": false
+    },
+    {
+      "key": "h",
+      "stat_id": "explicit.stat_1345835998",
+      "label": "延时恩典消耗的贡品降低",
+      "label_en": "Deferring Favours at Ritual Altars in Map costs #% increased Tribute",
+      "patterns_zh": [
+        "地图内在驱灵祭坛延时恩典消耗的贡品降低 #%"
+      ],
+      "side": 2,
+      "group": "RitualDeferCostIncrease",
+      "min": 20,
+      "max": 30,
+      "inverse": true
+    },
+    {
+      "key": "l",
+      "stat_id": "explicit.stat_937291386",
+      "label": "重置不消耗贡品几率",
+      "label_en": "Favours Rerolled at Ritual Altars in Map have #% chance to cost no Tribute",
+      "patterns_zh": [
+        "地图内在驱灵祭坛重置恩典有 #% 几率不消耗贡品"
+      ],
+      "side": 2,
+      "group": "RitualChanceForNoCost",
+      "min": 3,
+      "max": 6,
+      "inverse": false
+    },
+    {
+      "key": "s",
+      "stat_id": "explicit.stat_3520418269",
+      "label": "残片怪物掉落维金数量",
+      "label_en": "Monsters from Verisium Remnants drop #% increased Verisium",
+      "patterns_zh": [
+        "维金残片生成的怪物掉落的维金数量提高 #%"
+      ],
+      "side": 2,
+      "group": "ExpeditionIncreasedVerisium",
+      "min": 15,
+      "max": 25,
+      "inverse": false
+    },
+    {
+      "key": "y",
+      "stat_id": "explicit.stat_1109460697",
+      "label": "额外维金哨兵",
+      "label_en": "Expeditions contain 1 Additional Verisium Sentry in Map",
+      "patterns_zh": [
+        "地图内的先祖秘藏额外包含 # 个维金哨兵"
+      ],
+      "side": 2,
+      "group": "ExpeditionAdditionalSentinels",
+      "min": 1,
+      "max": 2,
+      "inverse": false
+    },
+    {
+      "key": "k",
+      "stat_id": "explicit.stat_1183698646",
+      "label": "坚冰包裹的首领",
+      "label_en": "Expeditions contain 1 Additional Boss encased in ice in Map",
+      "patterns_zh": [
+        "地图内的先祖秘藏额外包含 # 个被坚冰包裹的首领"
+      ],
+      "side": 2,
+      "group": "ExpeditionFrozenBosses",
+      "min": 1,
+      "max": 1,
+      "inverse": false
+    },
+    {
+      "key": "w",
+      "stat_id": "explicit.stat_1769611692",
+      "label": "玩家亢奋度",
+      "label_en": "Delirium Fog in Map applies #% increased Deliriousness to Players",
+      "patterns_zh": [
+        "地图中的惊悸迷雾使玩家的亢奋度提高 #%"
+      ],
+      "side": 2,
+      "group": "DeliriumDifficultyIncrease",
+      "min": 15,
+      "max": 30,
+      "inverse": false
+    },
+    {
+      "key": "b",
+      "stat_id": "explicit.stat_664606484",
+      "label": "每关闭一个巨坑的深渊怪物效能",
+      "label_en": "Abyssal Monsters have #% increased Effectiveness for each closed Pit, up to 100%",
+      "patterns_zh": [
+        "每关闭一个巨坑，深渊怪物的效能提高 #%，最高可达 100%"
+      ],
+      "side": 2,
+      "group": "AbyssEnhancedMonstersPerChasm",
+      "min": 8,
+      "max": 12,
+      "inverse": false
+    },
+    {
+      "key": "0",
+      "stat_id": "explicit.stat_3873704640",
+      "label": "魔法怪物数量",
+      "label_en": "Map has #% increased Magic Monsters",
+      "patterns_zh": [
+        "地图内魔法怪物数量提高 #%"
+      ],
+      "side": 1,
+      "group": "MapMagicPackIncrease",
+      "min": 30,
+      "max": 40,
+      "inverse": false
+    },
+    {
+      "key": "1",
+      "stat_id": "explicit.stat_231864447",
+      "label": "额外稀有宝箱",
+      "label_en": "Map contains an additional Rare Chest",
+      "patterns_zh": [
+        "地图包含 # 个额外的稀有宝箱"
+      ],
+      "side": 1,
+      "group": "MapAdditionalChests",
+      "min": 2,
+      "max": 3,
+      "inverse": false
+    },
+    {
+      "key": "2",
+      "stat_id": "explicit.stat_2777224821",
+      "label": "引路石数量",
+      "label_en": "#% increased Quantity of Waystones found in Map",
+      "patterns_zh": [
+        "地图内找到的引路石数量提高 #%"
+      ],
+      "side": 2,
+      "group": "MapDroppedMapsIncrease",
+      "min": 30,
+      "max": 40,
+      "inverse": false
+    },
+    {
+      "key": "3",
+      "stat_id": "explicit.stat_689816330",
+      "label": "出现神龛几率",
+      "label_en": "Map has #% increased chance to contain Shrines",
+      "patterns_zh": [
+        "地图包含神龛的几率提高 #%"
+      ],
+      "side": 2,
+      "group": "MapAdditionalShrine",
+      "min": 70,
+      "max": 100,
+      "inverse": false
+    },
+    {
+      "key": "4",
+      "stat_id": "explicit.stat_1468737867",
+      "label": "额外神龛",
+      "label_en": "Map contains an additional Shrine",
+      "patterns_zh": [
+        "地图包含一个额外的神龛"
+      ],
+      "side": 2,
+      "group": "MapAdditionalShrine",
+      "min": 1,
+      "max": 1,
+      "inverse": false
+    },
+    {
+      "key": "5",
+      "stat_id": "explicit.stat_4279535856",
+      "label": "出现保险箱几率",
+      "label_en": "Map has #% increased chance to contain Strongboxes",
+      "patterns_zh": [
+        "地图包含保险箱的几率提高 #%"
+      ],
+      "side": 2,
+      "group": "MapAdditionalStrongbox",
+      "min": 70,
+      "max": 100,
+      "inverse": false
+    },
+    {
+      "key": "6",
+      "stat_id": "explicit.stat_3240183538",
+      "label": "额外保险箱",
+      "label_en": "Map contains # additional Strongboxes",
+      "patterns_zh": [
+        "地图包含一个额外的保险箱"
+      ],
+      "side": 2,
+      "group": "MapAdditionalStrongbox",
+      "min": 1,
+      "max": 1,
+      "inverse": false
+    },
+    {
+      "key": "7",
+      "stat_id": "explicit.stat_1825943485",
+      "label": "出现精华几率",
+      "label_en": "Map has #% increased chance to contain Essences",
+      "patterns_zh": [
+        "地图包含精华的几率提高 #%"
+      ],
+      "side": 2,
+      "group": "MapAdditionalEssence",
+      "min": 70,
+      "max": 100,
+      "inverse": false
+    },
+    {
+      "key": "8",
+      "stat_id": "explicit.stat_3815617979",
+      "label": "出现阿兹莫里之灵几率",
+      "label_en": "Map has #% increased chance to contain Azmeri Spirits",
+      "patterns_zh": [
+        "地图有阿兹莫里之灵的几率提高 #%"
+      ],
+      "side": 2,
+      "group": "MapAdditionalSpirit",
+      "min": 70,
+      "max": 100,
+      "inverse": false
+    },
+    {
+      "key": "9",
+      "stat_id": "explicit.stat_1352729973",
+      "label": "出现盗贼流放者几率",
+      "label_en": "Map has #% increased chance to contain Rogue Exiles",
+      "patterns_zh": [
+        "地图有盗贼流放者的几率提高 #%"
+      ],
+      "side": 2,
+      "group": "MapAdditionalExile",
+      "min": 70,
+      "max": 100,
+      "inverse": false
+    },
+    {
+      "key": "_",
+      "stat_id": "explicit.stat_2839545956",
+      "label": "额外召唤法阵",
+      "label_en": "Map contains an additional Summoning Circle",
+      "patterns_zh": [
+        "地图包含一个额外的召唤法阵"
+      ],
+      "side": 1,
+      "group": "MapAdditionalStoneCircle",
+      "min": 1,
+      "max": 1,
+      "inverse": false
+    },
+    {
+      "key": "~",
+      "stat_id": "explicit.stat_267210597",
+      "label": "出现召唤法阵几率",
+      "label_en": "Map has #% increased chance to contain a Summoning Circle",
+      "patterns_zh": [
+        "地图包含召唤法阵的几率提高 #%"
+      ],
+      "side": 2,
+      "group": "MapAdditionalStoneCircle",
+      "min": 70,
+      "max": 100,
+      "inverse": false
+    },
+    {
+      "key": "深",
+      "stat_id": "explicit.stat_2722831300",
+      "label": "通往绝望深渊几率",
+      "label_en": "Abysses in Map have #% increased chance to lead to an Abyssal Depths",
+      "patterns_zh": [
+        "地图中的深渊通往绝望深渊的几率提高 #%"
+      ],
+      "side": 2,
+      "group": "AbyssDepthsChance",
+      "min": 10,
+      "max": 20,
+      "inverse": false
+    },
+    {
+      "key": "渊",
+      "stat_id": "explicit.stat_2789248444",
+      "label": "深渊怪物带深渊词缀的几率",
+      "label_en": "#% increased chance for Abyssal monsters in Map to have Abyssal Modifiers",
+      "patterns_zh": [
+        "地图中的深渊怪物带有深渊词缀的几率提高 #%"
+      ],
+      "side": 2,
+      "group": "AbyssExtraModifiers",
+      "min": 20,
+      "max": 30,
+      "inverse": false
+    },
+    {
+      "key": "赠",
+      "stat_id": "explicit.stat_2889272422",
+      "label": "孕育赠礼高一级几率",
+      "label_en": "Wombgifts have #% chance to drop one Level higher in Map",
+      "patterns_zh": [
+        "地图中掉落的孕育赠礼有 #% 的几率高一级"
+      ],
+      "side": 2,
+      "group": "BreachWombgiftLevelChance",
+      "min": 10,
+      "max": 30,
+      "inverse": false
+    },
+    {
+      "key": "弗",
+      "stat_id": "explicit.stat_2433436306",
+      "label": "不稳定裂隙出现弗伦几率",
+      "label_en": "Unstable Breaches in Map have #% increased chance to contain Vruun, Marshal of Xesht",
+      "patterns_zh": [
+        "地图中的不稳定裂隙包含薛斯的元帅弗伦的几率提高 #%"
+      ],
+      "side": 2,
+      "group": "BreachBossChance",
+      "min": 20,
+      "max": 50,
+      "inverse": false
+    },
+    {
+      "key": "延",
+      "stat_id": "explicit.stat_28208665",
+      "label": "延时恩典重现速度",
+      "label_en": "Favours Deferred at Ritual Altars in Map reappear #% sooner",
+      "patterns_zh": [
+        "地图内驱灵祭坛上延时的恩典重现速度加快 #%"
+      ],
+      "side": 2,
+      "group": "RitualDeferSpeed",
+      "min": 25,
+      "max": 40,
+      "inverse": false
+    },
+    {
+      "key": "蓝",
+      "stat_id": "explicit.stat_1031644647",
+      "label": "祭坛再生魔法怪物几率",
+      "label_en": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Magic",
+      "patterns_zh": [
+        "地图内驱灵祭坛再生怪物为魔法怪物的几率提高 #%"
+      ],
+      "side": 2,
+      "group": "RitualRareMonsters",
+      "min": 35,
+      "max": 70,
+      "inverse": false
+    },
+    {
+      "key": "金",
+      "stat_id": "explicit.stat_3979184174",
+      "label": "祭坛再生稀有怪物几率",
+      "label_en": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare",
+      "patterns_zh": [
+        "地图内的驱灵祭坛再生怪物为稀有怪物的几率提高 #%"
+      ],
+      "side": 2,
+      "group": "RitualMagicMonsters",
+      "min": 25,
+      "max": 40,
+      "inverse": false
+    },
+    {
+      "key": "爆",
+      "stat_id": "explicit.stat_3039133122",
+      "label": "爆炸范围",
+      "label_en": "#% increased Expedition Explosive Area of Effect in Map",
+      "patterns_zh": [
+        "地图内先祖秘藏爆炸范围提高 #%"
+      ],
+      "side": 2,
+      "group": "ExpeditionExplosionRadius",
+      "min": 5,
+      "max": 10,
+      "inverse": false
+    },
+    {
+      "key": "首",
+      "stat_id": "explicit.stat_3963944561",
+      "label": "最先开掘的符文怪物为稀有",
+      "label_en": "The first unearthed Runic Monster will be a Rare Monster in Map",
+      "patterns_zh": [
+        "地图内最先被开掘的 # 个符文怪物将为稀有怪物",
+        "地图内最先被开掘的符文怪物将为稀有怪物"
+      ],
+      "side": 2,
+      "group": "ExpeditionUnearthedRares",
+      "min": 1,
+      "max": 2,
+      "inverse": false
+    },
+    {
+      "key": "秘",
+      "stat_id": "explicit.stat_2905096233",
+      "label": "先祖秘藏怪物稀有度",
+      "label_en": "#% increased Expedition Monster Rarity in Map",
+      "patterns_zh": [
+        "地图内的先祖秘藏怪物稀有度提高 #%"
+      ],
+      "side": 2,
+      "group": "ExpeditionIncreasedMonsterRarity",
+      "min": 15,
+      "max": 25,
+      "inverse": false
+    },
+    {
+      "key": "箱",
+      "stat_id": "explicit.stat_181823691",
+      "label": "埋藏的保险箱",
+      "label_en": "Expeditions contain 1 buried Strongbox in Map",
+      "patterns_zh": [
+        "地图内的先祖秘藏包含 # 个埋藏的保险箱"
+      ],
+      "side": 2,
+      "group": "ExpeditionBuriedStrongboxes",
+      "min": 1,
+      "max": 2,
+      "inverse": false
+    },
+    {
+      "key": "瓦",
+      "stat_id": "explicit.stat_2852112245",
+      "label": "瓦尔遗物",
+      "label_en": "Expeditions contain 1 Vaal Relic in Map",
+      "patterns_zh": [
+        "地图内的先祖秘藏包含 # 个瓦尔遗物"
+      ],
+      "side": 2,
+      "group": "ExpeditionVaalRemnants",
+      "min": 1,
+      "max": 2,
+      "inverse": false
+    },
+    {
+      "key": "秒",
+      "stat_id": "explicit.stat_3226351972",
+      "label": "消散前额外持续时间",
+      "label_en": "Delirium Fog in Map lasts # additional seconds before dissipating",
+      "patterns_zh": [
+        "地图内的惊悸迷雾在消散前额外持续 # 秒"
+      ],
+      "side": 2,
+      "group": "DeliriumFogDissipationDelay",
+      "min": 6,
+      "max": 12,
+      "inverse": false
+    },
+    {
+      "key": "慢",
+      "stat_id": "explicit.stat_3350944114",
+      "label": "迷雾消散速度减慢",
+      "label_en": "Delirium Fog in Map dissipates #% faster",
+      "patterns_zh": [
+        "地图内惊悸迷雾消散速度减慢 #%"
+      ],
+      "side": 2,
+      "group": "DeliriumFogPersistence",
+      "min": 20,
+      "max": 30,
+      "inverse": true
+    },
+    {
+      "key": "停",
+      "stat_id": "explicit.stat_2323782229",
+      "label": "击败稀有怪物暂停迷雾倒计时",
+      "label_en": "Slaying Rare Monsters in Map pauses the Delirium Mirror Timer for 1 second",
+      "patterns_zh": [
+        "击败地图内的稀有怪物使惊悸迷雾之镜的倒计时暂停 # 秒"
+      ],
+      "side": 2,
+      "group": "DeliriumRareMonsterPause",
+      "min": 3,
+      "max": 5,
+      "inverse": false
+    },
+    {
+      "key": "雾",
+      "stat_id": "explicit.stat_3962960008",
+      "label": "迷雾生成传奇首领几率总增",
+      "label_en": "Delirium Encounters in Map are #% more likely to spawn Unique Bosses",
+      "patterns_zh": [
+        "地图内的惊悸迷雾遭遇战生成传奇首领的几率总增 #%"
+      ],
+      "side": 2,
+      "group": "DeliriumBossChance",
+      "min": 15,
+      "max": 30,
+      "inverse": false
+    },
+    {
+      "key": "锁",
+      "stat_id": "explicit.stat_3040603554",
+      "label": "额外保险箱（霸主）",
+      "label_en": "Map contains an additional Strongbox",
+      "patterns_zh": [
+        "地图包含 # 个额外的保险箱"
+      ],
+      "side": 2,
+      "group": "MapBossAdditionalStrongbox",
+      "min": 1,
+      "max": 2,
+      "inverse": false
+    },
+    {
+      "key": "龛",
+      "stat_id": "explicit.stat_3042527515",
+      "label": "额外神龛（霸主）",
+      "label_en": "Map contains an additional Shrine",
+      "patterns_zh": [
+        "地图包含 # 个额外的神龛",
+        "地图包含一个额外的神龛"
+      ],
+      "side": 2,
+      "group": "MapBossAdditionalShrine",
+      "min": 1,
+      "max": 2,
+      "inverse": false
+    },
+    {
+      "key": "石",
+      "stat_id": "explicit.stat_1457896329",
+      "label": "首领掉落引路石数量",
+      "label_en": "#% increased Quantity of Waystones dropped by Map Bosses",
+      "patterns_zh": [
+        "地图首领掉落的引路石数量提高 #%"
+      ],
+      "side": 2,
+      "group": "MapBossWaystoneChance",
+      "min": 18,
+      "max": 30,
+      "inverse": false
+    },
+    {
+      "key": "经",
+      "stat_id": "explicit.stat_3860150265",
+      "label": "首领经验值",
+      "label_en": "Map Bosses grant #% increased Experience",
+      "patterns_zh": [
+        "地图首领提供的经验值提高 #%"
+      ],
+      "side": 2,
+      "group": "MapBossExperience",
+      "min": 40,
+      "max": 80,
+      "inverse": false
+    },
+    {
+      "key": "群",
+      "stat_id": "explicit.stat_1359775981",
+      "label": "灯塔附近额外怪物群几率",
+      "label_en": "#% chance for an extra packs of Monsters around Vaal Beacons in Map",
+      "patterns_zh": [
+        "地图中的瓦尔灯塔附近有 #% 的几率出现一个额外怪物群落"
+      ],
+      "side": 2,
+      "group": "IncursionExtraPacks",
+      "min": 30,
+      "max": 60,
+      "inverse": false
+    },
+    {
+      "key": "召",
+      "stat_id": "explicit.stat_632698321",
+      "label": "灯塔召唤额外怪物几率",
+      "label_en": "#% increased chance Vaal Beacons summon additional Monsters in Map",
+      "patterns_zh": [
+        "地图中的瓦尔灯塔召唤额外怪物的几率提高 #%"
+      ],
+      "side": 2,
+      "group": "IncursionSecondaryEncounters",
+      "min": 25,
+      "max": 50,
+      "inverse": false
+    },
+    {
+      "key": "传",
+      "stat_id": "explicit.stat_3937291366",
+      "label": "灯塔增加传奇怪物几率",
+      "label_en": "#% chance to add a Vaal Beacon Unique Monster to the Map",
+      "patterns_zh": [
+        "有 #% 的几率为地图增加一个瓦尔灯塔传奇怪物"
+      ],
+      "side": 2,
+      "group": "IncursionBossChance",
+      "min": 10,
+      "max": 25,
+      "inverse": false
+    },
+    {
+      "key": "宝",
+      "stat_id": "explicit.stat_2514439422",
+      "label": "灯塔宝箱为稀有几率",
+      "label_en": "#% increased chance Vaal Beacon Chests are Rare in Map",
+      "patterns_zh": [
+        "地图中的瓦尔灯塔宝箱为稀有的几率提高 #%"
+      ],
+      "side": 2,
+      "group": "IncursionRareChestChance",
+      "min": 30,
+      "max": 60,
+      "inverse": false
+    }
+  ],
+  "common_order": [
+    "e",
+    "i",
+    "p",
+    "0",
+    "r",
+    "m",
+    "g",
+    "x",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "T",
+    "8",
+    "K",
+    "9",
+    "X",
+    "_",
+    "~",
+    "I",
+    "P"
+  ],
+  "base_orders": {
+    "Abyss": [
+      "n",
+      "a",
+      "b",
+      "深",
+      "N",
+      "d",
+      "q",
+      "渊",
+      "c"
+    ],
+    "Breach": [
+      "Z",
+      "H",
+      "赠",
+      "弗",
+      "A",
+      "B",
+      "f"
+    ],
+    "Ritual": [
+      "v",
+      "U",
+      "h",
+      "延",
+      "u",
+      "l",
+      "蓝",
+      "金",
+      "t"
+    ],
+    "Expedition": [
+      "爆",
+      "L",
+      "z",
+      "s",
+      "首",
+      "y",
+      "秘",
+      "k",
+      "箱",
+      "瓦",
+      "V",
+      "D",
+      "O"
+    ],
+    "Delirium": [
+      "W",
+      "秒",
+      "慢",
+      "w",
+      "G",
+      "F",
+      "停",
+      "雾",
+      "j"
+    ],
+    "Overseer": [
+      "锁",
+      "龛",
+      "S",
+      "Y",
+      "石",
+      "经",
+      "R",
+      "o"
+    ],
+    "Irradiated": [],
+    "Temple": [
+      "M",
+      "Q",
+      "群",
+      "召",
+      "C",
+      "传",
+      "宝"
+    ]
+  }
+}

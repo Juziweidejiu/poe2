@@ -1,0 +1,199 @@
+{
+  "bases": [
+    {
+      "zh": "先祖冠冕",
+      "en": "Ancestral Tiara"
+    },
+    {
+      "zh": "捷足便鞋",
+      "en": "Daggerfoot Shoes"
+    },
+    {
+      "zh": "龙皮长靴",
+      "en": "Drakeskin Boots"
+    },
+    {
+      "zh": "伟岸巨锤",
+      "en": "Giant Maul"
+    },
+    {
+      "zh": "金光戒指",
+      "en": "Gold Ring"
+    },
+    {
+      "zh": "双手巨剑",
+      "en": "Greatsword"
+    },
+    {
+      "zh": "守护者之弓",
+      "en": "Guardian Bow"
+    },
+    {
+      "zh": "帝国巨盔",
+      "en": "Imperial Greathelm"
+    },
+    {
+      "zh": "炼狱战弩",
+      "en": "Infernal Crossbow"
+    },
+    {
+      "zh": "卡马萨冠冕",
+      "en": "Kamasan Tiara"
+    },
+    {
+      "zh": "坎达之剑",
+      "en": "Khanda"
+    },
+    {
+      "zh": "奢华便鞋",
+      "en": "Luxurious Slippers"
+    },
+    {
+      "zh": "庞然大锤",
+      "en": "Massive Greathammer"
+    },
+    {
+      "zh": "巨型护手",
+      "en": "Massive Mitts"
+    },
+    {
+      "zh": "毁灭者之弓",
+      "en": "Obliterator Bow"
+    },
+    {
+      "zh": "丰裕手套",
+      "en": "Opulent Gloves"
+    },
+    {
+      "zh": "华丽护手",
+      "en": "Ornate Mitts"
+    },
+    {
+      "zh": "破甲刺刃",
+      "en": "Plate Piercer"
+    },
+    {
+      "zh": "急迅便鞋",
+      "en": "Quickslip Shoes"
+    },
+    {
+      "zh": "沙誓鞋履",
+      "en": "Sandsworn Sandals"
+    },
+    {
+      "zh": "坚固裹手",
+      "en": "Secured Wraps"
+    },
+    {
+      "zh": "丝克玛便鞋",
+      "en": "Sekhema Sandals"
+    },
+    {
+      "zh": "邪恶节杖",
+      "en": "Sinister Quarterstaff"
+    },
+    {
+      "zh": "海妖之鳞手套",
+      "en": "Sirenscale Gloves"
+    },
+    {
+      "zh": "滑击背心",
+      "en": "Slipstrike Vest"
+    },
+    {
+      "zh": "日曜项链",
+      "en": "Solar Amulet"
+    },
+    {
+      "zh": "潜行护腕",
+      "en": "Stalking Bracers"
+    },
+    {
+      "zh": "星辉项链",
+      "en": "Stellar Amulet"
+    },
+    {
+      "zh": "塔萨里奥法器",
+      "en": "Tasalian Focus"
+    },
+    {
+      "zh": "塔萨里奥胫甲",
+      "en": "Tasalian Greaves"
+    },
+    {
+      "zh": "塔赫亚塔盾",
+      "en": "Tawhoan Tower Shield"
+    },
+    {
+      "zh": "部族弓",
+      "en": "Tribal Bow"
+    },
+    {
+      "zh": "瓦尔手套",
+      "en": "Vaal Gloves"
+    },
+    {
+      "zh": "瓦尔胫甲",
+      "en": "Vaal Greaves"
+    },
+    {
+      "zh": "瓦尔护手",
+      "en": "Vaal Mitts"
+    },
+    {
+      "zh": "邪恶束衣",
+      "en": "Vile Robe"
+    },
+    {
+      "zh": "战弓",
+      "en": "Warbow"
+    },
+    {
+      "zh": "寻战之弓",
+      "en": "Warmonger Bow"
+    }
+  ],
+  "rarities": [
+    {
+      "value": "normal",
+      "label": "普通白装"
+    },
+    {
+      "value": "magic",
+      "label": "魔法底材"
+    }
+  ],
+  "ilvl_presets": [
+    {
+      "label": "物等 80–81",
+      "min": 80,
+      "max": 81
+    },
+    {
+      "label": "物等 80+",
+      "min": 80
+    },
+    {
+      "label": "物等 81+",
+      "min": 81
+    },
+    {
+      "label": "物等 82+",
+      "min": 82
+    },
+    {
+      "label": "物等 83+",
+      "min": 83
+    }
+  ],
+  "socket_presets": [
+    {
+      "label": "2 孔",
+      "min": 2
+    },
+    {
+      "label": "3 孔",
+      "min": 3
+    }
+  ]
+}

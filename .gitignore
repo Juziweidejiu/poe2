@@ -4,6 +4,11 @@
 /poe2brain/
 /downloads/
 /_downloads/
+/流放之路2/
+
+# Local runtime cache & personal bookmarks for poe2_market_hub
+poe2_market_hub/data/price_cache.db
+poe2_market_hub/data/custom_entries.json
 
 # Duplicate auto-generated skill dirs (recreated by `pob2 setup --workspace`)
 /.claude/

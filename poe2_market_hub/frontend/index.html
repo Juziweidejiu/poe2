@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PoE2 1.0 国际服高价词条与查价工作台</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-header">
+      <div class="brand-wrap">
+        <div class="brand-crest" aria-hidden="true">◆</div>
+        <div>
+          <h1 class="brand-title">PoE2 1.0 国际服高价词条与查价工作台</h1>
+          <p class="brand-subtitle">国际服实时市集 / poe.ninja 参考为核心 · 国服市集对比辅助</p>
+        </div>
+      </div>
+      <div class="status-badges">
+        <span id="leagueBadge" class="badge badge-gold">League: 加载中...</span>
+        <span id="rateStatusBadge" class="badge badge-rate">汇率/状态: 初始化...</span>
+      </div>
+    </header>
+
+    <section class="toolbar" aria-label="主工具栏">
+      <div class="search-box">
+        <input
+          id="searchInput"
+          type="search"
+          class="input"
+          placeholder="搜索高价词条、基底、英文名或备注（支持 / 快捷键）..."
+          autocomplete="off"
+        />
+      </div>
+      <div class="toolbar-actions">
+        <button id="pasteBtn" type="button" class="btn btn-primary">粘贴物品识别</button>
+        <button id="builderBtn" type="button" class="btn btn-accent">自选词缀查价</button>
+        <button id="addCustomBtn" type="button" class="btn btn-secondary">新增收藏</button>
+      </div>
+    </section>
+
+    <nav id="categoryTabs" class="category-tabs" aria-label="装备大类"></nav>
+    <div id="subcatBar" class="subcat-bar" aria-label="子类筛选"></div>
+
+    <section class="controls-bar" aria-label="排序与批量操作">
+      <div class="controls-left">
+        <label class="control-label" for="sortSelect">排序</label>
+        <select id="sortSelect" class="select">
+          <option value="global_desc" selected>国际服价高→低</option>
+          <option value="global_asc">国际服价低→高</option>
+          <option value="live_desc">实时刷新价优先</option>
+          <option value="cn_desc">国服参考价高→低</option>
+        </select>
+        <button id="batchRefreshBtn" type="button" class="btn btn-live">批量刷前5条实价</button>
+        <button id="resetBtn" type="button" class="btn btn-ghost">重置</button>
+      </div>
+      <div class="controls-right">
+        <span id="resultCount" class="result-count">共 0 条词条</span>
+      </div>
+    </section>
+
+    <div id="matchBanner" class="match-banner" hidden></div>
+    <section id="pasteResultPanel" class="paste-result-panel" hidden></section>
+
+    <main id="cardsGrid" class="grid" aria-live="polite"></main>
+  </div>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <dialog id="pasteDialog" class="dialog">
+    <div class="dialog-header">
+      <h2 class="dialog-title">粘贴游戏内物品文本（Ctrl+Alt+C / Ctrl+C）</h2>
+      <button id="pasteClose" type="button" class="btn-icon" aria-label="关闭">✕</button>
+    </div>
+    <div class="dialog-body">
+      <div class="sample-row">
+        <span class="muted">快速示例：</span>
+        <button id="pasteSampleEn" type="button" class="btn btn-xs btn-ghost">示例：英文高价石板</button>
+        <button id="pasteSampleJewel" type="button" class="btn btn-xs btn-ghost">示例：高价珠宝</button>
+      </div>
+      <textarea
+        id="pasteTextarea"
+        class="textarea"
+        rows="11"
+        placeholder="在此粘贴从 PoE2 游戏内复制的装备文本（支持英文国际服 / 中文国服文本）..."
+      ></textarea>
+      <div id="pasteError" class="error-msg" role="alert"></div>
+    </div>
+    <div class="dialog-footer">
+      <button id="pasteSubmit" type="button" class="btn btn-primary">解析并匹配高价词条</button>
+    </div>
+  </dialog>
+
+  <dialog id="builderDialog" class="dialog dialog-wide">
+    <div class="dialog-header">
+      <h2 id="builderTitle" class="dialog-title">自选词缀查价构造器</h2>
+      <button id="builderClose" type="button" class="btn-icon" aria-label="关闭">✕</button>
+    </div>
+    <div id="builderBody" class="dialog-body"></div>
+    <div class="dialog-footer dialog-footer-split">
+      <div id="builderSummary" class="builder-summary">尚未选择词缀</div>
+      <div class="dialog-actions">
+        <button id="builderClear" type="button" class="btn btn-ghost">清空已选</button>
+        <button id="builderSaveCustom" type="button" class="btn btn-secondary">存为收藏</button>
+        <a id="builderOpenGlobal" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">打开国际服市集</a>
+        <a id="builderOpenCn" class="btn btn-cn" href="#" target="_blank" rel="noopener noreferrer">打开国服市集</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="customDialog" class="dialog">
+    <div class="dialog-header">
+      <h2 class="dialog-title">新增自定义收藏</h2>
+      <button id="customClose" type="button" class="btn-icon" aria-label="关闭">✕</button>
+    </div>
+    <form id="customForm" class="dialog-body form-grid">
+      <label class="form-field">
+        <span class="field-label">收藏名称 *</span>
+        <input id="customTitle" type="text" class="input" required placeholder="例如：高物理+暴击双弦弓" />
+      </label>
+      <div class="form-row-2">
+        <label class="form-field">
+          <span class="field-label">大类 *</span>
+          <select id="customCategory" class="select" required>
+            <option value="tablet">石板 (tablet)</option>
+            <option value="waystone">异界地图 (waystone)</option>
+            <option value="base">装备底材 (base)</option>
+            <option value="jewel">珠宝 (jewel)</option>
+          </select>
+        </label>
+        <label class="form-field">
+          <span class="field-label">子类</span>
+          <input id="customSubcat" type="text" class="input" placeholder="例如：弓 / 蓝玉 / 项链" />
+        </label>
+      </div>
+      <label class="form-field">
+        <span class="field-label">价值备注</span>
+        <textarea id="customNote" class="textarea" rows="3" placeholder="记录适用流派、底材要求或成交价区间..."></textarea>
+      </label>
+      <label class="form-field">
+        <span class="field-label">市集 URL 或查询 JSON *</span>
+        <textarea id="customUrlOrJson" class="textarea" rows="4" required placeholder="粘贴官方市集搜索链接，或 PoE2 Trade API JSON..."></textarea>
+      </label>
+      <div class="dialog-footer">
+        <button id="customSubmit" type="submit" class="btn btn-primary">保存收藏</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="/static/js/main.js"></script>
+</body>
+</html>

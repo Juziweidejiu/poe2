@@ -1,0 +1,546 @@
+{
+  "subcategories": [
+    {
+      "id": "Emerald",
+      "label": "翠绿珠宝",
+      "label_en": "Emerald"
+    },
+    {
+      "id": "Sapphire",
+      "label": "蓝玉珠宝",
+      "label_en": "Sapphire"
+    },
+    {
+      "id": "Ruby",
+      "label": "红玉珠宝",
+      "label_en": "Ruby"
+    },
+    {
+      "id": "Time-Lost",
+      "label": "失落珠宝",
+      "label_en": "Time-Lost"
+    }
+  ],
+  "bases": [
+    {
+      "id": "Emerald",
+      "label": "翠绿珠宝",
+      "label_en": "Emerald"
+    },
+    {
+      "id": "Sapphire",
+      "label": "蓝玉珠宝",
+      "label_en": "Sapphire"
+    },
+    {
+      "id": "Ruby",
+      "label": "红玉珠宝",
+      "label_en": "Ruby"
+    },
+    {
+      "id": "Time-Lost Emerald",
+      "label": "失落翠绿珠宝",
+      "label_en": "Time-Lost Emerald"
+    },
+    {
+      "id": "Time-Lost Sapphire",
+      "label": "失落蓝玉珠宝",
+      "label_en": "Time-Lost Sapphire"
+    },
+    {
+      "id": "Time-Lost Ruby",
+      "label": "失落红玉珠宝",
+      "label_en": "Time-Lost Ruby"
+    }
+  ],
+  "stats": [
+    {
+      "key": "jw_crit_chance",
+      "stat_id": "explicit.stat_587431675",
+      "label": "暴击率提高 #%",
+      "label_en": "#% increased Critical Hit Chance",
+      "group": "emerald",
+      "default_min": 12
+    },
+    {
+      "key": "jw_crit_dmg",
+      "stat_id": "explicit.stat_3556824919",
+      "label": "暴击伤害加成提高 #%",
+      "label_en": "#% increased Critical Damage Bonus",
+      "group": "emerald",
+      "default_min": 15
+    },
+    {
+      "key": "jw_as",
+      "stat_id": "explicit.stat_681332047",
+      "label": "攻击速度提高 #%",
+      "label_en": "#% increased Attack Speed",
+      "group": "emerald",
+      "default_min": 5
+    },
+    {
+      "key": "jw_ms",
+      "stat_id": "explicit.stat_2250533757",
+      "label": "移动速度提高 #%",
+      "label_en": "#% increased Movement Speed",
+      "group": "emerald",
+      "default_min": 3
+    },
+    {
+      "key": "jw_evasion",
+      "stat_id": "explicit.stat_2106365538",
+      "label": "闪避值提高 #%",
+      "label_en": "#% increased Evasion Rating",
+      "group": "emerald",
+      "default_min": 15
+    },
+    {
+      "key": "jw_proj_dmg",
+      "stat_id": "explicit.stat_1839076647",
+      "label": "投射物伤害提高 #%",
+      "label_en": "#% increased Projectile Damage",
+      "group": "emerald",
+      "default_min": 15
+    },
+    {
+      "key": "jw_bow_dmg",
+      "stat_id": "explicit.stat_4188894176",
+      "label": "弓类伤害提高 #%",
+      "label_en": "#% increased Damage with Bows",
+      "group": "emerald",
+      "default_min": 15
+    },
+    {
+      "key": "jw_bow_as",
+      "stat_id": "explicit.stat_3759735052",
+      "label": "弓类攻击速度提高 #%",
+      "label_en": "#% increased Attack Speed with Bows",
+      "group": "emerald",
+      "default_min": 6
+    },
+    {
+      "key": "jw_xbow_dmg",
+      "stat_id": "explicit.stat_427684353",
+      "label": "弩类伤害提高 #%",
+      "label_en": "#% increased Damage with Crossbows",
+      "group": "emerald",
+      "default_min": 15
+    },
+    {
+      "key": "jw_xbow_as",
+      "stat_id": "explicit.stat_1135928777",
+      "label": "弩类攻击速度提高 #%",
+      "label_en": "#% increased Attack Speed with Crossbows",
+      "group": "emerald",
+      "default_min": 6
+    },
+    {
+      "key": "jw_light_dmg",
+      "stat_id": "explicit.stat_2231156303",
+      "label": "闪电伤害提高 #%",
+      "label_en": "#% increased Lightning Damage",
+      "group": "emerald",
+      "default_min": 15
+    },
+    {
+      "key": "jw_elem_atk",
+      "stat_id": "explicit.stat_387439868",
+      "label": "攻击元素伤害提高 #%",
+      "label_en": "#% increased Elemental Damage with Attacks",
+      "group": "emerald",
+      "default_min": 15
+    },
+    {
+      "key": "jw_mana_kill",
+      "stat_id": "explicit.stat_1604736568",
+      "label": "击杀恢复 #% 最大魔力",
+      "label_en": "Recover #% of maximum Mana on Kill (Jewel)",
+      "group": "emerald",
+      "default_min": 2
+    },
+    {
+      "key": "jw_shock_ch",
+      "stat_id": "explicit.stat_293638271",
+      "label": "感电几率提高 #%",
+      "label_en": "#% increased chance to Shock",
+      "group": "emerald",
+      "default_min": 15
+    },
+    {
+      "key": "jw_es_max",
+      "stat_id": "explicit.stat_2482852589",
+      "label": "最大能量护盾提高 #%",
+      "label_en": "#% increased maximum Energy Shield",
+      "group": "sapphire",
+      "default_min": 14
+    },
+    {
+      "key": "jw_spell_dmg",
+      "stat_id": "explicit.stat_2974417149",
+      "label": "法术伤害提高 #%",
+      "label_en": "#% increased Spell Damage",
+      "group": "sapphire",
+      "default_min": 15
+    },
+    {
+      "key": "jw_cast_spd",
+      "stat_id": "explicit.stat_2891184298",
+      "label": "施法速度提高 #%",
+      "label_en": "#% increased Cast Speed",
+      "group": "sapphire",
+      "default_min": 5
+    },
+    {
+      "key": "jw_mana_regen",
+      "stat_id": "explicit.stat_789117908",
+      "label": "魔力回复速度提高 #%",
+      "label_en": "#% increased Mana Regeneration Rate",
+      "group": "sapphire",
+      "default_min": 15
+    },
+    {
+      "key": "jw_spell_crit",
+      "stat_id": "explicit.stat_737908626",
+      "label": "法术暴击率提高 #%",
+      "label_en": "#% increased Critical Hit Chance for Spells",
+      "group": "sapphire",
+      "default_min": 15
+    },
+    {
+      "key": "jw_spell_cdmg",
+      "stat_id": "explicit.stat_274716455",
+      "label": "法术暴击伤害加成提高 #%",
+      "label_en": "#% increased Critical Spell Damage Bonus",
+      "group": "sapphire",
+      "default_min": 15
+    },
+    {
+      "key": "jw_cold_dmg",
+      "stat_id": "explicit.stat_3291658075",
+      "label": "冰霜伤害提高 #%",
+      "label_en": "#% increased Cold Damage",
+      "group": "sapphire",
+      "default_min": 15
+    },
+    {
+      "key": "jw_chaos_dmg",
+      "stat_id": "explicit.stat_736967255",
+      "label": "混沌伤害提高 #%",
+      "label_en": "#% increased Chaos Damage",
+      "group": "sapphire",
+      "default_min": 15
+    },
+    {
+      "key": "jw_elem_dmg",
+      "stat_id": "explicit.stat_3141070085",
+      "label": "元素伤害提高 #%",
+      "label_en": "#% increased Elemental Damage",
+      "group": "sapphire",
+      "default_min": 15
+    },
+    {
+      "key": "jw_es_rech",
+      "stat_id": "explicit.stat_2339757871",
+      "label": "能量护盾充能速度提高 #%",
+      "label_en": "#% increased Energy Shield Recharge Rate",
+      "group": "sapphire",
+      "default_min": 15
+    },
+    {
+      "key": "jw_es_start",
+      "stat_id": "explicit.stat_1782086450",
+      "label": "能量护盾开始充能加快 #%",
+      "label_en": "#% faster start of Energy Shield Recharge",
+      "group": "sapphire",
+      "default_min": 12
+    },
+    {
+      "key": "jw_min_dmg",
+      "stat_id": "explicit.stat_1589917703",
+      "label": "召唤物伤害提高 #%",
+      "label_en": "Minions deal #% increased Damage",
+      "group": "sapphire",
+      "default_min": 15
+    },
+    {
+      "key": "jw_min_spd",
+      "stat_id": "explicit.stat_3091578504",
+      "label": "召唤物攻速与施法速度提高 #%",
+      "label_en": "Minions have #% increased Attack and Cast Speed",
+      "group": "sapphire",
+      "default_min": 6
+    },
+    {
+      "key": "jw_min_crit",
+      "stat_id": "explicit.stat_491450213",
+      "label": "召唤物暴击率提高 #%",
+      "label_en": "Minions have #% increased Critical Hit Chance",
+      "group": "sapphire",
+      "default_min": 15
+    },
+    {
+      "key": "jw_min_cdmg",
+      "stat_id": "explicit.stat_1854213750",
+      "label": "召唤物暴击伤害加成提高 #%",
+      "label_en": "Minions have #% increased Critical Damage Bonus",
+      "group": "sapphire",
+      "default_min": 15
+    },
+    {
+      "key": "jw_min_life",
+      "stat_id": "explicit.stat_770672621",
+      "label": "召唤物最大生命提高 #%",
+      "label_en": "Minions have #% increased maximum Life",
+      "group": "sapphire",
+      "default_min": 12
+    },
+    {
+      "key": "jw_armour",
+      "stat_id": "explicit.stat_2866361420",
+      "label": "护甲提高 #%",
+      "label_en": "#% increased Armour",
+      "group": "ruby",
+      "default_min": 15
+    },
+    {
+      "key": "jw_block",
+      "stat_id": "explicit.stat_4147897060",
+      "label": "格挡几率提高 #%",
+      "label_en": "#% increased Block chance",
+      "group": "ruby",
+      "default_min": 5
+    },
+    {
+      "key": "jw_melee_dmg",
+      "stat_id": "explicit.stat_1002362373",
+      "label": "近战伤害提高 #%",
+      "label_en": "#% increased Melee Damage",
+      "group": "ruby",
+      "default_min": 15
+    },
+    {
+      "key": "jw_atk_dmg",
+      "stat_id": "explicit.stat_2843214518",
+      "label": "攻击伤害提高 #%",
+      "label_en": "#% increased Attack Damage",
+      "group": "ruby",
+      "default_min": 15
+    },
+    {
+      "key": "jw_atk_crit",
+      "stat_id": "explicit.stat_2194114101",
+      "label": "攻击暴击率提高 #%",
+      "label_en": "#% increased Critical Hit Chance for Attacks",
+      "group": "ruby",
+      "default_min": 15
+    },
+    {
+      "key": "jw_atk_cdmg",
+      "stat_id": "explicit.stat_3714003708",
+      "label": "攻击暴击伤害加成提高 #%",
+      "label_en": "#% increased Critical Damage Bonus for Attack Damage",
+      "group": "ruby",
+      "default_min": 15
+    },
+    {
+      "key": "jw_phys_dmg",
+      "stat_id": "explicit.stat_1310194496",
+      "label": "全域物理伤害提高 #%",
+      "label_en": "#% increased Global Physical Damage",
+      "group": "ruby",
+      "default_min": 15
+    },
+    {
+      "key": "jw_fire_dmg",
+      "stat_id": "explicit.stat_3962278098",
+      "label": "火焰伤害提高 #%",
+      "label_en": "#% increased Fire Damage",
+      "group": "ruby",
+      "default_min": 15
+    },
+    {
+      "key": "jw_life_regen",
+      "stat_id": "explicit.stat_44972811",
+      "label": "生命回复速度提高 #%",
+      "label_en": "#% increased Life Regeneration rate",
+      "group": "ruby",
+      "default_min": 12
+    },
+    {
+      "key": "jw_life_kill",
+      "stat_id": "explicit.stat_2023107756",
+      "label": "击杀恢复 #% 最大生命",
+      "label_en": "Recover #% of maximum Life on Kill",
+      "group": "ruby",
+      "default_min": 2
+    },
+    {
+      "key": "jw_stun_build",
+      "stat_id": "explicit.stat_239367161",
+      "label": "晕眩累积提高 #%",
+      "label_en": "#% increased Stun Buildup",
+      "group": "ruby",
+      "default_min": 15
+    },
+    {
+      "key": "jw_rage_hit",
+      "stat_id": "explicit.stat_2258007247",
+      "label": "击中获得 # 点怒火",
+      "label_en": "Gain # Rage on Hit",
+      "group": "ruby",
+      "default_min": 1
+    },
+    {
+      "key": "jw_max_rage",
+      "stat_id": "explicit.stat_1181501418",
+      "label": "最大怒火 +#",
+      "label_en": "# to Maximum Rage",
+      "group": "ruby",
+      "default_min": 3
+    },
+    {
+      "key": "jw_rare_hit",
+      "stat_id": "explicit.stat_1852872083",
+      "label": "对稀有和传奇敌人击中伤害提高 #%",
+      "label_en": "#% increased Damage with Hits against Rare and Unique Enemies",
+      "group": "ruby",
+      "default_min": 15
+    },
+    {
+      "key": "tl_rad_med",
+      "stat_id": "explicit.stat_3891355829|1",
+      "label": "范围升级为中等",
+      "label_en": "Upgrades Radius to Medium",
+      "group": "time_lost",
+      "default_min": null
+    },
+    {
+      "key": "tl_rad_lrg",
+      "stat_id": "explicit.stat_3891355829|2",
+      "label": "范围升级为大型",
+      "label_en": "Upgrades Radius to Large",
+      "group": "time_lost",
+      "default_min": null
+    },
+    {
+      "key": "tl_small_eff",
+      "stat_id": "explicit.stat_1060572482",
+      "label": "范围内小天赋点效果提高 #%",
+      "label_en": "#% increased Effect of Small Passive Skills in Radius",
+      "group": "time_lost",
+      "default_min": 15
+    },
+    {
+      "key": "tl_s_es",
+      "stat_id": "explicit.stat_3665922113",
+      "label": "范围内小天赋额外提供 #% 最大能量护盾",
+      "label_en": "Small Passive Skills in Radius also grant #% increased maximum Energy Shield",
+      "group": "time_lost",
+      "default_min": 2
+    },
+    {
+      "key": "tl_s_spell",
+      "stat_id": "explicit.stat_1137305356",
+      "label": "范围内小天赋额外提供 #% 法术伤害",
+      "label_en": "Small Passive Skills in Radius also grant #% increased Spell Damage",
+      "group": "time_lost",
+      "default_min": 3
+    },
+    {
+      "key": "tl_s_light",
+      "stat_id": "explicit.stat_2768899959",
+      "label": "范围内小天赋额外提供 #% 闪电伤害",
+      "label_en": "Small Passive Skills in Radius also grant #% increased Lightning Damage",
+      "group": "time_lost",
+      "default_min": 3
+    },
+    {
+      "key": "tl_s_cold",
+      "stat_id": "explicit.stat_2442527254",
+      "label": "范围内小天赋额外提供 #% 冰霜伤害",
+      "label_en": "Small Passive Skills in Radius also grant #% increased Cold Damage",
+      "group": "time_lost",
+      "default_min": 3
+    },
+    {
+      "key": "tl_s_proj",
+      "stat_id": "explicit.stat_455816363",
+      "label": "范围内小天赋额外提供 #% 投射物伤害",
+      "label_en": "Small Passive Skills in Radius also grant #% increased Projectile Damage",
+      "group": "time_lost",
+      "default_min": 3
+    },
+    {
+      "key": "tl_s_bow",
+      "stat_id": "explicit.stat_945774314",
+      "label": "范围内小天赋额外提供 #% 弓类伤害",
+      "label_en": "Small Passive Skills in Radius also grant #% increased Damage with Bows",
+      "group": "time_lost",
+      "default_min": 3
+    },
+    {
+      "key": "tl_s_melee",
+      "stat_id": "explicit.stat_1337740333",
+      "label": "范围内小天赋额外提供 #% 近战伤害",
+      "label_en": "Small Passive Skills in Radius also grant #% increased Melee Damage",
+      "group": "time_lost",
+      "default_min": 3
+    },
+    {
+      "key": "tl_s_phys",
+      "stat_id": "explicit.stat_1417267954",
+      "label": "范围内小天赋额外提供 #% 全域物理伤害",
+      "label_en": "Small Passive Skills in Radius also grant #% increased Global Physical Damage",
+      "group": "time_lost",
+      "default_min": 3
+    },
+    {
+      "key": "tl_s_min",
+      "stat_id": "explicit.stat_2954360902",
+      "label": "范围内小天赋额外提供召唤物 #% 伤害",
+      "label_en": "Small Passive Skills in Radius also grant Minions deal #% increased Damage",
+      "group": "time_lost",
+      "default_min": 3
+    },
+    {
+      "key": "tl_n_cdmg",
+      "stat_id": "explicit.stat_2359002191",
+      "label": "范围内核心天赋额外提供 #% 暴击伤害加成",
+      "label_en": "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus",
+      "group": "time_lost",
+      "default_min": 8
+    },
+    {
+      "key": "tl_n_crit",
+      "stat_id": "explicit.stat_2077117738",
+      "label": "范围内核心天赋额外提供 #% 暴击率",
+      "label_en": "Notable Passive Skills in Radius also grant #% increased Critical Hit Chance",
+      "group": "time_lost",
+      "default_min": 8
+    },
+    {
+      "key": "tl_n_as",
+      "stat_id": "explicit.stat_2822644689",
+      "label": "范围内核心天赋额外提供 #% 攻击速度",
+      "label_en": "Notable Passive Skills in Radius also grant #% increased Attack Speed",
+      "group": "time_lost",
+      "default_min": 3
+    },
+    {
+      "key": "tl_n_cs",
+      "stat_id": "explicit.stat_1022759479",
+      "label": "范围内核心天赋额外提供 #% 施法速度",
+      "label_en": "Notable Passive Skills in Radius also grant #% increased Cast Speed",
+      "group": "time_lost",
+      "default_min": 3
+    },
+    {
+      "key": "tl_n_scrit",
+      "stat_id": "explicit.stat_2704905000",
+      "label": "范围内核心天赋额外提供 #% 法术暴击率",
+      "label_en": "Notable Passive Skills in Radius also grant #% increased Critical Hit Chance for Spells",
+      "group": "time_lost",
+      "default_min": 8
+    }
+  ]
+}

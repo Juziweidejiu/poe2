@@ -1,0 +1,1997 @@
+[
+  {
+    "id": "ws:t16_iir_pack",
+    "category": "waystone",
+    "subcategory": "T16",
+    "subcategory_zh": "T16 终局图",
+    "title": "T16 高稀有+高群规模终局图",
+    "title_en": "T16 High IIR + Pack Size",
+    "subtitle": "T16 终局基础高收益，IIR≥100% 且怪群≥25%",
+    "tags": [
+      "T16",
+      "IIR",
+      "怪群"
+    ],
+    "search_text": "ws:t16_iir_pack t16 t16 终局图 t16 高稀有+高群规模终局图 t16 high iir + pack size t16 终局基础高收益，iir≥100% 且怪群≥25% t16 iir 怪群 地图内物品稀有度提高 #% #% increased rarity of items found in map",
+    "mods": [
+      {
+        "key": "ws_map_iir",
+        "label": "地图内物品稀有度提高 #%",
+        "label_en": "#% increased Rarity of Items found in Map",
+        "stat_id": "explicit.stat_2306002879",
+        "display": "地图内物品稀有度提高 ≥50%",
+        "min": 50,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 16
+              },
+              "map_iir": {
+                "min": 100
+              },
+              "map_packsize": {
+                "min": 25
+              },
+              "map_bonus": {
+                "min": 100
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_2306002879",
+                "value": {
+                  "min": 50
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 96,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "ws:t16_corrupt_endgame",
+    "category": "waystone",
+    "subcategory": "T16",
+    "subcategory_zh": "T16 终局图",
+    "title": "T16 已腐化极限打宝图",
+    "title_en": "T16 Corrupted High Yield",
+    "subtitle": "已腐化 T16 高稀有+高引路石掉落，适合终局冲刺",
+    "tags": [
+      "T16",
+      "腐化",
+      "高掉落"
+    ],
+    "search_text": "ws:t16_corrupt_endgame t16 t16 终局图 t16 已腐化极限打宝图 t16 corrupted high yield 已腐化 t16 高稀有+高引路石掉落，适合终局冲刺 t16 腐化 高掉落 地图内引路石掉落数量提高 #% #% increased quantity of waystones found in map",
+    "mods": [
+      {
+        "key": "ws_drop_qty",
+        "label": "地图内引路石掉落数量提高 #%",
+        "label_en": "#% increased Quantity of Waystones found in Map",
+        "stat_id": "explicit.stat_2777224821",
+        "display": "地图内引路石掉落数量提高 ≥60%",
+        "min": 60,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 16
+              },
+              "map_iir": {
+                "min": 130
+              },
+              "map_packsize": {
+                "min": 30
+              },
+              "map_bonus": {
+                "min": 120
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          },
+          "misc_filters": {
+            "filters": {
+              "corrupted": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_2777224821",
+                "value": {
+                  "min": 60
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 94,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "ws:t16_rare_extra_mod",
+    "category": "waystone",
+    "subcategory": "T16",
+    "subcategory_zh": "T16 终局图",
+    "title": "T16 稀有怪+1词缀爆率图",
+    "title_en": "T16 Rare Monsters +1 Mod",
+    "subtitle": "T16 堆稀有怪数量并附带稀有怪额外词缀",
+    "tags": [
+      "T16",
+      "稀有怪",
+      "额外词缀"
+    ],
+    "search_text": "ws:t16_rare_extra_mod t16 t16 终局图 t16 稀有怪+1词缀爆率图 t16 rare monsters +1 mod t16 堆稀有怪数量并附带稀有怪额外词缀 t16 稀有怪 额外词缀 地图稀有怪物数量提高 #% 稀有怪物额外拥有 # 个词缀 map has #% increased number of rare monsters rare monsters have # additional modifier",
+    "mods": [
+      {
+        "key": "ws_rare_cnt",
+        "label": "地图稀有怪物数量提高 #%",
+        "label_en": "Map has #% increased number of Rare Monsters",
+        "stat_id": "explicit.stat_3793155082",
+        "display": "地图稀有怪物数量提高 ≥40%",
+        "min": 40,
+        "max": null
+      },
+      {
+        "key": "ws_rare_mod",
+        "label": "稀有怪物额外拥有 # 个词缀",
+        "label_en": "Rare Monsters have # additional Modifier",
+        "stat_id": "explicit.stat_2550456553",
+        "display": "稀有怪物额外拥有 ≥1 个词缀",
+        "min": 1,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 16
+              },
+              "map_iir": {
+                "min": 80
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_3793155082",
+                "value": {
+                  "min": 40
+                }
+              },
+              {
+                "id": "explicit.stat_2550456553",
+                "value": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 92,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "ws:t16_eff_mon_rarity",
+    "category": "waystone",
+    "subcategory": "T16",
+    "subcategory_zh": "T16 终局图",
+    "title": "T16 怪物效能+怪物稀有度图",
+    "title_en": "T16 Effectiveness + Monster Rarity",
+    "subtitle": "T16 双乘区打宝词缀组合，高通货与底材产出",
+    "tags": [
+      "T16",
+      "效能",
+      "怪物稀有度"
+    ],
+    "search_text": "ws:t16_eff_mon_rarity t16 t16 终局图 t16 怪物效能+怪物稀有度图 t16 effectiveness + monster rarity t16 双乘区打宝词缀组合，高通货与底材产出 t16 效能 怪物稀有度 怪物效能提高 #% 地图怪物稀有度提高 #% monsters have #% increased effectiveness map has #% increased monster rarity",
+    "mods": [
+      {
+        "key": "ws_mon_eff",
+        "label": "怪物效能提高 #%",
+        "label_en": "Monsters have #% increased Effectiveness",
+        "stat_id": "explicit.stat_2065500219",
+        "display": "怪物效能提高 ≥30%",
+        "min": 30,
+        "max": null
+      },
+      {
+        "key": "ws_mon_rarity",
+        "label": "地图怪物稀有度提高 #%",
+        "label_en": "Map has #% increased Monster Rarity",
+        "stat_id": "explicit.stat_4142653832",
+        "display": "地图怪物稀有度提高 ≥40%",
+        "min": 40,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 16
+              },
+              "map_iir": {
+                "min": 80
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_2065500219",
+                "value": {
+                  "min": 30
+                }
+              },
+              {
+                "id": "explicit.stat_4142653832",
+                "value": {
+                  "min": 40
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 91,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "ws:t16_exp_gold",
+    "category": "waystone",
+    "subcategory": "T16",
+    "subcategory_zh": "T16 终局图",
+    "title": "T16 升级经验+金币双高图",
+    "title_en": "T16 High EXP & Gold",
+    "subtitle": "T16 冲级刷金币优选，兼顾怪群规模",
+    "tags": [
+      "T16",
+      "经验",
+      "金币"
+    ],
+    "search_text": "ws:t16_exp_gold t16 t16 终局图 t16 升级经验+金币双高图 t16 high exp & gold t16 冲级刷金币优选，兼顾怪群规模 t16 经验 金币 地图内经验获取提高 #% #% increased experience gain in map",
+    "mods": [
+      {
+        "key": "ws_exp",
+        "label": "地图内经验获取提高 #%",
+        "label_en": "#% increased Experience gain in Map",
+        "stat_id": "explicit.stat_57434274",
+        "display": "地图内经验获取提高 ≥30%",
+        "min": 30,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 16
+              },
+              "map_experience": {
+                "min": 40
+              },
+              "map_gold": {
+                "min": 50
+              },
+              "map_packsize": {
+                "min": 25
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_57434274",
+                "value": {
+                  "min": 30
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 84,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "ws:mf_extreme_iir",
+    "category": "waystone",
+    "subcategory": "MF",
+    "subcategory_zh": "打宝高稀有",
+    "title": "T15+ 极限 IIR 打宝图",
+    "title_en": "T15+ Extreme IIR",
+    "subtitle": "T15 起步，总稀有度≥120% 且词缀自带≥60% IIR",
+    "tags": [
+      "MF",
+      "IIR",
+      "T15+"
+    ],
+    "search_text": "ws:mf_extreme_iir mf 打宝高稀有 t15+ 极限 iir 打宝图 t15+ extreme iir t15 起步，总稀有度≥120% 且词缀自带≥60% iir mf iir t15+ 地图内物品稀有度提高 #% #% increased rarity of items found in map",
+    "mods": [
+      {
+        "key": "ws_map_iir",
+        "label": "地图内物品稀有度提高 #%",
+        "label_en": "#% increased Rarity of Items found in Map",
+        "stat_id": "explicit.stat_2306002879",
+        "display": "地图内物品稀有度提高 ≥60%",
+        "min": 60,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 15
+              },
+              "map_iir": {
+                "min": 120
+              },
+              "map_packsize": {
+                "min": 20
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_2306002879",
+                "value": {
+                  "min": 60
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 95,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "ws:mf_rare_double",
+    "category": "waystone",
+    "subcategory": "MF",
+    "subcategory_zh": "打宝高稀有",
+    "title": "T15+ 稀有怪数量+怪物稀有度",
+    "title_en": "T15+ Rare Count & Rarity",
+    "subtitle": "专刷稀有怪掉落，稀有怪≥50% + 怪物稀有度≥50%",
+    "tags": [
+      "MF",
+      "稀有怪",
+      "怪物稀有度"
+    ],
+    "search_text": "ws:mf_rare_double mf 打宝高稀有 t15+ 稀有怪数量+怪物稀有度 t15+ rare count & rarity 专刷稀有怪掉落，稀有怪≥50% + 怪物稀有度≥50% mf 稀有怪 怪物稀有度 地图稀有怪物数量提高 #% 地图怪物稀有度提高 #% map has #% increased number of rare monsters map has #% increased monster rarity",
+    "mods": [
+      {
+        "key": "ws_rare_cnt",
+        "label": "地图稀有怪物数量提高 #%",
+        "label_en": "Map has #% increased number of Rare Monsters",
+        "stat_id": "explicit.stat_3793155082",
+        "display": "地图稀有怪物数量提高 ≥50%",
+        "min": 50,
+        "max": null
+      },
+      {
+        "key": "ws_mon_rarity",
+        "label": "地图怪物稀有度提高 #%",
+        "label_en": "Map has #% increased Monster Rarity",
+        "stat_id": "explicit.stat_4142653832",
+        "display": "地图怪物稀有度提高 ≥50%",
+        "min": 50,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 15
+              },
+              "map_iir": {
+                "min": 80
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_3793155082",
+                "value": {
+                  "min": 50
+                }
+              },
+              {
+                "id": "explicit.stat_4142653832",
+                "value": {
+                  "min": 50
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 90,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "ws:mf_eff_iir",
+    "category": "waystone",
+    "subcategory": "MF",
+    "subcategory_zh": "打宝高稀有",
+    "title": "T15+ 高怪物效能+IIR 图",
+    "title_en": "T15+ High Effectiveness IIR",
+    "subtitle": "怪物效能≥35% 配合高 IIR，放大全图掉落",
+    "tags": [
+      "MF",
+      "怪物效能",
+      "IIR"
+    ],
+    "search_text": "ws:mf_eff_iir mf 打宝高稀有 t15+ 高怪物效能+iir 图 t15+ high effectiveness iir 怪物效能≥35% 配合高 iir，放大全图掉落 mf 怪物效能 iir 怪物效能提高 #% 地图内物品稀有度提高 #% monsters have #% increased effectiveness #% increased rarity of items found in map",
+    "mods": [
+      {
+        "key": "ws_mon_eff",
+        "label": "怪物效能提高 #%",
+        "label_en": "Monsters have #% increased Effectiveness",
+        "stat_id": "explicit.stat_2065500219",
+        "display": "怪物效能提高 ≥35%",
+        "min": 35,
+        "max": null
+      },
+      {
+        "key": "ws_map_iir",
+        "label": "地图内物品稀有度提高 #%",
+        "label_en": "#% increased Rarity of Items found in Map",
+        "stat_id": "explicit.stat_2306002879",
+        "display": "地图内物品稀有度提高 ≥50%",
+        "min": 50,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 15
+              },
+              "map_iir": {
+                "min": 90
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_2065500219",
+                "value": {
+                  "min": 35
+                }
+              },
+              {
+                "id": "explicit.stat_2306002879",
+                "value": {
+                  "min": 50
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 88,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "ws:mf_iiq_iir",
+    "category": "waystone",
+    "subcategory": "MF",
+    "subcategory_zh": "打宝高稀有",
+    "title": "T15+ 物品数量+稀有度双掉图",
+    "title_en": "T15+ IIQ + IIR Combo",
+    "subtitle": "词缀数量 IIQ≥20% 叠高 IIR，通货/传奇通吃",
+    "tags": [
+      "MF",
+      "IIQ",
+      "IIR"
+    ],
+    "search_text": "ws:mf_iiq_iir mf 打宝高稀有 t15+ 物品数量+稀有度双掉图 t15+ iiq + iir combo 词缀数量 iiq≥20% 叠高 iir，通货/传奇通吃 mf iiq iir 地图内物品数量提高 #% 地图内物品稀有度提高 #% #% increased quantity of items found in map #% increased rarity of items found in map",
+    "mods": [
+      {
+        "key": "ws_map_iiq",
+        "label": "地图内物品数量提高 #%",
+        "label_en": "#% increased Quantity of Items found in Map",
+        "stat_id": "explicit.stat_2390685262",
+        "display": "地图内物品数量提高 ≥20%",
+        "min": 20,
+        "max": null
+      },
+      {
+        "key": "ws_map_iir",
+        "label": "地图内物品稀有度提高 #%",
+        "label_en": "#% increased Rarity of Items found in Map",
+        "stat_id": "explicit.stat_2306002879",
+        "display": "地图内物品稀有度提高 ≥55%",
+        "min": 55,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 15
+              },
+              "map_iir": {
+                "min": 100
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_2390685262",
+                "value": {
+                  "min": 20
+                }
+              },
+              {
+                "id": "explicit.stat_2306002879",
+                "value": {
+                  "min": 55
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 93,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "ws:mf_surpassing_rare",
+    "category": "waystone",
+    "subcategory": "MF",
+    "subcategory_zh": "打宝高稀有",
+    "title": "T15+ 超越额外词缀稀有图",
+    "title_en": "T15+ Surpassing Rare Mod",
+    "subtitle": "稀有怪数量≥40% + 超越额外词缀几率≥50%",
+    "tags": [
+      "MF",
+      "稀有怪",
+      "超越词缀"
+    ],
+    "search_text": "ws:mf_surpassing_rare mf 打宝高稀有 t15+ 超越额外词缀稀有图 t15+ surpassing rare mod 稀有怪数量≥40% + 超越额外词缀几率≥50% mf 稀有怪 超越词缀 地图稀有怪物数量提高 #% 地图稀有怪物有 #% 超越几率额外词缀 map has #% increased number of rare monsters rare monsters in map have a #% surpassing chance to have an additional modifier",
+    "mods": [
+      {
+        "key": "ws_rare_cnt",
+        "label": "地图稀有怪物数量提高 #%",
+        "label_en": "Map has #% increased number of Rare Monsters",
+        "stat_id": "explicit.stat_3793155082",
+        "display": "地图稀有怪物数量提高 ≥40%",
+        "min": 40,
+        "max": null
+      },
+      {
+        "key": "ws_rare_surp",
+        "label": "地图稀有怪物有 #% 超越几率额外词缀",
+        "label_en": "Rare Monsters in Map have a #% Surpassing chance to have an additional Modifier",
+        "stat_id": "explicit.stat_3732878551",
+        "display": "地图稀有怪物有 ≥50% 超越几率额外词缀",
+        "min": 50,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 15
+              },
+              "map_iir": {
+                "min": 90
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_3793155082",
+                "value": {
+                  "min": 40
+                }
+              },
+              {
+                "id": "explicit.stat_3732878551",
+                "value": {
+                  "min": 50
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 86,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "ws:deli_t16_60",
+    "category": "waystone",
+    "subcategory": "Delirium",
+    "subcategory_zh": "迷雾涂油图",
+    "title": "T16 60%+ 迷雾高IIR涂油图",
+    "title_en": "T16 60%+ Delirious IIR",
+    "subtitle": "涂油 60%+ 迷雾配 T16 高稀有与怪群",
+    "tags": [
+      "迷雾",
+      "T16",
+      "涂油"
+    ],
+    "search_text": "ws:deli_t16_60 delirium 迷雾涂油图 t16 60%+ 迷雾高iir涂油图 t16 60%+ delirious iir 涂油 60%+ 迷雾配 t16 高稀有与怪群 迷雾 t16 涂油 区域内玩家处于 #% 迷雾状态 players in area are #% delirious",
+    "mods": [
+      {
+        "key": "ws_delirious",
+        "label": "区域内玩家处于 #% 迷雾状态",
+        "label_en": "Players in Area are #% Delirious",
+        "stat_id": "enchant.stat_1715784068",
+        "display": "区域内玩家处于 ≥60% 迷雾状态",
+        "min": 60,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 16
+              },
+              "map_iir": {
+                "min": 90
+              },
+              "map_packsize": {
+                "min": 25
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "enchant.stat_1715784068",
+                "value": {
+                  "min": 60
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 98,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "ws:deli_80_mf",
+    "category": "waystone",
+    "subcategory": "Delirium",
+    "subcategory_zh": "迷雾涂油图",
+    "title": "T15+ 80%+ 重度迷雾打宝图",
+    "title_en": "T15+ 80%+ Heavy Delirious",
+    "subtitle": "80%+ 重度迷雾涂油，顶级清图构筑收益拉满",
+    "tags": [
+      "迷雾",
+      "重度迷雾",
+      "MF"
+    ],
+    "search_text": "ws:deli_80_mf delirium 迷雾涂油图 t15+ 80%+ 重度迷雾打宝图 t15+ 80%+ heavy delirious 80%+ 重度迷雾涂油，顶级清图构筑收益拉满 迷雾 重度迷雾 mf 区域内玩家处于 #% 迷雾状态 players in area are #% delirious",
+    "mods": [
+      {
+        "key": "ws_delirious",
+        "label": "区域内玩家处于 #% 迷雾状态",
+        "label_en": "Players in Area are #% Delirious",
+        "stat_id": "enchant.stat_1715784068",
+        "display": "区域内玩家处于 ≥80% 迷雾状态",
+        "min": 80,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 15
+              },
+              "map_iir": {
+                "min": 80
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "enchant.stat_1715784068",
+                "value": {
+                  "min": 80
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 97,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "ws:deli_40_rare",
+    "category": "waystone",
+    "subcategory": "Delirium",
+    "subcategory_zh": "迷雾涂油图",
+    "title": "T15+ 40%+ 迷雾稀有怪速刷图",
+    "title_en": "T15+ 40%+ Delirious Rare Pack",
+    "subtitle": "性价比 40%+ 迷雾涂油 + 稀有怪数量≥40%",
+    "tags": [
+      "迷雾",
+      "稀有怪",
+      "性价比"
+    ],
+    "search_text": "ws:deli_40_rare delirium 迷雾涂油图 t15+ 40%+ 迷雾稀有怪速刷图 t15+ 40%+ delirious rare pack 性价比 40%+ 迷雾涂油 + 稀有怪数量≥40% 迷雾 稀有怪 性价比 区域内玩家处于 #% 迷雾状态 地图稀有怪物数量提高 #% players in area are #% delirious map has #% increased number of rare monsters",
+    "mods": [
+      {
+        "key": "ws_delirious",
+        "label": "区域内玩家处于 #% 迷雾状态",
+        "label_en": "Players in Area are #% Delirious",
+        "stat_id": "enchant.stat_1715784068",
+        "display": "区域内玩家处于 ≥40% 迷雾状态",
+        "min": 40,
+        "max": null
+      },
+      {
+        "key": "ws_rare_cnt",
+        "label": "地图稀有怪物数量提高 #%",
+        "label_en": "Map has #% increased number of Rare Monsters",
+        "stat_id": "explicit.stat_3793155082",
+        "display": "地图稀有怪物数量提高 ≥40%",
+        "min": 40,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 15
+              },
+              "map_packsize": {
+                "min": 25
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "enchant.stat_1715784068",
+                "value": {
+                  "min": 40
+                }
+              },
+              {
+                "id": "explicit.stat_3793155082",
+                "value": {
+                  "min": 40
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 87,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "ws:deli_pack_eff",
+    "category": "waystone",
+    "subcategory": "Delirium",
+    "subcategory_zh": "迷雾涂油图",
+    "title": "T15+ 迷雾怪群+怪物效能图",
+    "title_en": "T15+ Delirium Pack + Eff",
+    "subtitle": "迷雾涂油≥40% 配迷雾怪群与怪物效能加成",
+    "tags": [
+      "迷雾",
+      "迷雾怪群",
+      "效能"
+    ],
+    "search_text": "ws:deli_pack_eff delirium 迷雾涂油图 t15+ 迷雾怪群+怪物效能图 t15+ delirium pack + eff 迷雾涂油≥40% 配迷雾怪群与怪物效能加成 迷雾 迷雾怪群 效能 区域内玩家处于 #% 迷雾状态 地图内迷雾怪物群规模提高 #% 怪物效能提高 #% players in area are #% delirious delirium monsters in map have #% increased pack size monsters have #% increased effectiveness",
+    "mods": [
+      {
+        "key": "ws_delirious",
+        "label": "区域内玩家处于 #% 迷雾状态",
+        "label_en": "Players in Area are #% Delirious",
+        "stat_id": "enchant.stat_1715784068",
+        "display": "区域内玩家处于 ≥40% 迷雾状态",
+        "min": 40,
+        "max": null
+      },
+      {
+        "key": "ws_deli_pack",
+        "label": "地图内迷雾怪物群规模提高 #%",
+        "label_en": "Delirium Monsters in Map have #% increased Pack Size",
+        "stat_id": "explicit.stat_3465791711",
+        "display": "地图内迷雾怪物群规模提高 ≥25%",
+        "min": 25,
+        "max": null
+      },
+      {
+        "key": "ws_mon_eff",
+        "label": "怪物效能提高 #%",
+        "label_en": "Monsters have #% increased Effectiveness",
+        "stat_id": "explicit.stat_2065500219",
+        "display": "怪物效能提高 ≥25%",
+        "min": 25,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 15
+              },
+              "map_iir": {
+                "min": 70
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "enchant.stat_1715784068",
+                "value": {
+                  "min": 40
+                }
+              },
+              {
+                "id": "explicit.stat_3465791711",
+                "value": {
+                  "min": 25
+                }
+              },
+              {
+                "id": "explicit.stat_2065500219",
+                "value": {
+                  "min": 25
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 85,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "ws:safe_no_toxic_iir",
+    "category": "waystone",
+    "subcategory": "SafeFarm",
+    "subcategory_zh": "速刷安全图",
+    "title": "T15+ 无毒词安全打宝图",
+    "title_en": "T15+ Safe IIR (No Toxic Mods)",
+    "subtitle": "过滤诅咒/减回复/降抗上限/怪物穿透，≥2次复活",
+    "tags": [
+      "安全",
+      "无毒词",
+      "IIR"
+    ],
+    "search_text": "ws:safe_no_toxic_iir safefarm 速刷安全图 t15+ 无毒词安全打宝图 t15+ safe iir (no toxic mods) 过滤诅咒/减回复/降抗上限/怪物穿透，≥2次复活 安全 无毒词 iir 地图内物品稀有度提高 #% 玩家周期性受到时空锁链诅咒 玩家周期性受到元素要害诅咒 玩家生命和能量护盾回复率降低 #% 玩家最大抗性 #% 怪物伤害穿透 #% 元素抗性 #% increased rarity of items found in map players are periodically cursed with temporal chains players are periodically cursed with elemental weakness players have #% less recovery rate of life and energy shield #% maximum player resistances monster damage penetrates #% elemental resistances",
+    "mods": [
+      {
+        "key": "ws_map_iir",
+        "label": "地图内物品稀有度提高 #%",
+        "label_en": "#% increased Rarity of Items found in Map",
+        "stat_id": "explicit.stat_2306002879",
+        "display": "地图内物品稀有度提高 ≥45%",
+        "min": 45,
+        "max": null
+      },
+      {
+        "key": "ws_temp_chains_p",
+        "label": "玩家周期性受到时空锁链诅咒",
+        "label_en": "Players are periodically Cursed with Temporal Chains",
+        "stat_id": "explicit.stat_1629357380",
+        "display": "排除：玩家周期性受到时空锁链诅咒",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "ws_elem_weak_p",
+        "label": "玩家周期性受到元素要害诅咒",
+        "label_en": "Players are periodically Cursed with Elemental Weakness",
+        "stat_id": "explicit.stat_554690751",
+        "display": "排除：玩家周期性受到元素要害诅咒",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "ws_less_rec",
+        "label": "玩家生命和能量护盾回复率降低 #%",
+        "label_en": "Players have #% less Recovery Rate of Life and Energy Shield",
+        "stat_id": "explicit.stat_4181072906",
+        "display": "排除：玩家生命和能量护盾回复率降低 #%",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "ws_max_res",
+        "label": "玩家最大抗性 #%",
+        "label_en": "#% maximum Player Resistances",
+        "stat_id": "explicit.stat_3376488707",
+        "display": "排除：玩家最大抗性 #%",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "ws_mon_pen",
+        "label": "怪物伤害穿透 #% 元素抗性",
+        "label_en": "Monster Damage Penetrates #% Elemental Resistances",
+        "stat_id": "explicit.stat_1898978455",
+        "display": "排除：怪物伤害穿透 #% 元素抗性",
+        "min": null,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 15
+              },
+              "map_iir": {
+                "min": 80
+              },
+              "map_packsize": {
+                "min": 25
+              },
+              "map_revives": {
+                "min": 2
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_2306002879",
+                "value": {
+                  "min": 45
+                }
+              }
+            ]
+          },
+          {
+            "type": "not",
+            "filters": [
+              {
+                "id": "explicit.stat_1629357380"
+              },
+              {
+                "id": "explicit.stat_554690751"
+              },
+              {
+                "id": "explicit.stat_4181072906"
+              },
+              {
+                "id": "explicit.stat_3376488707"
+              },
+              {
+                "id": "explicit.stat_1898978455"
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 89,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "ws:safe_exp_farm",
+    "category": "waystone",
+    "subcategory": "SafeFarm",
+    "subcategory_zh": "速刷安全图",
+    "title": "T15+ 安全高经验冲级图",
+    "title_en": "T15+ Safe High EXP",
+    "subtitle": "经验≥35% 且屏蔽时空锁链/减回复/降抗，稳妥升级",
+    "tags": [
+      "安全",
+      "经验",
+      "冲级"
+    ],
+    "search_text": "ws:safe_exp_farm safefarm 速刷安全图 t15+ 安全高经验冲级图 t15+ safe high exp 经验≥35% 且屏蔽时空锁链/减回复/降抗，稳妥升级 安全 经验 冲级 地图内经验获取提高 #% 玩家周期性受到时空锁链诅咒 玩家生命和能量护盾回复率降低 #% 玩家最大抗性 #% 怪物伤害穿透 #% 元素抗性 #% increased experience gain in map players are periodically cursed with temporal chains players have #% less recovery rate of life and energy shield #% maximum player resistances monster damage penetrates #% elemental resistances",
+    "mods": [
+      {
+        "key": "ws_exp",
+        "label": "地图内经验获取提高 #%",
+        "label_en": "#% increased Experience gain in Map",
+        "stat_id": "explicit.stat_57434274",
+        "display": "地图内经验获取提高 ≥25%",
+        "min": 25,
+        "max": null
+      },
+      {
+        "key": "ws_temp_chains_p",
+        "label": "玩家周期性受到时空锁链诅咒",
+        "label_en": "Players are periodically Cursed with Temporal Chains",
+        "stat_id": "explicit.stat_1629357380",
+        "display": "排除：玩家周期性受到时空锁链诅咒",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "ws_less_rec",
+        "label": "玩家生命和能量护盾回复率降低 #%",
+        "label_en": "Players have #% less Recovery Rate of Life and Energy Shield",
+        "stat_id": "explicit.stat_4181072906",
+        "display": "排除：玩家生命和能量护盾回复率降低 #%",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "ws_max_res",
+        "label": "玩家最大抗性 #%",
+        "label_en": "#% maximum Player Resistances",
+        "stat_id": "explicit.stat_3376488707",
+        "display": "排除：玩家最大抗性 #%",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "ws_mon_pen",
+        "label": "怪物伤害穿透 #% 元素抗性",
+        "label_en": "Monster Damage Penetrates #% Elemental Resistances",
+        "stat_id": "explicit.stat_1898978455",
+        "display": "排除：怪物伤害穿透 #% 元素抗性",
+        "min": null,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 15
+              },
+              "map_experience": {
+                "min": 35
+              },
+              "map_packsize": {
+                "min": 25
+              },
+              "map_revives": {
+                "min": 2
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_57434274",
+                "value": {
+                  "min": 25
+                }
+              }
+            ]
+          },
+          {
+            "type": "not",
+            "filters": [
+              {
+                "id": "explicit.stat_1629357380"
+              },
+              {
+                "id": "explicit.stat_4181072906"
+              },
+              {
+                "id": "explicit.stat_3376488707"
+              },
+              {
+                "id": "explicit.stat_1898978455"
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 82,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "ws:safe_gold_farm",
+    "category": "waystone",
+    "subcategory": "SafeFarm",
+    "subcategory_zh": "速刷安全图",
+    "title": "T15+ 安全高金币速刷图",
+    "title_en": "T15+ Safe Gold Farm",
+    "subtitle": "金币≥60% + 怪群≥25%，排除减回复与元素要害",
+    "tags": [
+      "安全",
+      "金币",
+      "速刷"
+    ],
+    "search_text": "ws:safe_gold_farm safefarm 速刷安全图 t15+ 安全高金币速刷图 t15+ safe gold farm 金币≥60% + 怪群≥25%，排除减回复与元素要害 安全 金币 速刷 地图内金币掉落提高 #% 玩家周期性受到时空锁链诅咒 玩家周期性受到元素要害诅咒 玩家生命和能量护盾回复率降低 #% #% increased gold found in map (gold piles) players are periodically cursed with temporal chains players are periodically cursed with elemental weakness players have #% less recovery rate of life and energy shield",
+    "mods": [
+      {
+        "key": "ws_gold",
+        "label": "地图内金币掉落提高 #%",
+        "label_en": "#% increased Gold found in Map (Gold Piles)",
+        "stat_id": "explicit.stat_1276056105",
+        "display": "地图内金币掉落提高 ≥40%",
+        "min": 40,
+        "max": null
+      },
+      {
+        "key": "ws_temp_chains_p",
+        "label": "玩家周期性受到时空锁链诅咒",
+        "label_en": "Players are periodically Cursed with Temporal Chains",
+        "stat_id": "explicit.stat_1629357380",
+        "display": "排除：玩家周期性受到时空锁链诅咒",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "ws_elem_weak_p",
+        "label": "玩家周期性受到元素要害诅咒",
+        "label_en": "Players are periodically Cursed with Elemental Weakness",
+        "stat_id": "explicit.stat_554690751",
+        "display": "排除：玩家周期性受到元素要害诅咒",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "ws_less_rec",
+        "label": "玩家生命和能量护盾回复率降低 #%",
+        "label_en": "Players have #% less Recovery Rate of Life and Energy Shield",
+        "stat_id": "explicit.stat_4181072906",
+        "display": "排除：玩家生命和能量护盾回复率降低 #%",
+        "min": null,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 15
+              },
+              "map_gold": {
+                "min": 60
+              },
+              "map_packsize": {
+                "min": 25
+              },
+              "map_revives": {
+                "min": 2
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_1276056105",
+                "value": {
+                  "min": 40
+                }
+              }
+            ]
+          },
+          {
+            "type": "not",
+            "filters": [
+              {
+                "id": "explicit.stat_1629357380"
+              },
+              {
+                "id": "explicit.stat_554690751"
+              },
+              {
+                "id": "explicit.stat_4181072906"
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 78,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  },
+  {
+    "id": "ws:safe_t16_pack",
+    "category": "waystone",
+    "subcategory": "SafeFarm",
+    "subcategory_zh": "速刷安全图",
+    "title": "T16 安全高群规模多复活图",
+    "title_en": "T16 Safe High Pack Size",
+    "subtitle": "T16 怪群≥30% 且≥2次复活，屏蔽全套常见毒词",
+    "tags": [
+      "安全",
+      "T16",
+      "多复活"
+    ],
+    "search_text": "ws:safe_t16_pack safefarm 速刷安全图 t16 安全高群规模多复活图 t16 safe high pack size t16 怪群≥30% 且≥2次复活，屏蔽全套常见毒词 安全 t16 多复活 地图内怪物群规模提高 #% 玩家周期性受到时空锁链诅咒 玩家周期性受到元素要害诅咒 玩家周期性受到衰弱诅咒 玩家生命和能量护盾回复率降低 #% 玩家最大抗性 #% #% increased pack size in map players are periodically cursed with temporal chains players are periodically cursed with elemental weakness players are periodically cursed with enfeeble players have #% less recovery rate of life and energy shield #% maximum player resistances",
+    "mods": [
+      {
+        "key": "ws_pack_size",
+        "label": "地图内怪物群规模提高 #%",
+        "label_en": "#% increased Pack Size in Map",
+        "stat_id": "explicit.stat_2017682521",
+        "display": "地图内怪物群规模提高 ≥20%",
+        "min": 20,
+        "max": null
+      },
+      {
+        "key": "ws_temp_chains_p",
+        "label": "玩家周期性受到时空锁链诅咒",
+        "label_en": "Players are periodically Cursed with Temporal Chains",
+        "stat_id": "explicit.stat_1629357380",
+        "display": "排除：玩家周期性受到时空锁链诅咒",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "ws_elem_weak_p",
+        "label": "玩家周期性受到元素要害诅咒",
+        "label_en": "Players are periodically Cursed with Elemental Weakness",
+        "stat_id": "explicit.stat_554690751",
+        "display": "排除：玩家周期性受到元素要害诅咒",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "ws_enfeeble_p",
+        "label": "玩家周期性受到衰弱诅咒",
+        "label_en": "Players are periodically Cursed with Enfeeble",
+        "stat_id": "explicit.stat_2029171424",
+        "display": "排除：玩家周期性受到衰弱诅咒",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "ws_less_rec",
+        "label": "玩家生命和能量护盾回复率降低 #%",
+        "label_en": "Players have #% less Recovery Rate of Life and Energy Shield",
+        "stat_id": "explicit.stat_4181072906",
+        "display": "排除：玩家生命和能量护盾回复率降低 #%",
+        "min": null,
+        "max": null
+      },
+      {
+        "key": "ws_max_res",
+        "label": "玩家最大抗性 #%",
+        "label_en": "#% maximum Player Resistances",
+        "stat_id": "explicit.stat_3376488707",
+        "display": "排除：玩家最大抗性 #%",
+        "min": null,
+        "max": null
+      }
+    ],
+    "query_global": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "map.waystone"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "map_filters": {
+            "filters": {
+              "map_tier": {
+                "min": 16
+              },
+              "map_packsize": {
+                "min": 30
+              },
+              "map_revives": {
+                "min": 2
+              }
+            }
+          },
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_2017682521",
+                "value": {
+                  "min": 20
+                }
+              }
+            ]
+          },
+          {
+            "type": "not",
+            "filters": [
+              {
+                "id": "explicit.stat_1629357380"
+              },
+              {
+                "id": "explicit.stat_554690751"
+              },
+              {
+                "id": "explicit.stat_2029171424"
+              },
+              {
+                "id": "explicit.stat_4181072906"
+              },
+              {
+                "id": "explicit.stat_3376488707"
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "query_cn": null,
+    "snapshot_global": {
+      "low": "参考实时",
+      "mid": "",
+      "value_c": 83,
+      "count": 0,
+      "date": "curated-1.0"
+    },
+    "snapshot_cn": null,
+    "is_custom": false
+  }
+]
