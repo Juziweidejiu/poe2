@@ -1,11 +1,12 @@
 import { fetchBuilderMeta, buildLink, createCustomEntry, showToast } from './api.js';
 import { escapeHtml } from './render.js';
+import { updateBuilderRegexBar } from './regex_modal.js';
 
 const metaCache = new Map();
 const CATEGORY_NAMES = { tablet: '石板', waystone: '异界地图', base: '装备底材', jewel: '珠宝' };
 const state = {
   modalEl: null, onSaved: null, category: 'tablet', meta: null,
-  timer: null, reqSeq: 0, lastParams: null, lastLink: null,
+  timer: null, reqSeq: 0, lastParams: null, lastLink: null, regexModeBound: false,
 };
 
 const qs = (id) => document.getElementById(id);
@@ -202,11 +203,18 @@ function collectParams(category, bodyEl) {
   return {};
 }
 
+function syncBuilderRegex(params = state.lastParams) {
+  const barEl = qs('builderRegexBar');
+  if (!barEl) return;
+  Promise.resolve(updateBuilderRegexBar(barEl, state.category, params || {})).catch(() => {});
+}
+
 async function rebuildLinks() {
   const bodyEl = qs('builderBody'), summaryEl = qs('builderSummary');
   if (!bodyEl) return;
   const params = collectParams(state.category, bodyEl);
   state.lastParams = params;
+  syncBuilderRegex(params);
   const seq = ++state.reqSeq;
   try {
     const res = await buildLink({ category: state.category, params });
@@ -255,6 +263,14 @@ export function initBuilderModal(modalEl, { onSaved } = {}) {
   state.modalEl = modalEl || qs('builderDialog');
   state.onSaved = onSaved || null;
   if (!state.modalEl) return;
+
+  if (!state.regexModeBound) {
+    state.regexModeBound = true;
+    window.addEventListener('poe2:regex-mode-change', () => {
+      const modal = state.modalEl || qs('builderDialog');
+      if (modal?.open) syncBuilderRegex();
+    });
+  }
 
   state.modalEl.addEventListener('click', (e) => {
     if (e.target === state.modalEl || e.target.closest('[data-close-modal], .modal-close, #builderClose')) {

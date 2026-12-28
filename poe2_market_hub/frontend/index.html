@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PoE2 1.0 国际服高价词条与查价工作台</title>
   <link rel="stylesheet" href="/static/styles.css" />
+  <link rel="stylesheet" href="/static/regex.css" />
 </head>
 <body>
   <div class="app-shell">
@@ -33,6 +34,12 @@
         />
       </div>
       <div class="toolbar-actions">
+        <select id="regexModeSelect" class="select" aria-label="客户端语言模式" title="仓库搜索正则客户端语言模式">
+          <option value="shss" selected>易刷/SHSS简中补丁</option>
+          <option value="cn">官方简中</option>
+          <option value="en">国际服英文</option>
+        </select>
+        <button id="regexToolboxBtn" type="button" class="btn">仓库正则</button>
         <button id="pasteBtn" type="button" class="btn btn-primary">粘贴物品识别</button>
         <button id="builderBtn" type="button" class="btn btn-accent">自选词缀查价</button>
         <button id="addCustomBtn" type="button" class="btn btn-secondary">新增收藏</button>
@@ -97,6 +104,16 @@
       <button id="builderClose" type="button" class="btn-icon" aria-label="关闭">✕</button>
     </div>
     <div id="builderBody" class="dialog-body"></div>
+    <div id="builderRegexBar" aria-label="同步仓库搜索正则">
+      <div class="builder-regex-head">
+        <span class="builder-regex-title">同步仓库搜索正则</span>
+        <span id="builderRegexCount">0 / 250 字</span>
+      </div>
+      <div class="builder-regex-row">
+        <code id="builderRegexCode" class="regex-code">选择词缀条件后自动生成仓库搜索正则…</code>
+        <button id="builderCopyRegexBtn" type="button" class="btn-copy-regex" disabled>复制正则</button>
+      </div>
+    </div>
     <div class="dialog-footer dialog-footer-split">
       <div id="builderSummary" class="builder-summary">尚未选择词缀</div>
       <div class="dialog-actions">
@@ -145,6 +162,25 @@
         <button id="customSubmit" type="submit" class="btn btn-primary">保存收藏</button>
       </div>
     </form>
+  </dialog>
+
+  <dialog id="regexDialog" class="dialog dialog-wide">
+    <div class="dialog-header">
+      <h2 class="dialog-title">仓库搜索正则工具箱</h2>
+      <div class="regex-dialog-controls">
+        <select id="regexModalMode" class="select" aria-label="客户端语言模式">
+          <option value="shss" selected>易刷/SHSS简中补丁</option>
+          <option value="cn">官方简中</option>
+          <option value="en">国际服英文</option>
+        </select>
+        <button id="regexClose" type="button" class="btn-icon" aria-label="关闭">✕</button>
+      </div>
+    </div>
+    <div class="regex-tabs" role="tablist" aria-label="正则工具箱模式">
+      <button id="regexTabPresets" type="button" class="active" role="tab">一键实战预设</button>
+      <button id="regexTabCustom" type="button" role="tab">自定义组合生成器</button>
+    </div>
+    <div id="regexBody" class="dialog-body"></div>
   </dialog>
 
   <script type="module" src="/static/js/main.js"></script>

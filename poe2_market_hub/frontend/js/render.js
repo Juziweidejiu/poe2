@@ -180,6 +180,7 @@ function buildCardElement(item) {
       </div>
       <div class="card-secondary-actions">
         ${item?.is_custom ? '<button type="button" class="btn-delete-custom" data-action="delete">删除</button>' : ''}
+        <button type="button" class="btn-copy-regex" data-action="copy-regex" data-id="${escapeHtml(item?.id ?? '')}">复制正则</button>
         <button type="button" class="btn-use-builder" data-action="builder">二次调整</button>
       </div>
     </footer>`;
@@ -226,6 +227,8 @@ export function renderCards(container, items, handlers) {
       handlers?.onRefresh?.(entryId, actionBtn, cardEl);
     } else if (action === 'delete') {
       handlers?.onDeleteCustom?.(entryId);
+    } else if (action === 'copy-regex') {
+      handlers?.onCopyRegex?.(actionBtn.dataset.id || entryId, actionBtn, itemMap.get(entryId) || null);
     } else if (action === 'builder') {
       const item = itemMap.get(entryId);
       if (item) handlers?.onUseInBuilder?.(item);

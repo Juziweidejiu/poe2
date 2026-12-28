@@ -20,6 +20,12 @@ from .models import (
     CATEGORIES, CATEGORY_LABELS, DATA_DIR, HUB_ROOT,
     LEAGUE_CN, LEAGUE_GLOBAL, build_trade_url, entry_sort_value,
 )
+from .stash_regex import (
+    build_regex_for_entry,
+    build_regex_from_builder,
+    build_regex_from_toolbox,
+    list_presets_payload,
+)
 from .store import CatalogStore, CustomEntryStore, PriceCacheStore
 from .trade_service import LivePriceService
 
@@ -287,6 +293,40 @@ def create_app(data_dir: Path = DATA_DIR, frontend_dir: Path | None = None) -> S
             return JSONResponse({"error": f"Custom entry not found: {entry_id}"}, status_code=404)
         return JSONResponse({"deleted": True})
 
+    async def get_regex_presets(request: Request) -> JSONResponse:
+        qp = request.query_params
+        return JSONResponse(list_presets_payload(mode=qp.get("mode") or "shss", category=qp.get("category")))
+
+    async def get_regex_entry(request: Request) -> JSONResponse:
+        entry_id = request.path_params["entry_id"]
+        entry = _find_entry_by_id(entry_id)
+        if not entry:
+            return JSONResponse({"error": f"Entry not found: {entry_id}"}, status_code=404)
+        cat = str(entry.get("category") or "").strip().lower()
+        metas = {cat: catalog_store.load_meta(cat)} if cat in CATEGORIES else {c: catalog_store.load_meta(c) for c in CATEGORIES}
+        res = build_regex_for_entry(entry, mode=request.query_params.get("mode") or "shss", metas=metas)
+        return JSONResponse({"entry_id": entry_id, **res})
+
+    async def post_regex_build(request: Request) -> JSONResponse:
+        try:
+            body = await _read_json(request)
+        except (ValueError, json.JSONDecodeError) as exc:
+            return JSONResponse({"error": str(exc)}, status_code=400)
+        source = str(body.get("source") or "").strip().lower()
+        mode = str(body.get("mode") or "shss")
+        try:
+            if source == "builder":
+                cat = str(body.get("category") or "").strip().lower()
+                if cat not in CATEGORIES:
+                    return JSONResponse({"error": f"Invalid builder category: {cat}"}, status_code=400)
+                params = body.get("params") if isinstance(body.get("params"), dict) else {}
+                return JSONResponse(build_regex_from_builder(cat, params, mode=mode, meta=catalog_store.load_meta(cat)))
+            if source == "toolbox":
+                return JSONResponse(build_regex_from_toolbox(body))
+        except ValueError as exc:
+            return JSONResponse({"error": str(exc)}, status_code=400)
+        return JSONResponse({"error": f"Invalid or missing source: {source!r}"}, status_code=400)
+
     routes = [
         Route("/", endpoint=index, methods=["GET"]),
         Route("/api/meta", endpoint=get_meta, methods=["GET"]),
@@ -298,6 +338,9 @@ def create_app(data_dir: Path = DATA_DIR, frontend_dir: Path | None = None) -> S
         Route("/api/custom", endpoint=get_custom, methods=["GET"]),
         Route("/api/custom", endpoint=post_custom, methods=["POST"]),
         Route("/api/custom/{entry_id:str}", endpoint=delete_custom, methods=["DELETE"]),
+        Route("/api/regex/presets", endpoint=get_regex_presets, methods=["GET"]),
+        Route("/api/regex/entry/{entry_id:path}", endpoint=get_regex_entry, methods=["GET"]),
+        Route("/api/regex/build", endpoint=post_regex_build, methods=["POST"]),
         Mount("/static", app=StaticFiles(directory=str(resolved_frontend)), name="static"),
     ]
     return Starlette(routes=routes)

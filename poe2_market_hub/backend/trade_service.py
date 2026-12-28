@@ -198,8 +198,12 @@ class LivePriceService:
 
     def _get_client(self) -> Any:
         if self._client is None:
-            from poe2brain.trade.trade2_client import Trade2Client
-            self._client = Trade2Client()
+            try:
+                from poe2brain.trade.trade2_client import Trade2Client
+                self._client = Trade2Client()
+            except ImportError:
+                from .trade2_fallback import FallbackTrade2Client
+                self._client = FallbackTrade2Client()
         return self._client
 
     def _get_rates(self, league: str) -> tuple[float, float, dict[str, float]]:
@@ -210,8 +214,12 @@ class LivePriceService:
         rates_map: dict[str, float] = {"exalted": 1.0, "chaos": chaos_ex, "divine": div_ex}
         try:
             if self._economy is None:
-                from poe2brain.trade.trade2_client import EconomyService
-                self._economy = EconomyService()
+                try:
+                    from poe2brain.trade.trade2_client import EconomyService
+                    self._economy = EconomyService()
+                except ImportError:
+                    from .trade2_fallback import FallbackEconomyService
+                    self._economy = FallbackEconomyService()
             ref = self._economy.get_reference_rates(league)
             if ref and getattr(ref, "divine_exalted", 0) > 0:
                 div_ex = float(ref.divine_exalted)
@@ -288,7 +296,10 @@ class LivePriceService:
                 if not valid:
                     return self._save(cache_key, self._empty_payload("empty", trade_url, total=total))
 
-                from poe2brain.trade.trade2_client import summarize_price_check
+                try:
+                    from poe2brain.trade.trade2_client import summarize_price_check
+                except ImportError:
+                    from .trade2_fallback import fallback_summarize_price_check as summarize_price_check
                 summary = summarize_price_check(
                     valid, league=league, query_id=getattr(search_resp, "id", None),
                     trade_url=trade_url, total_matches=total, divine_exalted=div_ex,

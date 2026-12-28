@@ -1,6 +1,7 @@
 import { createCustomEntry, deleteCustomEntry, fetchEntries, fetchMeta, refreshPrice, showToast } from './api.js';
 import { initBuilderModal, openBuilder } from './builder.js';
 import { clearPasteMatch, initPasteModal, openPasteModal, runPasteText } from './paste.js';
+import { copyEntryRegex, getClientMode, initRegexModal, openRegexModal, setClientMode } from './regex_modal.js';
 import { renderCards, renderCategories, renderSubcategories, updateCardLivePrice } from './render.js';
 
 const BATCH_INTERVAL_MS = 3500;
@@ -60,7 +61,12 @@ function findCardEl(entryId) {
 
 function renderList(items, totalLabel = null) {
   state.visibleItems = Array.isArray(items) ? items : [];
-  renderCards(dom.cardsGrid, state.visibleItems, { onRefresh: handleSingleRefresh, onDeleteCustom: handleDeleteCustom, onUseInBuilder: handleUseInBuilder });
+  renderCards(dom.cardsGrid, state.visibleItems, {
+    onRefresh: handleSingleRefresh,
+    onDeleteCustom: handleDeleteCustom,
+    onUseInBuilder: handleUseInBuilder,
+    onCopyRegex: (id, btnEl) => copyEntryRegex(id, btnEl),
+  });
   if (dom.resultCount) dom.resultCount.textContent = totalLabel ?? `共 ${state.visibleItems.length} 条`;
 }
 
@@ -291,17 +297,29 @@ function bindControls() {
   dom.pasteBtn?.addEventListener('click', () => openPasteModal());
   dom.builderBtn?.addEventListener('click', () => openBuilder(state.category));
   dom.batchRefreshBtn?.addEventListener('click', handleBatchRefresh);
+  if (dom.regexModeSelect) {
+    dom.regexModeSelect.value = getClientMode();
+    dom.regexModeSelect.addEventListener('change', (e) => {
+      if (e.target.value !== getClientMode()) setClientMode(e.target.value);
+    });
+  }
+  dom.regexToolboxBtn?.addEventListener('click', () => {
+    if (!dom.regexDialog?.open && !dom.regexDialog?.hasAttribute?.('open')) openRegexModal();
+  });
 }
 
 async function init() {
   const ids = [
     'leagueBadge', 'rateStatusBadge', 'searchInput', 'pasteBtn', 'builderBtn', 'addCustomBtn',
+    'regexModeSelect', 'regexToolboxBtn', 'regexDialog',
     'categoryTabs', 'subcatBar', 'sortSelect', 'batchRefreshBtn', 'resetBtn', 'resultCount',
     'matchBanner', 'pasteResultPanel', 'cardsGrid', 'pasteDialog', 'builderDialog',
     'customDialog', 'customClose', 'customForm', 'customTitle', 'customCategory',
     'customSubcat', 'customNote', 'customUrlOrJson', 'customSubmit',
   ];
   dom = Object.fromEntries(ids.map((id) => [id, qs(id)]));
+
+  initRegexModal(dom.regexDialog);
 
   initBuilderModal(dom.builderDialog, {
     onSaved: async () => {
