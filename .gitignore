@@ -10,6 +10,12 @@
 poe2_market_hub/data/price_cache.db
 poe2_market_hub/data/custom_entries.json
 
+# SmartFilter local config, runtime price cache, client backups & binary patch packs
+SmartFilter/config.json
+SmartFilter/cache/market_cache.json
+SmartFilter/backups/
+SmartFilter/patch/
+
 # Duplicate auto-generated skill dirs (recreated by `pob2 setup --workspace`)
 /.claude/
 /.dsh/

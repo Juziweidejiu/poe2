@@ -130,7 +130,26 @@ python tools/tree_optimizer.py build.xml --swap-count 3 --render respec.png
 python tools/tree_optimizer.py build.xml --mode both --top 8 --swap-count 3 --json
 ```
 
-## 7. `poe2brain` 与 `pob4agents`（可选增强）
+## 7. 智能物价过滤器与客户端辅助 (`SmartFilter/`)
+基于 PySide6 的 PoE2 1.0 动态物价过滤器生成、悬浮查价与客户端辅助工具集：
+
+```powershell
+# 启动图形界面（或直接双击根目录 启动智能过滤器.bat）
+python SmartFilter/main.py
+
+# 无界面拉取实时行情并生成 .filter（支持 --offline 使用本地缓存）
+python SmartFilter/main.py --headless-generate
+
+# 运行 SmartFilter 单元测试
+python -m unittest SmartFilter/test_smart_filter.py -v
+```
+
+- **动态物价过滤**：拉取 `poe2scout` / `poe.ninja` 实时行情，按通货/符文/暗金分档与流派底子包生成 `.filter` 并输出到本机 `Documents\My Games\Path of Exile 2`。
+- **悬浮行情查价条 (`price_overlay.py`)**：无侵入全局热键（默认 `F2`）读取物品并展示离线中英词典 + 实时行情。
+- **客户端标价与补丁 (`label_patcher.py` / `shss_patcher.py`)**：支持 Steam `Bundles2` 与官网独立版 `Content.ggpk` 增量操作与无损还原（大体积备份 `backups/`、二进制补丁包 `patch/` 与本机 `config.json` 已列入 `.gitignore`）。
+- 依赖：`pip install PySide6 requests`（客户端 Bundle 解压额外需要 `ooz`）。
+
+## 8. `poe2brain` 与 `pob4agents`（可选增强）
 - **`.agents/skills/poe2brain`** — 上游 [lifan-builds/poe2brain](https://github.com/lifan-builds/poe2brain) (GPL-3.0-only)，支持 MCP + CLI（`poe2brain\.venv\Scripts\poe2.exe`），免 `POESESSID`。
 - **`.agents/skills/pob2`** — 上游 [Path-of-Agents/pob4agents](https://github.com/Path-of-Agents/pob4agents) (GPL-3.0-only)，提供中文汉化引擎缓存与 66 张离线机制知识卡。
 - **可选私密凭证**（仅按需配在本地环境变量，切勿发聊天框或写入仓库）：
