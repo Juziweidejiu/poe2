@@ -109,7 +109,7 @@ class TestStashRegex(unittest.TestCase):
             self.assertEqual(data["max_length"], REGEX_MAX_LEN)
             self.assertEqual({m["id"] for m in data["modes"]}, {"shss", "cn", "en"})
             self.assertEqual(set(data["chips"]), {"waystone_pos", "waystone_avoid", "tablet_prefix", "tablet_suffix"})
-            self.assertEqual(len(data["presets"]), 15)
+            self.assertGreaterEqual(len(data["presets"]), 20)
             for p in data["presets"]:
                 rx = p["regex"]
                 self.assertTrue(rx.strip(), f"Empty preset: {p['id']} ({mode})")
@@ -118,7 +118,7 @@ class TestStashRegex(unittest.TestCase):
                 self.assertFalse(p["over_limit"])
                 self._assert_valid_negation(rx)
 
-        for cat, cnt in (("waystone", 6), ("tablet_expedition", 3), ("tablet_other", 4), ("base_jewel", 2)):
+        for cat, cnt in (("waystone", 10), ("tablet_expedition", 4), ("tablet_other", 4), ("base_jewel", 2)):
             items = self.client.get("/api/regex/presets", params={"mode": "shss", "category": cat}).json()["presets"]
             self.assertEqual(len(items), cnt)
             self.assertTrue(all(p["category"] == cat for p in items))
@@ -322,7 +322,7 @@ class TestStashRegex(unittest.TestCase):
             for c in chips:
                 chip_count += 1
                 corpus.append((f"chip:{grp}:{c['id']}", c["token"]))
-        self.assertEqual(chip_count, 33)
+        self.assertEqual(chip_count, 34)
 
         # All 86+20+61 meta stats
         for fname in ("meta_tablets.json", "meta_waystones.json", "meta_jewels.json"):

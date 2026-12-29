@@ -86,7 +86,42 @@ STASH_REGEX_PRESETS: Final[list[dict[str, Any]]] = [
         '"最大抗性|护盾回复|时空锁链|穿透.*元素抗|点燃地面|冰缓地面|感电地面|元素要害"',
         '"maximum Player|Recovery Rate|Temporal Chains|Penetrates|Ignited Ground|Chilled Ground|Shocked Ground|Elemental Weakness"',
     ),
-    # --- tablet_expedition (3 条) ---
+    _preset(
+        "ws_exp_daily", "waystone", "炸坟日常稳刷图（T15+ 效能≥25+怪稀≥30排4毒瘤）",
+        "炸坟中低配日常主力引路石：怪物效能≥25% 且怪物稀有度≥30%，排除 4 大防暴毙毒瘤。", ["炸坟", "日常刷图", "效能", "排毒瘤"],
+        f'"1[56] 阶" "效能.*(2[5-9]|[3-9]\\d|\\d{{3}})" "物稀.*([3-9]\\d|\\d{{3}})" {_AV4_SHSS}',
+        f'"1[56] 阶" "怪物效能.*(2[5-9]|[3-9]\\d|\\d{{3}})" "怪物稀有度.*([3-9]\\d|\\d{{3}})" {_AV4_CN}',
+        f'"Tier 1[56]" "Effectiveness.*(2[5-9]|[3-9]\\d|\\d{{3}})" "Monster Rarity.*([3-9]\\d|\\d{{3}})" {_AV4_EN}',
+    ),
+    _preset(
+        "ws_exp_high_eff", "waystone", "炸坟高能冲刺图（T15+ 效能≥50 排4毒瘤）",
+        "炸坟核心吃怪物效能乘区，直接从仓库挑出 50%+ 高效能图且避开 4 大危险词缀。", ["炸坟", "高效能", "排毒瘤"],
+        f'"1[56] 阶" "效能.*([5-9]\\d|\\d{{3}})" {_AV4_SHSS}',
+        f'"1[56] 阶" "怪物效能.*([5-9]\\d|\\d{{3}})" {_AV4_CN}',
+        f'"Tier 1[56]" "Effectiveness.*([5-9]\\d|\\d{{3}})" {_AV4_EN}',
+    ),
+    _preset(
+        "ws_exp_jadom", "waystone", "炸坟贾多专刷图（已腐化 + 效能≥30 排4毒瘤）",
+        "走贾多间谍之道必须用已瓦引路石：锁定已腐化且怪物效能≥30%，并排除 4 毒瘤。", ["炸坟", "贾多", "已腐化", "排毒瘤"],
+        f'"已汙染" "效能.*([3-9]\\d|\\d{{3}})" {_AV4_SHSS}',
+        f'"已腐化" "怪物效能.*([3-9]\\d|\\d{{3}})" {_AV4_CN}',
+        f'"Corrupted" "Effectiveness.*([3-9]\\d|\\d{{3}})" {_AV4_EN}',
+    ),
+    _preset(
+        "ws_exp_pure60", "waystone", "炸坟极限纯效能图（T15+ 效能≥60 冲高收益）",
+        "炸坟高配冲 60%~86% 极限效能大货图，不排毒瘤避免漏掉可洗/可卖高能底子。", ["炸坟", "纯效能", "高价图"],
+        '"1[56] 阶" "效能.*([6-9]\\d|\\d{3})"',
+        '"1[56] 阶" "怪物效能.*([6-9]\\d|\\d{3})"',
+        '"Tier 1[56]" "Effectiveness.*([6-9]\\d|\\d{3})"',
+    ),
+    # --- tablet_expedition (4 条) ---
+    _preset(
+        "tab_exp_self_farm", "tablet_expedition", "炸坟自用日常刷图石板（好前缀+符文/爆炸/日志）",
+        "不局限于 30D 天价货，一键挑出适合自己日常插图刷炸坟的效用/怪稀+符文/范围/日志石板。", ["炸坟", "自用刷图", "实用"],
+        '"先祖秘藏" "怪物的效用|怪物稀有度|稀有怪物數量" "符文怪物印記|炸藥的範圍|探險日誌|複製地圖中的符文|額外一個維里西姆|額外符文詞綴"',
+        '"先祖秘藏" "怪物的效能|怪物稀有度|稀有怪物数量" "符文怪物标记|爆炸范围|日志数量|复制符文怪物|额外.*维金残片|额外.*符文词缀"',
+        '"Expedition" "Effectiveness|Monster Rarity|Rare Monsters" "Runic Monster Markers|Explosive Area|Logbooks|Duplicate Runic|additional Verisium Remnant|additional Runic"',
+    ),
     _preset(
         "tab_exp_t0", "tablet_expedition", "炸坟 T0 四大神词单捞",
         "精准匹配炸坟 4 大硬通货后缀（额外变动/额外维里西姆/复制符文/额外符文词缀），不含廉价掉落词。", ["炸坟", "T0", "精准"],
@@ -160,6 +195,7 @@ TOOLBOX_CHIPS: Final[dict[str, list[dict[str, Any]]]] = {
         _chip("ws_pack", "怪物群规模", "群规模", "怪物群规模", "Pack Size", True, 20, "after"),
         _chip("ws_drop", "引路石掉落", "掉落", "引路石掉落", "Waystone Drop", True, 60, "after"),
         _chip("ws_t15", "仅 T15/T16", "1[56] 阶", "1[56] 阶", "Tier 1[56]"),
+        _chip("ws_corrupt", "已腐化（瓦图）", "已汙染", "已腐化", "Corrupted"),
         _chip("ws_deli", "迷雾涂油", "譫妄為", "迷雾状态", "Delirious"),
         _chip("ws_iiq", "物品数量", "物品數量", "物品数量", "Quantity of Items", True, 15, "before"),
     ],

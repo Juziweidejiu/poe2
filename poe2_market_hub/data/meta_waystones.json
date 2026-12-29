@@ -1,6 +1,11 @@
 {
   "subcategories": [
     {
+      "id": "Expedition",
+      "label": "炸坟专刷图",
+      "label_en": "Expedition Farm"
+    },
+    {
       "id": "T16",
       "label": "T16 终局图",
       "label_en": "T16 Endgame"
@@ -8,16 +13,11 @@
     {
       "id": "MF",
       "label": "打宝高稀有",
-      "label_en": "Magic Find / IIR"
-    },
-    {
-      "id": "Delirium",
-      "label": "迷雾涂油图",
-      "label_en": "Delirious Instilled"
+      "label_en": "Magic Find / Rarity"
     },
     {
       "id": "SafeFarm",
-      "label": "速刷安全图",
+      "label": "无毒安全图",
       "label_en": "Safe Fast Farm"
     }
   ],
@@ -31,12 +31,28 @@
       "step": 1
     },
     {
+      "key": "map_magic_monsters",
+      "label": "怪物效能 %",
+      "label_en": "Monster Effectiveness %",
+      "min": 0,
+      "max": 120,
+      "step": 5
+    },
+    {
+      "key": "map_rare_monsters",
+      "label": "怪物稀有度 %",
+      "label_en": "Monster Rarity %",
+      "min": 0,
+      "max": 150,
+      "step": 5
+    },
+    {
       "key": "map_iir",
       "label": "物品稀有度 %",
       "label_en": "Item Rarity %",
       "min": 0,
-      "max": 300,
-      "step": 10
+      "max": 150,
+      "step": 5
     },
     {
       "key": "map_packsize",
@@ -51,24 +67,8 @@
       "label": "引路石掉落 %",
       "label_en": "Waystone Drop %",
       "min": 0,
-      "max": 400,
+      "max": 300,
       "step": 10
-    },
-    {
-      "key": "map_gold",
-      "label": "金币掉落 %",
-      "label_en": "Gold Found %",
-      "min": 0,
-      "max": 200,
-      "step": 10
-    },
-    {
-      "key": "map_experience",
-      "label": "经验获取 %",
-      "label_en": "Experience Gain %",
-      "min": 0,
-      "max": 150,
-      "step": 5
     },
     {
       "key": "map_revives",

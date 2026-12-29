@@ -86,9 +86,11 @@ def build_dynamic_query(category: str, params: dict[str, Any]) -> dict[str, Any]
         filters.setdefault("type_filters", {}).setdefault("filters", {})["category"] = {"option": "map.waystone"}
         mf = filters.setdefault("map_filters", {}).setdefault("filters", {})
         for key, lo_k, hi_k in (
-            ("map_tier", "min_tier", "max_tier"), ("map_iir", "min_iir", None),
+            ("map_tier", "min_tier", "max_tier"), ("map_magic_monsters", "min_eff", None),
+            ("map_rare_monsters", "min_mon_rarity", None), ("map_iir", "min_iir", None),
             ("map_packsize", "min_packsize", None), ("map_bonus", "min_bonus", None),
-            ("map_gold", "min_gold", None), ("map_experience", "min_exp", None),
+            ("map_revives", "min_revives", None), ("map_gold", "min_gold", None),
+            ("map_experience", "min_exp", None),
         ):
             r = _rng(p.get(lo_k), p.get(hi_k) if hi_k else None)
             if r:

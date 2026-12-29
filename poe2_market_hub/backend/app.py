@@ -4,9 +4,17 @@ from __future__ import annotations
 
 import hashlib
 import json
+import mimetypes
 from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qs, unquote, urlparse
+
+# Override broken Windows registry MIME mappings (e.g. .js -> text/plain)
+# so browsers never block ES module scripts (<script type="module">).
+mimetypes.add_type("application/javascript", ".js")
+mimetypes.add_type("application/javascript", ".mjs")
+mimetypes.add_type("text/css", ".css")
+mimetypes.add_type("image/svg+xml", ".svg")
 
 from starlette.applications import Starlette
 from starlette.requests import Request
@@ -327,8 +335,12 @@ def create_app(data_dir: Path = DATA_DIR, frontend_dir: Path | None = None) -> S
             return JSONResponse({"error": str(exc)}, status_code=400)
         return JSONResponse({"error": f"Invalid or missing source: {source!r}"}, status_code=400)
 
+    async def favicon(_request: Request) -> Response:
+        return Response(status_code=204)
+
     routes = [
         Route("/", endpoint=index, methods=["GET"]),
+        Route("/favicon.ico", endpoint=favicon, methods=["GET"]),
         Route("/api/meta", endpoint=get_meta, methods=["GET"]),
         Route("/api/entries", endpoint=get_entries, methods=["GET"]),
         Route("/api/builder-meta/{category:str}", endpoint=get_builder_meta, methods=["GET"]),

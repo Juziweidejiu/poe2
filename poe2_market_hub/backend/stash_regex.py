@@ -29,8 +29,9 @@ _USES_ID = "pseudo.pseudo_number_of_uses_remaining"
 _MAP_IIR_ID = "explicit.stat_2306002879"
 _BASE_WARN = "物等、孔数或品质条件无法通过 PoE2 仓库正则可靠匹配，已按底材/词缀初筛，请悬停复核"
 _CHIP_INDEX = {c["id"]: c for chips in TOOLBOX_CHIPS.values() for c in chips}
-_WS_FILTER_KEYS = ("map_mon_eff", "map_mon_rarity", "map_iir", "map_packsize", "map_bonus", "map_gold", "map_experience")
-_WS_BUILDER_MAP = (("min_iir", "map_iir"), ("min_packsize", "map_packsize"), ("min_bonus", "map_bonus"), ("min_gold", "map_gold"), ("min_exp", "map_experience"))
+_WS_FILTER_KEYS = ("map_magic_monsters", "map_rare_monsters", "map_mon_eff", "map_mon_rarity", "map_iir", "map_packsize", "map_bonus", "map_gold", "map_experience")
+_WS_BUILDER_MAP = (("min_eff", "map_magic_monsters"), ("min_mon_rarity", "map_rare_monsters"), ("min_iir", "map_iir"), ("min_packsize", "map_packsize"), ("min_bonus", "map_bonus"), ("min_gold", "map_gold"), ("min_exp", "map_experience"))
+_CORRUPTED_TOKENS = {"shss": "已汙染", "cn": "已腐化", "en": "Corrupted"}
 
 
 def _to_int(val: Any) -> int | None:
@@ -168,6 +169,13 @@ def build_regex_for_entry(entry: dict[str, Any], mode: str = "shss", metas: dict
             if lo is not None and lo > 0:
                 has_map_iir = has_map_iir or (key == "map_iir")
                 inc.append(_attach_min(WAYSTONE_HEADER_TOKENS[key][m], lo, "after", m))
+    misc_f = (filters.get("misc_filters") or {}).get("filters") if isinstance(filters.get("misc_filters"), dict) else {}
+    if cat == "waystone" and isinstance(misc_f, dict):
+        c_opt = str((misc_f.get("corrupted") or {}).get("option") or "").strip().lower()
+        if c_opt == "true":
+            inc.append(_CORRUPTED_TOKENS[m])
+        elif c_opt == "false":
+            exc.append(_CORRUPTED_TOKENS[m])
 
     tf = (filters.get("type_filters") or {}).get("filters") if isinstance(filters.get("type_filters"), dict) else {}
     ef = (filters.get("equipment_filters") or {}).get("filters") if isinstance(filters.get("equipment_filters"), dict) else {}
@@ -222,6 +230,11 @@ def build_regex_from_builder(category: str, params: dict[str, Any], mode: str = 
                 inc.append(_attach_min(WAYSTONE_HEADER_TOKENS[hk][m], lo, "after", m))
         if (_to_int(p.get("delirium_min")) or 0) > 0:
             inc.append(WAYSTONE_HEADER_TOKENS["delirium"][m])
+        c_raw = str(p.get("corrupted") or "").strip().lower()
+        if c_raw in ("true", "yes", "1"):
+            inc.append(_CORRUPTED_TOKENS[m])
+        elif c_raw in ("false", "no", "0"):
+            exc.append(_CORRUPTED_TOKENS[m])
         exc.extend(tok for sid in (p.get("exclude_stats") or []) if str(sid).strip() and (tok := _resolve_stat(str(sid).strip(), m, stat_meta, {}, warnings, category=cat)))
     elif cat == "base" and any(_to_int(p.get(k)) for k in ("min_ilvl", "min_sockets", "min_quality")):
         warnings.append(_BASE_WARN)

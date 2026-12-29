@@ -232,7 +232,8 @@ WAYSTONE_HEADER_TOKENS: Final[dict[str, dict[str, str]]] = {
     "map_iir": _tri("品稀", "物品稀有度", "Item Rarity"), "map_packsize": _tri("群规模", "怪物群规模", "Pack Size"),
     "map_bonus": _tri("掉落", "引路石掉落", "Waystone Drop"), "map_gold": _tri("金币", "金币", "Gold"),
     "map_experience": _tri("经验", "经验", "Experience"), "map_mon_rarity": _tri("物稀", "怪物稀有度", "Monster Rarity"),
-    "map_mon_eff": _tri("效能", "怪物效能", "Effectiveness"), "delirium": _tri("譫妄", "迷雾", "Delirious"),
+    "map_mon_eff": _tri("效能", "怪物效能", "Effectiveness"), "map_magic_monsters": _tri("效能", "怪物效能", "Effectiveness"),
+    "map_rare_monsters": _tri("物稀", "怪物稀有度", "Monster Rarity"), "delirium": _tri("譫妄", "迷雾", "Delirious"),
 }
 
 _SIMP = "额词缀数规经验币宝传渊惊雾预护锁链点缓电伤击动闪术唤挡战赋范围续时间机图标记志遗余变随绝渎灵货镜残灯奖励盗贼驱贡现后头领红蓝绿阶级双恶无狱圣毁灭锋锐铁钢银钻环带剑锤节权饰坠项诅减强稳净异层区对与为从进达选择获杀晕敌体华龛"

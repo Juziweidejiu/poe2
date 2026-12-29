@@ -10,19 +10,19 @@ DEFAULT_DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 OFFICIAL_STATS_PATH = Path(r"F:\workPro\poe2\poe2brain\data\ee2\trade2_official_stats.json")
 
 WAYSTONE_SUBCATS = [
+    {"id": "Expedition", "label": "炸坟专刷图", "label_en": "Expedition Farm"},
     {"id": "T16", "label": "T16 终局图", "label_en": "T16 Endgame"},
-    {"id": "MF", "label": "打宝高稀有", "label_en": "Magic Find / IIR"},
-    {"id": "Delirium", "label": "迷雾涂油图", "label_en": "Delirious Instilled"},
-    {"id": "SafeFarm", "label": "速刷安全图", "label_en": "Safe Fast Farm"},
+    {"id": "MF", "label": "打宝高稀有", "label_en": "Magic Find / Rarity"},
+    {"id": "SafeFarm", "label": "无毒安全图", "label_en": "Safe Fast Farm"},
 ]
 
 WAYSTONE_FILTER_DEFS = [
     {"key": "map_tier", "label": "地图阶级 (T)", "label_en": "Waystone Tier", "min": 1, "max": 16, "step": 1},
-    {"key": "map_iir", "label": "物品稀有度 %", "label_en": "Item Rarity %", "min": 0, "max": 300, "step": 10},
+    {"key": "map_magic_monsters", "label": "怪物效能 %", "label_en": "Monster Effectiveness %", "min": 0, "max": 120, "step": 5},
+    {"key": "map_rare_monsters", "label": "怪物稀有度 %", "label_en": "Monster Rarity %", "min": 0, "max": 150, "step": 5},
+    {"key": "map_iir", "label": "物品稀有度 %", "label_en": "Item Rarity %", "min": 0, "max": 150, "step": 5},
     {"key": "map_packsize", "label": "怪物群规模 %", "label_en": "Pack Size %", "min": 0, "max": 100, "step": 5},
-    {"key": "map_bonus", "label": "引路石掉落 %", "label_en": "Waystone Drop %", "min": 0, "max": 400, "step": 10},
-    {"key": "map_gold", "label": "金币掉落 %", "label_en": "Gold Found %", "min": 0, "max": 200, "step": 10},
-    {"key": "map_experience", "label": "经验获取 %", "label_en": "Experience Gain %", "min": 0, "max": 150, "step": 5},
+    {"key": "map_bonus", "label": "引路石掉落 %", "label_en": "Waystone Drop %", "min": 0, "max": 300, "step": 10},
     {"key": "map_revives", "label": "剩余复活次数", "label_en": "Revives Available", "min": 0, "max": 6, "step": 1},
 ]
 
@@ -182,25 +182,26 @@ def _stat_flt(stat_map: dict[str, dict[str, Any]], key: str, lo: int | float | N
 
 
 # (id, sub, title, title_en, subtitle, tags, score, map_filters, and_mods, not_mods, corrupted)
+# Official PoE2 1.0 map_filters: map_magic_monsters = Monster Effectiveness, map_rare_monsters = Monster Rarity
 _WS_SPECS: list[tuple[Any, ...]] = [
-    ("ws:t16_iir_pack", "T16", "T16 高稀有+高群规模终局图", "T16 High IIR + Pack Size", "T16 终局基础高收益，IIR≥100% 且怪群≥25%", ["T16", "IIR", "怪群"], 96, {"map_tier": {"min": 16}, "map_iir": {"min": 100}, "map_packsize": {"min": 25}, "map_bonus": {"min": 100}}, [("ws_map_iir", 50)], [], None),
-    ("ws:t16_corrupt_endgame", "T16", "T16 已腐化极限打宝图", "T16 Corrupted High Yield", "已腐化 T16 高稀有+高引路石掉落，适合终局冲刺", ["T16", "腐化", "高掉落"], 94, {"map_tier": {"min": 16}, "map_iir": {"min": 130}, "map_packsize": {"min": 30}, "map_bonus": {"min": 120}}, [("ws_drop_qty", 60)], [], "true"),
-    ("ws:t16_rare_extra_mod", "T16", "T16 稀有怪+1词缀爆率图", "T16 Rare Monsters +1 Mod", "T16 堆稀有怪数量并附带稀有怪额外词缀", ["T16", "稀有怪", "额外词缀"], 92, {"map_tier": {"min": 16}, "map_iir": {"min": 80}}, [("ws_rare_cnt", 40), ("ws_rare_mod", 1)], [], None),
-    ("ws:t16_eff_mon_rarity", "T16", "T16 怪物效能+怪物稀有度图", "T16 Effectiveness + Monster Rarity", "T16 双乘区打宝词缀组合，高通货与底材产出", ["T16", "效能", "怪物稀有度"], 91, {"map_tier": {"min": 16}, "map_iir": {"min": 80}}, [("ws_mon_eff", 30), ("ws_mon_rarity", 40)], [], None),
-    ("ws:t16_exp_gold", "T16", "T16 升级经验+金币双高图", "T16 High EXP & Gold", "T16 冲级刷金币优选，兼顾怪群规模", ["T16", "经验", "金币"], 84, {"map_tier": {"min": 16}, "map_experience": {"min": 40}, "map_gold": {"min": 50}, "map_packsize": {"min": 25}}, [("ws_exp", 30)], [], None),
-    ("ws:mf_extreme_iir", "MF", "T15+ 极限 IIR 打宝图", "T15+ Extreme IIR", "T15 起步，总稀有度≥120% 且词缀自带≥60% IIR", ["MF", "IIR", "T15+"], 95, {"map_tier": {"min": 15}, "map_iir": {"min": 120}, "map_packsize": {"min": 20}}, [("ws_map_iir", 60)], [], None),
-    ("ws:mf_rare_double", "MF", "T15+ 稀有怪数量+怪物稀有度", "T15+ Rare Count & Rarity", "专刷稀有怪掉落，稀有怪≥50% + 怪物稀有度≥50%", ["MF", "稀有怪", "怪物稀有度"], 90, {"map_tier": {"min": 15}, "map_iir": {"min": 80}}, [("ws_rare_cnt", 50), ("ws_mon_rarity", 50)], [], None),
-    ("ws:mf_eff_iir", "MF", "T15+ 高怪物效能+IIR 图", "T15+ High Effectiveness IIR", "怪物效能≥35% 配合高 IIR，放大全图掉落", ["MF", "怪物效能", "IIR"], 88, {"map_tier": {"min": 15}, "map_iir": {"min": 90}}, [("ws_mon_eff", 35), ("ws_map_iir", 50)], [], None),
-    ("ws:mf_iiq_iir", "MF", "T15+ 物品数量+稀有度双掉图", "T15+ IIQ + IIR Combo", "词缀数量 IIQ≥20% 叠高 IIR，通货/传奇通吃", ["MF", "IIQ", "IIR"], 93, {"map_tier": {"min": 15}, "map_iir": {"min": 100}}, [("ws_map_iiq", 20), ("ws_map_iir", 55)], [], None),
-    ("ws:mf_surpassing_rare", "MF", "T15+ 超越额外词缀稀有图", "T15+ Surpassing Rare Mod", "稀有怪数量≥40% + 超越额外词缀几率≥50%", ["MF", "稀有怪", "超越词缀"], 86, {"map_tier": {"min": 15}, "map_iir": {"min": 90}}, [("ws_rare_cnt", 40), ("ws_rare_surp", 50)], [], None),
-    ("ws:deli_t16_60", "Delirium", "T16 60%+ 迷雾高IIR涂油图", "T16 60%+ Delirious IIR", "涂油 60%+ 迷雾配 T16 高稀有与怪群", ["迷雾", "T16", "涂油"], 98, {"map_tier": {"min": 16}, "map_iir": {"min": 90}, "map_packsize": {"min": 25}}, [("ws_delirious", 60)], [], None),
-    ("ws:deli_80_mf", "Delirium", "T15+ 80%+ 重度迷雾打宝图", "T15+ 80%+ Heavy Delirious", "80%+ 重度迷雾涂油，顶级清图构筑收益拉满", ["迷雾", "重度迷雾", "MF"], 97, {"map_tier": {"min": 15}, "map_iir": {"min": 80}}, [("ws_delirious", 80)], [], None),
-    ("ws:deli_40_rare", "Delirium", "T15+ 40%+ 迷雾稀有怪速刷图", "T15+ 40%+ Delirious Rare Pack", "性价比 40%+ 迷雾涂油 + 稀有怪数量≥40%", ["迷雾", "稀有怪", "性价比"], 87, {"map_tier": {"min": 15}, "map_packsize": {"min": 25}}, [("ws_delirious", 40), ("ws_rare_cnt", 40)], [], None),
-    ("ws:deli_pack_eff", "Delirium", "T15+ 迷雾怪群+怪物效能图", "T15+ Delirium Pack + Eff", "迷雾涂油≥40% 配迷雾怪群与怪物效能加成", ["迷雾", "迷雾怪群", "效能"], 85, {"map_tier": {"min": 15}, "map_iir": {"min": 70}}, [("ws_delirious", 40), ("ws_deli_pack", 25), ("ws_mon_eff", 25)], [], None),
-    ("ws:safe_no_toxic_iir", "SafeFarm", "T15+ 无毒词安全打宝图", "T15+ Safe IIR (No Toxic Mods)", "过滤诅咒/减回复/降抗上限/怪物穿透，≥2次复活", ["安全", "无毒词", "IIR"], 89, {"map_tier": {"min": 15}, "map_iir": {"min": 80}, "map_packsize": {"min": 25}, "map_revives": {"min": 2}}, [("ws_map_iir", 45)], ["ws_temp_chains_p", "ws_elem_weak_p", "ws_less_rec", "ws_max_res", "ws_mon_pen"], None),
-    ("ws:safe_exp_farm", "SafeFarm", "T15+ 安全高经验冲级图", "T15+ Safe High EXP", "经验≥35% 且屏蔽时空锁链/减回复/降抗，稳妥升级", ["安全", "经验", "冲级"], 82, {"map_tier": {"min": 15}, "map_experience": {"min": 35}, "map_packsize": {"min": 25}, "map_revives": {"min": 2}}, [("ws_exp", 25)], ["ws_temp_chains_p", "ws_less_rec", "ws_max_res", "ws_mon_pen"], None),
-    ("ws:safe_gold_farm", "SafeFarm", "T15+ 安全高金币速刷图", "T15+ Safe Gold Farm", "金币≥60% + 怪群≥25%，排除减回复与元素要害", ["安全", "金币", "速刷"], 78, {"map_tier": {"min": 15}, "map_gold": {"min": 60}, "map_packsize": {"min": 25}, "map_revives": {"min": 2}}, [("ws_gold", 40)], ["ws_temp_chains_p", "ws_elem_weak_p", "ws_less_rec"], None),
-    ("ws:safe_t16_pack", "SafeFarm", "T16 安全高群规模多复活图", "T16 Safe High Pack Size", "T16 怪群≥30% 且≥2次复活，屏蔽全套常见毒词", ["安全", "T16", "多复活"], 83, {"map_tier": {"min": 16}, "map_packsize": {"min": 30}, "map_revives": {"min": 2}}, [("ws_pack_size", 20)], ["ws_temp_chains_p", "ws_elem_weak_p", "ws_enfeeble_p", "ws_less_rec", "ws_max_res"], None),
+    ("ws:exp_eff_70", "Expedition", "炸坟毕业纯高效能图 (效能≥70%)", "T15+ Pure Effectiveness 70%+", "炸坟高配冲刺 70%~86% 纯怪物效能图，市集核心高价货", ["炸坟", "高效能", "高价", "T15+"], 100, {"map_tier": {"min": 15}, "map_magic_monsters": {"min": 70}}, [], [], None),
+    ("ws:exp_eff_50", "Expedition", "炸坟高能冲刺图 (效能≥50%)", "T15+ Monster Effectiveness 50%+", "炸坟核心吃效能乘区，T15+ 怪物效能≥50% 性价比高能底图", ["炸坟", "高效能", "T15+"], 96, {"map_tier": {"min": 15}, "map_magic_monsters": {"min": 50}}, [], [], None),
+    ("ws:exp_jadom_corrupt", "Expedition", "炸坟贾多专刷已腐化高能图 (效能≥40%)", "T15+ Corrupted Effectiveness 40%+", "走贾多间谍之道必须瓦图：已腐化 + 怪物效能≥40% 排常见毒瘤", ["炸坟", "贾多", "已腐化", "效能"], 94, {"map_tier": {"min": 15}, "map_magic_monsters": {"min": 40}}, [], ["ws_max_res", "ws_less_rec", "ws_temp_chains_p"], "true"),
+    ("ws:exp_eff_monrar", "Expedition", "炸坟中配稳刷图 (效能≥30% + 怪稀≥35%)", "T15+ Eff 30%+ & Monster Rarity 35%+", "中低配炸坟主力：双高怪物效能与怪物稀有度，稳刷不亏本", ["炸坟", "效能", "怪物稀有度"], 90, {"map_tier": {"min": 15}, "map_magic_monsters": {"min": 30}, "map_rare_monsters": {"min": 35}}, [], ["ws_max_res", "ws_less_rec"], None),
+    ("ws:t16_eff_50", "T16", "T16 高怪物效能终局图 (效能≥50%)", "T16 High Effectiveness 50%+", "80 级怪物区域 + 高怪物效能，终局刷图与高物等掉落兼顾", ["T16", "高效能", "80级"], 98, {"map_tier": {"min": 16}, "map_magic_monsters": {"min": 50}}, [], [], None),
+    ("ws:t16_eff_monrar", "T16", "T16 效能+怪物稀有度双高图", "T16 Eff 25%+ & Monster Rarity 35%+", "T16 怪物效能≥25% + 怪物稀有度≥35%，通货底材产出稳定", ["T16", "效能", "怪物稀有度"], 93, {"map_tier": {"min": 16}, "map_magic_monsters": {"min": 25}, "map_rare_monsters": {"min": 35}}, [], [], None),
+    ("ws:t16_iir_pack", "T16", "T16 高IIR+高群规模终局图", "T16 IIR 40%+ & Pack Size 20%+", "T16 物品稀有度≥40% + 怪物群规模≥20% + 引路石掉落≥70%", ["T16", "IIR", "怪群"], 91, {"map_tier": {"min": 16}, "map_iir": {"min": 40}, "map_packsize": {"min": 20}, "map_bonus": {"min": 70}}, [], [], None),
+    ("ws:t16_corrupt_eff", "T16", "T16 已腐化高效能+怪稀冲刺图", "T16 Corrupted Eff 30%+ & MonRarity 30%+", "已腐化 T16 双收益高能图，适合顶配清图与瓦图大师策略", ["T16", "腐化", "效能", "怪稀"], 92, {"map_tier": {"min": 16}, "map_magic_monsters": {"min": 30}, "map_rare_monsters": {"min": 30}}, [], [], "true"),
+    ("ws:mf_monrar_65", "MF", "T15+ 极限怪物稀有度图 (怪稀≥65%)", "T15+ Extreme Monster Rarity 65%+", "纯堆怪物稀有度≥65%，放大黄怪与机制怪掉落品质", ["MF", "怪物稀有度", "T15+"], 95, {"map_tier": {"min": 15}, "map_rare_monsters": {"min": 65}}, [], [], None),
+    ("ws:mf_iir_60", "MF", "T15+ 高物品稀有度打宝图 (IIR≥60%)", "T15+ High Item Rarity 60%+", "T15+ 顶栏物品稀有度≥60%，配合打宝装高效刷通货传奇", ["MF", "IIR", "T15+"], 89, {"map_tier": {"min": 15}, "map_iir": {"min": 60}}, [], [], None),
+    ("ws:mf_iir_monrar", "MF", "T15+ 双稀有打宝图 (IIR≥40% + 怪稀≥40%)", "T15+ Dual Rarity (IIR 40%+ & MonRar 40%+)", "物品稀有度与怪物稀有度双高叠加，泛用性极强的打宝底图", ["MF", "双稀有", "IIR"], 88, {"map_tier": {"min": 15}, "map_iir": {"min": 40}, "map_rare_monsters": {"min": 40}}, [], [], None),
+    ("ws:mf_iir_pack", "MF", "T15+ 高IIR+高群规模速刷图", "T15+ IIR 45%+ & Pack Size 25%+", "物品稀有度≥45% 配怪物群规模≥25%，适合裂隙/迷雾清屏", ["MF", "IIR", "怪群"], 87, {"map_tier": {"min": 15}, "map_iir": {"min": 45}, "map_packsize": {"min": 25}}, [], [], None),
+    ("ws:mf_pack_40", "MF", "T15+ 极限怪物群规模图 (怪群≥40%)", "T15+ Extreme Pack Size 40%+", "怪物群规模≥40%，裂隙/深渊/仪式机制怪数量拉满", ["MF", "怪群", "裂隙"], 86, {"map_tier": {"min": 15}, "map_packsize": {"min": 40}}, [], [], None),
+    ("ws:safe_exp_eff_40", "SafeFarm", "T15+ 无毒高效能安全图 (效能≥40%)", "T15+ Safe Effectiveness 40%+ (No Toxic)", "屏蔽降最大抗/降回复/时空锁链/元素穿透，炸坟稳刷高能图", ["安全", "炸坟", "高效能", "无毒词"], 92, {"map_tier": {"min": 15}, "map_magic_monsters": {"min": 40}}, [], ["ws_max_res", "ws_less_rec", "ws_temp_chains_p", "ws_mon_pen"], None),
+    ("ws:safe_eff_monrar", "SafeFarm", "T15+ 无毒双高走量图 (效能≥25% + 怪稀≥30%)", "T15+ Safe Eff 25%+ & MonRar 30%+", "日常最顺手的走量主力图，过滤 4 大毒瘤词缀", ["安全", "无毒词", "走量"], 85, {"map_tier": {"min": 15}, "map_magic_monsters": {"min": 25}, "map_rare_monsters": {"min": 30}}, [], ["ws_max_res", "ws_less_rec", "ws_temp_chains_p", "ws_mon_pen"], None),
+    ("ws:safe_iir_pack", "SafeFarm", "T15+ 无毒打宝图 (IIR≥45% + 怪群≥20%)", "T15+ Safe IIR 45%+ & Pack 20%+", "高 IIR 与怪群且屏蔽 4 毒瘤，轻松刷图不暴毙", ["安全", "无毒词", "IIR"], 84, {"map_tier": {"min": 15}, "map_iir": {"min": 45}, "map_packsize": {"min": 20}}, [], ["ws_max_res", "ws_less_rec", "ws_temp_chains_p", "ws_mon_pen"], None),
+    ("ws:safe_t16_revive", "SafeFarm", "T16 安全多复活高效能图 (效能≥25%)", "T16 Safe Revives 2+ & Eff 25%+", "T16 保留 ≥2 次复活且过滤 4 毒瘤，冲级与稳刷兼顾", ["安全", "T16", "多复活"], 83, {"map_tier": {"min": 16}, "map_magic_monsters": {"min": 25}, "map_revives": {"min": 2}}, [], ["ws_max_res", "ws_less_rec", "ws_temp_chains_p", "ws_mon_pen"], None),
+    ("ws:safe_pack_30", "SafeFarm", "T15+ 安全高群规模速刷图 (怪群≥30%)", "T15+ Safe Pack Size 30%+", "怪物群规模≥30% 且屏蔽 4 毒瘤与元素要害，极速清图", ["安全", "怪群", "速刷"], 81, {"map_tier": {"min": 15}, "map_packsize": {"min": 30}}, [], ["ws_max_res", "ws_less_rec", "ws_temp_chains_p", "ws_elem_weak_p"], None),
 ]
 
 # (id, sub, base, title, title_en, subtitle, tags, score, mode, min_cnt, req_mods, pool_mods)
@@ -242,7 +243,25 @@ def _build_waystone_entries(stat_map: dict[str, dict[str, Any]]) -> list[dict[st
         }
         if corrupted:
             filters["misc_filters"] = {"filters": {"corrupted": {"option": corrupted}}}
-        mods = [_fmt_mod(stat_map[k], lo) for k, lo in and_mods] + [_fmt_mod(stat_map[k], None, exclude=True) for k in not_mods]
+        _mf_labels = {
+            "map_tier": ("地图阶级", "Waystone Tier", "T"),
+            "map_magic_monsters": ("怪物效能", "Monster Effectiveness", "%"),
+            "map_rare_monsters": ("怪物稀有度", "Monster Rarity", "%"),
+            "map_iir": ("物品稀有度", "Item Rarity", "%"),
+            "map_packsize": ("怪物群规模", "Pack Size", "%"),
+            "map_bonus": ("引路石掉落", "Waystone Drop", "%"),
+            "map_revives": ("剩余复活次数", "Revives Available", "次"),
+        }
+        mf_mods: list[dict[str, Any]] = []
+        for mk, mv in mf.items():
+            if mk in _mf_labels and isinstance(mv, dict) and mv.get("min") is not None:
+                zh_l, en_l, unit = _mf_labels[mk]
+                lo = mv["min"]
+                disp = f"≥T{lo}" if unit == "T" else f"≥{lo}{unit}"
+                mf_mods.append({"key": mk, "label": zh_l, "label_en": en_l, "stat_id": "", "display": disp, "min": lo, "max": mv.get("max")})
+        if corrupted == "true":
+            mf_mods.append({"key": "corrupted", "label": "腐化状态", "label_en": "Corrupted", "stat_id": "", "display": "已腐化", "min": None, "max": None})
+        mods = mf_mods + [_fmt_mod(stat_map[k], lo) for k, lo in and_mods] + [_fmt_mod(stat_map[k], None, exclude=True) for k in not_mods]
         out.append(_make_entry(eid=eid, cat="waystone", sub=sub, sub_zh=sub_zh[sub], title=title, title_en=title_en, subt=subt, tags=tags, mods=mods,
                                query={"status": {"option": "securable"}, "filters": filters, "stats": groups}, score=score))
     return out

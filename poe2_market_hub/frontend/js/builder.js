@@ -63,9 +63,11 @@ function extractPreset(category, item) {
   if (category === 'waystone') {
     const deli = andF.find((x) => x.id === 'enchant.stat_1715784068');
     return {
-      min_tier: mf.map_tier?.min ?? null, max_tier: mf.map_tier?.max ?? null, min_iir: mf.map_iir?.min ?? null,
-      min_packsize: mf.map_packsize?.min ?? null, min_bonus: mf.map_bonus?.min ?? null, min_gold: mf.map_gold?.min ?? null,
-      min_exp: mf.map_experience?.min ?? null, delirium_min: deli?.value?.min ?? null, corrupted: misc.corrupted?.option ?? '',
+      min_tier: mf.map_tier?.min ?? null, max_tier: mf.map_tier?.max ?? null,
+      min_eff: mf.map_magic_monsters?.min ?? null, min_mon_rarity: mf.map_rare_monsters?.min ?? null,
+      min_iir: mf.map_iir?.min ?? null, min_packsize: mf.map_packsize?.min ?? null,
+      min_bonus: mf.map_bonus?.min ?? null, min_revives: mf.map_revives?.min ?? null,
+      delirium_min: deli?.value?.min ?? null, corrupted: misc.corrupted?.option ?? '',
       stats: mapStats(andF.filter((x) => x.id !== 'enchant.stat_1715784068'), 3), exclude_stats: notF.slice(0, 3).map((x) => x.id),
     };
   }
@@ -114,12 +116,12 @@ function renderWaystoneForm(meta, preset) {
   return `<div class="builder-grid">
     ${numInput('最低阶级 Tier', 'min_tier', preset.min_tier, 'min="1" max="16" placeholder="15"')}
     ${numInput('最高阶级 Tier', 'max_tier', preset.max_tier, 'min="1" max="16" placeholder="16"')}
-    ${numInput('最低 IIR %', 'min_iir', preset.min_iir, 'min="0"')}
+    ${numInput('最低怪物效能 %', 'min_eff', preset.min_eff, 'min="0" placeholder="25"')}
+    ${numInput('最低怪物稀有度 %', 'min_mon_rarity', preset.min_mon_rarity, 'min="0" placeholder="30"')}
+    ${numInput('最低物品稀有度 IIR %', 'min_iir', preset.min_iir, 'min="0"')}
     ${numInput('最低怪物群规模 %', 'min_packsize', preset.min_packsize, 'min="0"')}
     ${numInput('最低引路石掉落 %', 'min_bonus', preset.min_bonus, 'min="0"')}
-    ${numInput('最低金币掉落 %', 'min_gold', preset.min_gold, 'min="0"')}
-    ${numInput('最低经验获取 %', 'min_exp', preset.min_exp, 'min="0"')}
-    ${numInput('迷雾层数 ≥ %', 'delirium_min', preset.delirium_min, 'min="0" max="100"')}
+    ${numInput('最低复活次数', 'min_revives', preset.min_revives, 'min="0" max="6"')}
     ${selInput('腐化状态', 'corrupted', [['', '不限'], ['false', '未腐化'], ['true', '已腐化']], preset.corrupted)}
   </div>
   <div class="builder-section"><h4>正向词缀（最多 3 条）</h4>
@@ -188,8 +190,8 @@ function collectParams(category, bodyEl) {
   }
   if (category === 'waystone') {
     return {
-      min_tier: num('min_tier'), max_tier: num('max_tier'), min_iir: num('min_iir'), min_packsize: num('min_packsize'),
-      min_bonus: num('min_bonus'), min_gold: num('min_gold'), min_exp: num('min_exp'), delirium_min: num('delirium_min'),
+      min_tier: num('min_tier'), max_tier: num('max_tier'), min_eff: num('min_eff'), min_mon_rarity: num('min_mon_rarity'),
+      min_iir: num('min_iir'), min_packsize: num('min_packsize'), min_bonus: num('min_bonus'), min_revives: num('min_revives'),
       corrupted: val('corrupted'), stats: collectStatRows(bodyEl, 'ws-pos', 3),
       exclude_stats: [0, 1, 2].map((i) => bodyEl.querySelector(`[data-ws-excl-slot="${i}"]`)?.value).filter(Boolean),
     };
